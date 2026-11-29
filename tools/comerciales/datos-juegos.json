@@ -6,7 +6,8 @@
   "ELVIS TECK": {"es": "Elvis Teck", "en": "Elvis Teck", "ja": "エルビス・テック"},
   "FERXO17": {"es": "Ferxo diecisiete", "en": "Ferxo seventeen", "ja": "フェルクソ・じゅうなな"},
   "POLINOMIOS": {"es": "Polinomios", "en": "Polinomios", "ja": "ポリノミオス"},
-  "FERDAM": {"es": "Ferdam", "en": "Ferdam", "ja": "フェルダム"}
+  "FERDAM": {"es": "Ferdam", "en": "Ferdam", "ja": "フェルダム"},
+  "LASER PULSAR #3": {"es": "Láser Pulsar número tres", "en": "Laser Pulsar number three", "ja": "レーザー・パルサー・ナンバースリー"}
  },
  "juegos": {
   "snake": {
