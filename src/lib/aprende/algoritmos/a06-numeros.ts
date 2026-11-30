@@ -27,6 +27,7 @@ export const A06: Unidad = {
   lecciones: [
     {
       id: "criba-de-eratostenes",
+      video: { es: { id: "tT5dt8UjoYE", desde: "2026-12-04T16:00:00-06:00" }, en: { id: "w6vXD7BX4K0", desde: "2026-12-04T16:20:00-06:00" } },
       titulo: { es: "La criba de Eratóstenes", en: "The sieve of Eratosthenes" },
       resumen: {
         es: "Todos los primos hasta n sin hacer una sola división: tachar los múltiplos de cada primo desde su cuadrado, por qué basta llegar a √n y por qué trabaja casi lo mismo que contar.",

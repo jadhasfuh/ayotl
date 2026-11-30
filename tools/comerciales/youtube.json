@@ -3754,5 +3754,54 @@
   ],
   "idioma": "ja",
   "id": "u1D-2p_nXf8"
+ },
+ {
+  "clave": "algoritmos-criba",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/algoritmos/criba-de-eratostenes",
+  "video": "salida/algoritmos-criba.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-04T16:00:00-06:00",
+  "titulo": "ALGORITMOS: La criba de Eratóstenes en 1 minuto #Shorts",
+  "descripcion": "La criba de Eratóstenes en 1 minuto: los 25 primos hasta el 100 sin hacer ni una sola división. Empieza en el 2, que nadie ha tachado: es primo, y tacha sus múltiplos de dos en dos. El 3 tacha desde el 9, el 5 desde el 25 y el 7 desde el 49, porque los múltiplos más chicos ya los tachó un primo menor. Al 11 le tocaría desde el 121, que ya pasa del 100: basta llegar a la raíz de n, porque todo número compuesto tiene un factor que no pasa de su raíz. Hasta un millón tacha unas dos veces por número: O(n log log n). Se le atribuye a Eratóstenes de Cirene, el matemático griego del siglo III a. C. que calculó el tamaño de la Tierra. LeIA lo explica con el código en JavaScript línea por línea, y la lección con este mismo código se puede probar en el navegador.",
+  "cierre": "#Algoritmos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "criba de eratóstenes",
+   "números primos",
+   "eratóstenes",
+   "raíz cuadrada",
+   "matemáticas",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ],
+  "id": "tT5dt8UjoYE"
+ },
+ {
+  "clave": "algoritmos-criba-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/algoritmos/criba-de-eratostenes",
+  "video": "salida/algoritmos-criba-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-04T16:20:00-06:00",
+  "titulo": "ALGORITHMS: The Sieve of Eratosthenes in 1 minute #Shorts",
+  "descripcion": "The sieve of Eratosthenes in 1 minute: all 25 primes up to 100 without a single division. Start at 2, which nobody has crossed out: it's prime, so cross out its multiples, counting by twos. 3 starts at 9, 5 at 25 and 7 at 49, because the smaller multiples were already crossed out by a smaller prime. 11 would start at 121, which is past 100: going up to the square root of n is enough, because every composite number has a factor no bigger than its root. Up to a million it crosses out about twice per number: O(n log log n). It's credited to Eratosthenes of Cyrene, the Greek mathematician of the 3rd century BC who worked out the size of the Earth. LeIA walks through the JavaScript code line by line, and the lesson with this same code runs in your browser.",
+  "cierre": "#Algorithms #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "sieve of eratosthenes",
+   "prime numbers",
+   "eratosthenes",
+   "square root",
+   "math",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ],
+  "id": "w6vXD7BX4K0"
  }
 ]
