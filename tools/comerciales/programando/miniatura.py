@@ -53,6 +53,16 @@ for i, (x, y) in enumerate(celdas):
     c = PAL['lgreen'] if i == len(celdas) - 1 else PAL['green']; p = (X0 + x * L, Y0 + y * L)
     d.rectangle([p[0], p[1], p[0] + L - 3, p[1] + L - 3], fill=c, outline=mezcla(c, (0, 0, 0), 0.3), width=5)
 d.rectangle([X0 + 11 * L - 14, Y0 + L + 8, X0 + 11 * L + 26, Y0 + L + 47], fill=PAL['red'], outline=(0, 0, 0), width=4)
+if getattr(mod, 'BICHO', None):   # la parte 2: el bicho de premio, amarillo y con borde negro, encima de la fruta
+    k, bx, by = 9, X0 + 11 * L - 62, Y0 - 128
+    for f, fila in enumerate(mod.BICHO):
+        for c, ch in enumerate(fila):
+            if ch == '1':
+                d.rectangle([bx + c * k - 4, by + f * k - 4, bx + c * k + k + 3, by + f * k + k + 3], fill=(0, 0, 0))
+    for f, fila in enumerate(mod.BICHO):
+        for c, ch in enumerate(fila):
+            if ch == '1':
+                d.rectangle([bx + c * k, by + f * k, bx + c * k + k - 1, by + f * k + k - 1], fill=PAL['yellow'])
 grande(52, 640, mod.SUBTITULO[a.idioma], PAL['white'], 4)
 l = miniaturas.leia('feliz', 512).convert('RGBA'); im.paste(l, (W - l.size[0] + 10, H - l.size[1]), l)
 ruta = os.path.join(COMERCIALES, 'salida', f"programando-{mod.CLAVE}{'' if a.idioma == 'es' else '-' + a.idioma}.jpg")

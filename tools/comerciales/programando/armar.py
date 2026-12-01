@@ -18,6 +18,12 @@ en Press Start 2P, con la paleta y los sonidos de Daily Challenge, como «Algori
 5. Revisa que el audio y el vídeo midan lo mismo.
 --cuadros guarda esos segundos del fondo en PNG; --hojas, un cuadro por renglón en hojas de doce; --revisar, sólo los
 datos que dice LeIA (líneas, casillas, puntos) y la línea de tiempo. Ninguna de las tres arma el vídeo.
+
+Lo que puede traer además el archivo de un vídeo (snake2.py, 1-dic-2026): INICIO (el código que ya está escrito al
+empezar: el de la parte anterior), PANELES (el módulo con sus dibujos propios, que se suman a los de paneles.py), ROT
+(rótulos que cambian, por idioma) y PASOS_QUE_SE_OYEN (las corridas cuyos pasos suenan). En las corridas: `hasta` (el bot
+juega esos segundos y suelta las teclas), `extra` (una expresión que va en el estado) y, en `dc`, `log_de`: el motor de
+Daily Challenge jugando el log de otra corrida, cuadro por cuadro, como el servidor.
 """
 import argparse, difflib, importlib, json, math, os, re, subprocess, sys, tempfile, wave
 import numpy as np
@@ -40,9 +46,11 @@ MARCA = {'es': {'sitio': 'ayotl.dev/aprende', 'pie': 'Juega Snake en dailychalle
          'en': {'sitio': 'ayotl.dev/en/learn', 'pie': 'Play Snake at dailychallenge.click'}}
 COLORES = {'fondo': '#000000', 'acento': '#93e2dd', 'texto': '#ffffff', 'tenue': '#9a9aa8', 'sobre_acento': '#000000', 'borde': '#3a3a48'}
 ROT = {'es': {'intro': 'Qué vamos a programar', 'cierre': 'Lo que viene en la parte 2', 'puntos': 'PUNTOS', 'frutas': 'FRUTAS', 'largo': 'LARGO',
-              'cada': 'TICKS POR PASO', 'lineas': 'LÍNEAS', 'nuestro': 'EL NUESTRO', 'dc': 'DAILY CHALLENGE', 'total': 'EN TOTAL'},
+              'cada': 'TICKS POR PASO', 'lineas': 'LÍNEAS', 'nuestro': 'EL NUESTRO', 'dc': 'DAILY CHALLENGE', 'total': 'EN TOTAL',
+              'hambre': 'HAMBRE'},
        'en': {'intro': "What we're building", 'cierre': "What's in part 2", 'puntos': 'POINTS', 'frutas': 'FRUIT', 'largo': 'LENGTH',
-              'cada': 'TICKS PER STEP', 'lineas': 'LINES', 'nuestro': 'OURS', 'dc': 'DAILY CHALLENGE', 'total': 'IN TOTAL'}}
+              'cada': 'TICKS PER STEP', 'lineas': 'LINES', 'nuestro': 'OURS', 'dc': 'DAILY CHALLENGE', 'total': 'IN TOTAL',
+              'hambre': 'HUNGER'}}
 
 # dónde va cada cosa
 ED = (16, 64, 1392, 708)            # el editor
@@ -94,7 +102,8 @@ class Tecleo:
 
 # ---------------------------------------------------------------- la línea de tiempo
 def linea_de_tiempo(mod, lang, medir):
-    escenas, final, f, docs, activo = [], None, 0, {}, None
+    escenas, final, f = [], None, 0
+    docs, activo = dict(getattr(mod, 'INICIO', {})), None   # una parte 2 empieza con el código de la 1 ya escrito
     for p in mod.GUION:
         dice, voz = (p['dice'][lang], p['voz'][lang]) if isinstance(p['dice'], dict) else (p['dice'], p['voz'])
         vd = medir(voz)
@@ -130,7 +139,7 @@ def linea_de_tiempo(mod, lang, medir):
             if c['id'] not in corridas:
                 ini = s['f0'] + round(c.get('desde', 0) * s['n'])
                 corridas[c['id']] = {'ini': ini, 'fin': 0, 'teclas': [], 'manual': [], 'docs': s['docs'],
-                                     **{k: c[k] for k in ('semilla', 'bot', 'quieto', 'lento', 'dc') if k in c}}
+                                     **{k: c[k] for k in ('semilla', 'bot', 'quieto', 'lento', 'dc', 'hasta', 'extra', 'fecha') if k in c}}
                 base = ini
             else:
                 base = s['f0']
@@ -180,7 +189,10 @@ def correr(corridas, orden, carpeta):
     trabajos, salen = [], {}
     nucleo = open(os.path.join(AQUI, 'correr.mjs'), 'rb').read()
     for cid, r in corridas.items():
-        t = {'cuadros': r['fin'] - r['ini'], **{k: r[k] for k in ('teclas', 'manual', 'semilla', 'bot', 'quieto', 'lento', 'dc') if k in r}}
+        t = {'cuadros': r['fin'] - r['ini'], **{k: r[k] for k in ('teclas', 'manual', 'semilla', 'bot', 'quieto', 'lento', 'dc', 'hasta', 'extra', 'fecha') if k in r}}
+        if 'dc' in t and 'log_de' in t['dc']:   # el motor de DC jugando el log de otra corrida (ya puesta antes en la lista)
+            de = t['dc']['log_de']
+            t['dc'] = {**{k: v for k, v in t['dc'].items() if k != 'log_de'}, 'log': salen[de] + '.json', 'desfase': r['ini'] - corridas[de]['ini']}
         if 'dc' not in t:
             t['archivos'] = [[a, r['docs'][a]] for a in orden if a in r['docs']]
         huella = hashlib.sha1(nucleo + json.dumps(t, sort_keys=True).encode()).hexdigest()[:12]
@@ -229,13 +241,18 @@ FONDO_ED, FONDO_TAB = atari(9, 0), atari(9, 1)
 def editor(archivo, abiertos, ls, nuevas, marcadas, cursor, parpadea, scroll):
     im = Image.new('RGB', (EW, EH), atari(9, 3)); d = ImageDraw.Draw(im)
     d.rectangle([4, 4, EW - 5, EH - 5], fill=FONDO_ED); d.rectangle([4, 4, EW - 5, TAB - 1], fill=FONDO_TAB)
-    x = 4
+    x, pad, botones = 4, 40, True
+    if sum(16 * len(a) + pad + 2 for a in abiertos) > EW - 110:   # muchas pestañas (la parte 2 tiene nueve)
+        pad, botones = 20, False
+        while sum(16 * len(a) + pad + 2 for a in abiertos) > EW - 8 and len(abiertos) > 1:
+            i = abiertos.index(archivo) if archivo in abiertos else 0
+            abiertos = abiertos[1:] if i > len(abiertos) // 2 else abiertos[:-1]
     for a in abiertos:   # las pestañas
-        w = 16 * len(a) + 40
+        w = 16 * len(a) + pad
         if a == archivo:
             d.rectangle([x, 4, x + w - 1, TAB - 1], fill=FONDO_ED); d.rectangle([x, 4, x + w - 1, 8], fill=PAL['cyan'])
-        texto(im, x + 20, 19, a, BLANCO if a == archivo else PAL['gray'], 2); x += w + 2
-    for i, c in enumerate(('red', 'yellow', 'lgreen')):
+        texto(im, x + pad // 2, 19, a, BLANCO if a == archivo else PAL['gray'], 2); x += w + 2
+    for i, c in enumerate(('red', 'yellow', 'lgreen') if botones else ()):
         d.rectangle([EW - 96 + 28 * i, 18, EW - 81 + 28 * i, 33], fill=PAL[c])
     # el código, en su ventana
     vent = Image.new('RGB', (EW - 8, EH - COD_Y - 4), FONDO_ED); q = ImageDraw.Draw(vent)
@@ -277,7 +294,7 @@ def renglones(ls, que):
 class Fondo:
     def __init__(self, mod, lang, escenas, corridas, total, cola):
         self.mod, self.lang, self.escenas, self.corridas, self.total, self.cola = mod, lang, escenas, corridas, total, cola
-        self.rot = ROT[lang]; self.caps = mod.CAPITULOS[lang]
+        self.rot = rotulos(mod, lang); self.caps = mod.CAPITULOS[lang]
         # los capítulos: [(cuadro en que empieza, número, nombre)]
         self.inicios = [(0, None, '')] + [(s['f0'], s['cap'], self.caps[s['cap']]) for s in escenas if s['cap'] is not None]
         cierre = next((s['f0'] for s in escenas if s['vista'] == 'dos'), None)
@@ -335,15 +352,18 @@ class Fondo:
         paneles.pega(im, img, 3, 720, 84)
         datos = [(self.rot['puntos'], e['score'], PAL['white'], 6), (self.rot['frutas'], e['eaten'], PAL['red'], 5),
                  (self.rot['largo'], len(e['body']), PAL['lgreen'], 5), (self.rot['cada'], e['interval'], PAL['yellow'], 5)]
+        if 'hambre' in e:   # la parte 2: los segundos que le quedan sin comer
+            datos.append((self.rot['hambre'], f"{math.ceil(max(0, e['hambre']) / 30)} s", PAL['red'] if e['hambre'] < 150 else PAL['gray'], 5))
         for i, (r, v, c, k) in enumerate(datos):
-            y = 100 + i * 150
+            y = 100 + i * (150 if len(datos) <= 4 else 120)
             texto(im, 60, y, r, PAL['gray'], 3); texto(im, 60, y + 46, str(v), c, k)
         texto(im, 1290, 100, self.rot['lineas'], PAL['gray'], 3)
         fin = {a: len(t.split('\n')) for a, t in self.mod.FINAL.items()}
+        paso, k, barra = (78, 3, 34) if len(self.mod.ORDEN) <= 6 else (46, 2, 22)
         for i, a in enumerate(self.mod.ORDEN):
-            y = 160 + i * 78
-            texto(im, 1290, y, a, BLANCO, 3); texto(im, 1860, y, str(fin[a]), PAL['cyan'], 3, 'r')
-            d.rectangle([1290, y + 34, 1290 + round(570 * fin[a] / self.mod.TOTAL), y + 41], fill=atari(11, 4))
+            y = 160 + i * paso
+            texto(im, 1290, y, a, BLANCO, k); texto(im, 1860, y, str(fin[a]), PAL['cyan'], k, 'r')
+            d.rectangle([1290, y + barra, 1290 + round(570 * fin[a] / self.mod.TOTAL), y + barra + 5], fill=atari(11, 4))
         texto(im, 1290, 580, self.rot['total'], PAL['gray'], 3); texto(im, 1860, 572, str(self.mod.TOTAL), PAL['yellow'], 5, 'r')
 
     def dos(self, im, f, s):
@@ -458,7 +478,7 @@ class Fondo:
                 t = (r.ini + k) / FPS
                 if principal and any(s['f0'] <= r.ini + k < s['f0'] + s['n'] for s in visto):
                     efecto(sfx, t, nombre)
-            if cid in ('lenta', 'ocho', 'vive', 'muere'):   # un paso que se oye
+            if cid in getattr(self.mod, 'PASOS_QUE_SE_OYEN', ('lenta', 'ocho', 'vive', 'muere')):   # un paso que se oye
                 for k in range(1, r.n):
                     if r.cambios[k][0] == k:
                         nota(sfx, (r.ini + k) / FPS, 520, 0.04, 'triangle', 0.22)
@@ -532,8 +552,13 @@ def logo(ruta, lang, mod, culebra):
     im.save(ruta)
 
 
+def rotulos(mod, lang):
+    """ROT, con lo que cambie el vídeo (ROT en su archivo: {idioma: {clave: texto}})."""
+    return {**ROT[lang], **getattr(mod, 'ROT', {}).get(lang, {})}
+
+
 def guion(mod, lang, escenas, final, video, wav, rms, ruta_logo, salida):
-    m = MARCA[lang]; es = []
+    m = MARCA[lang]; es = []; rot = rotulos(mod, lang)
     for i, s in enumerate(escenas):
         e = {'video': video, 'desde': s['t0'], 'completo': True, 'pixel': True, 'dur': s['seg'], 'cara': s['cara'], 'voz': s['voz']}
         if s['dice'] != s['voz']:
@@ -541,11 +566,11 @@ def guion(mod, lang, escenas, final, video, wav, rms, ruta_logo, salida):
         if i:
             e['continua'] = True
         if i == 0:
-            e['capitulo'] = ROT[lang]['intro']
+            e['capitulo'] = rot['intro']
         elif s['cap'] is not None:
             e['capitulo'] = mod.CAPITULOS[lang][s['cap']].capitalize()
         elif s['vista'] == 'dos' and escenas[i - 1]['vista'] != 'dos':
-            e['capitulo'] = ROT[lang]['cierre']
+            e['capitulo'] = rot['cierre']
         es.append(e)
     e = {'final': True, 'cara': final['cara'], 'voz': final['voz']}
     if final['dice'] != final['voz']:
@@ -579,6 +604,8 @@ def main():
     ap.add_argument('--hojas', action='store_true'); ap.add_argument('--revisar', action='store_true')
     a = ap.parse_args()
     mod = importlib.import_module(a.video); lang = a.idioma
+    if getattr(mod, 'PANELES', None):   # los dibujos propios de un vídeo (paneles2.py, el de la parte 2)
+        importlib.import_module(mod.PANELES)
     carpeta = os.path.join(AQUI, mod.CLAVE); os.makedirs(carpeta, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         os.chmod(tmp, 0o700); cab = os.path.join(tmp, 'h.txt')

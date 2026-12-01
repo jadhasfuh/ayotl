@@ -843,21 +843,27 @@ def main():
             pista = np.frombuffer(crudo, dtype=np.int16).astype(np.float32) / 32768
             pista *= mu.get('volumen', 0.07) / max(1e-6, np.sqrt(np.mean(pista ** 2)))
             fondo_ = np.zeros(n, dtype=np.float32); i0 = int(mu.get('en', inicio[0]) * SR); k = min(len(pista), n - i0)
-            fondo_[i0:i0 + k] = pista[:k]
+            fondo_[i0:i0 + k] = pista[:k]; del pista, crudo
             fade = int(0.8 * SR); fondo_[-fade:] *= np.linspace(1, 0, fade)
         else:
             fondo_ = musica(total, g.get('bpm', 92)) * g.get('volumen_musica', 1.0)
         agacha = (g.get('musica') or {}).get('agacha', 0.62)
-        mus = fondo_ * (0.9 - agacha * np.clip(hay, 0, 1))
-        mezcla = voz * 0.95 + mus
+        # mus = fondo_ * (0.9 - agacha * hay) y mezcla = voz * 0.95 + mus, con las mismas cuentas (el wav sale idéntico,
+        # byte a byte) pero en su sitio, soltando cada pista en cuanto se usa y pasando a 16 bits antes del estéreo: el
+        # estéreo en float64 y su copia por 32767 eran ~900 MB de golpe en un vídeo de 9.5 min, y el 1-dic-2026 el swap
+        # subió 1 GB en diez segundos y el vigilante paró el armado de «Programando Snake, parte 2»
+        mezcla = np.clip(hay, 0, 1); del hay
+        mezcla *= agacha; np.subtract(0.9, mezcla, out=mezcla); mezcla *= fondo_; del fondo_
+        mezcla += voz * 0.95; del voz
         mezcla /= max(1e-6, np.abs(mezcla).max() / 0.89)
+        m16 = (mezcla * 32767).astype('<i2'); del mezcla
+        crudo = np.repeat(m16[:, None], 2, axis=1).tobytes(); del m16
         wav = os.path.join(tmp, 'mezcla.wav')
-        crudo = (np.repeat(mezcla[:, None], 2, axis=1) * 32767).astype('<i2').tobytes()
         subprocess.run([FF, '-loglevel', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', wav],
                        input=crudo, check=True)
         # el audio ya está en el wav: en un vídeo de 7 min estas pistas son ~700 MB que se quedarían en memoria todo el
         # armado (15-nov-2026: con 8 GB de RAM la Mac se iba al intercambio y el disco bajaba 2 GB por vídeo)
-        del voz, hay, fondo_, mus, mezcla, crudo
+        del crudo
         # capítulos, para la descripción de YouTube
         salida = os.path.expanduser(g['salida']); os.makedirs(os.path.dirname(salida), exist_ok=True)
         caps = [{'t': round(t0 if i else 0, 1), 'titulo': e['capitulo']} for i, (e, t0) in enumerate(zip(g['escenas'], inicio)) if e.get('capitulo')]

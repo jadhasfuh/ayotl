@@ -8,13 +8,21 @@
 // - `cuadros`: cuántos, a 30 por segundo;
 // - `archivos`: [[nombre, texto]] en el orden de carga (se quitan los import y los export y se pegan). El navegador es de
 //   mentira: un canvas que sólo sabe fillStyle y fillRect (todo lo que usa el juego), requestAnimationFrame a 60 Hz, el
-//   reloj, el teclado y Math.random con `semilla`;
+//   reloj, el teclado y Math.random con `semilla`; para la parte 2, además: la fecha (`fecha`, por defecto la del estreno,
+//   el 6-dic-2026 a las 18:00), un AudioContext que no suena (lo que se oye en el vídeo son los nombres que el programa
+//   le pasa a sfx(), grabados en `sonidos`) y la consola (su último renglón va en el estado, `consola`);
 // - `teclas`: [[cuadro, code, baja]]; `manual`: [[cuadro, js]] (se evalúa dentro del programa: para ir a cámara lenta o
 //   preparar una situación); `quieto`: no se llama al bucle (sólo a lo que haya en `manual`); `lento`: cuántas veces más
-//   despacio va su reloj; `bot`: juega sola;
-// - o `dc`: {juego, mapa, semilla, param, saltar}: el juego de Daily Challenge, con su motor, jugado por el bot.
+//   despacio va su reloj; `bot`: juega sola (con `hasta`, sólo esos segundos: luego suelta las teclas); `extra`: una
+//   expresión que se evalúa en cada cuadro y va en el estado como `x`;
+// - o `dc`: {juego, mapa, semilla, param, saltar}: el juego de Daily Challenge, con su motor, jugado por el bot; o, con
+//   `log` (el .json de otra corrida que tenía `log`) y `desfase` (cuántos cuadros después empieza ésta), el motor de DC
+//   jugando ese log tick por tick, como el servidor: en cada cuadro, los mismos ticks que llevaba el programa.
+// Si el programa tiene `log` (la parte 2), el .json lleva el log entero, cuántos ticks llevaba en cada cuadro (`logn`), la
+// semilla (`seed`) y `opts.param`.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { inspect } from 'node:util';
 
 const DC = '/Users/jadhasfuh/Documents/daily challenge';
 const BTN = { UP: 1, DOWN: 2, LEFT: 4, RIGHT: 8 };
@@ -86,7 +94,7 @@ function camino(cuerpo, meta, dentro, COLS) {
   }
   return null;
 }
-function decidir(g, COLS, ROWS, muro) {
+function decidir(g, COLS, ROWS, muro = (x, y) => !!g.walls?.[y]?.[x]) {
   const dentro = (x, y) => x >= 0 && y >= 0 && x < COLS && y < ROWS && !muro(x, y);
   const cuerpo = g.body.map(b => ({ x: b.x, y: b.y }));
   const metas = [g.bicho, g.food].filter(Boolean);
@@ -113,7 +121,7 @@ function decidir(g, COLS, ROWS, muro) {
 /** Guarda los cuadros (sin repetir) y los estados (sin repetir) de un trabajo. */
 function grabadora() {
   const paleta = new Map(), imagenes = [], clave = new Map(), cuadros = [], estados = [], estado = [], sonidos = [];
-  let dim = null;
+  let dim = null, mas = {};
   return {
     cuadro({ an, al, px }) {
       dim ??= { an, al };
@@ -133,10 +141,22 @@ function grabadora() {
       estado.push(estados.length - 1);
     },
     sonido(n) { sonidos.push([cuadros.length, n]); },
+    extra(o) { mas = o; },
     guardar(salida) {
       writeFileSync(salida + '.bin', Buffer.concat(imagenes));
-      writeFileSync(salida + '.json', JSON.stringify({ ancho: dim.an, alto: dim.al, imagenes: imagenes.length, paleta: [...paleta.keys()].map(c => [c >> 16, (c >> 8) & 255, c & 255]), cuadros, estados, estado, sonidos }));
+      writeFileSync(salida + '.json', JSON.stringify({ ancho: dim.an, alto: dim.al, imagenes: imagenes.length, paleta: [...paleta.keys()].map(c => [c >> 16, (c >> 8) & 255, c & 255]), cuadros, estados, estado, sonidos, ...mas }));
     },
+  };
+}
+
+// lo que el programa le pide al audio, a la consola y al reloj, en mentira
+const nada = new Proxy(function () {}, { get: (o, k) => k === Symbol.toPrimitive ? () => 0 : k === 'then' ? undefined : nada,
+                                         apply: () => nada, construct: () => nada });
+function fechaFija(cuando) {
+  const fija = new Date(cuando).getTime();
+  return class extends Date {
+    constructor(...a) { if (a.length) super(...a); else super(fija); }
+    static now() { return fija; }
   };
 }
 
@@ -144,34 +164,52 @@ function programa(t) {
   const g = grabadora(), p = pantalla();
   const js = t.archivos.filter(([n]) => n.endsWith('.js')).map(([, s]) => s.split('\n').filter(l => !/^import .* from /.test(l)).join('\n').replace(/^export /gm, '')).join('\n');
   let reloj = 0, cola = [];
-  const oye = { keydown: [], keyup: [] };
+  const oye = { keydown: [], keyup: [] }, consola = [], oidos = [];
   const M = Object.create(Math); M.random = mulberry32(t.semilla ?? 1);
-  const f = new Function('document', 'addEventListener', 'requestAnimationFrame', 'performance', 'Math', js + '\n;return __s => eval(__s);');
-  const dentro = f({ querySelector: () => p.canvas }, (n, fn) => oye[n]?.push(fn), fn => { cola.push(fn); }, { now: () => reloj }, M);
+  const escribe = (...a) => consola.push(a.map(v => typeof v === 'string' ? v : inspect(v, { breakLength: Infinity })).join(' '));
+  const f = new Function('document', 'addEventListener', 'requestAnimationFrame', 'performance', 'Math', 'AudioContext', 'Date', 'console', '__oye',
+                         js + '\n;return __s => eval(__s);');
+  const dentro = f({ querySelector: () => p.canvas }, (n, fn) => oye[n]?.push(fn), fn => { cola.push(fn); }, { now: () => reloj }, M,
+                   nada, fechaFija(t.fecha ?? '2026-12-06T18:00:00'), { log: escribe, warn: escribe, error: escribe }, n => oidos.push(n));
   const hay = n => dentro(`typeof ${n} !== 'undefined'`);
+  const suena = hay('sfx');   // la parte 2: lo que se oye es lo que el programa le pasa a sfx()
+  if (suena) dentro('sfx = (f => n => { __oye(n); f(n); })(sfx)');
+  const conLog = hay('log') && hay('game'), logn = [];
   const tecla = (code, baja) => { for (const fn of oye[baja ? 'keydown' : 'keyup']) fn({ code }); };
-  let sostiene = null, previo = null;
+  let sostiene = null, previo = null, ultimo = null;
   for (let c = 0; c < t.cuadros; c++) {
     for (const [n, js_] of t.manual ?? []) if (n === c) dentro(js_);
     for (const [n, code, baja] of t.teclas ?? []) if (n === c) tecla(code, baja);
+    const juega = t.bot && (t.hasta == null || c < t.hasta * 30);
+    if (t.bot && !juega && sostiene) { tecla(sostiene, false); sostiene = null; }
     for (let h = 0; h < 2; h++) {   // la pantalla va a 60 Hz y el vídeo a 30
       reloj += 1000 / 60 / (t.lento ?? 1);
       if (t.quieto) continue;
-      if (t.bot && hay('game') && !dentro('game.over')) {   // el bot sostiene la tecla que toca hasta el siguiente paso
+      if (juega && hay('game') && !dentro('game.over')) {   // el bot sostiene la tecla que toca hasta el siguiente paso
         const j = dentro('game');
-        const b = decidir(j, dentro('COLS'), dentro('ROWS'), () => false);
+        const b = decidir(j, dentro('COLS'), dentro('ROWS'));
         if (b && TECLA[b] !== sostiene) { if (sostiene) tecla(sostiene, false); tecla(TECLA[b], true); sostiene = TECLA[b]; }
       }
       const toca = cola; cola = [];
       for (const fn of toca) fn(reloj);
     }
-    const e = hay('game') ? dentro('({body: game.body, dir: game.dir, nextDir: game.nextDir, tick: game.tick, interval: game.interval, eaten: game.eaten, score: game.score, over: game.over, food: game.food})') : {};
+    const e = hay('game') ? dentro('({body: game.body, dir: game.dir, nextDir: game.nextDir, tick: game.tick, interval: game.interval, eaten: game.eaten, score: game.score, over: game.over, food: game.food, bicho: game.bicho, hambre: game.hambre})') : {};
     e.held = hay('held') ? dentro('held') : 0;
-    if (previo && e.body && previo.largo && e.body.length > previo.largo) g.sonido('eat');
-    if (previo && e.over && !previo.over) g.sonido('die');
+    if (consola.length) e.consola = consola[consola.length - 1];
+    if (t.extra) e.x = dentro(t.extra);
+    if (suena) {   // lo que sonó, y en el estado el último sonido durante 12 cuadros (para que el panel lo enseñe)
+      for (const n of new Set(oidos)) { g.sonido(n); ultimo = { n, c }; }
+      oidos.length = 0;
+      if (ultimo && c - ultimo.c < 12) e.oido = ultimo.n;
+    } else {
+      if (previo && e.body && previo.largo && e.body.length > previo.largo) g.sonido('eat');
+      if (previo && e.over && !previo.over) g.sonido('die');
+    }
     previo = { largo: e.body?.length, over: e.over };
+    if (conLog) logn.push(dentro('log.length'));
     g.estado(e); g.cuadro(p.leer());
   }
+  if (conLog) g.extra({ log: dentro('log'), logn, seed: hay('seed') ? dentro('seed') : null, param: hay('opts') ? dentro('opts.param') : null });
   g.guardar(t.salida);
 }
 
@@ -181,13 +219,18 @@ async function daily(t) {
   const { COLS, ROWS } = await import(join(DC, `public/arcade/games/${t.dc.juego}.js`));
   const g = grabadora(), p = pantalla(), r = new Renderer(p.canvas);
   const Juego = claseDe(t.dc.juego);
-  const j = new Juego(t.dc.semilla, readFileSync(join(DC, 'public/content/maps', t.dc.mapa + '.txt'), 'utf8'), { param: t.dc.param ?? 0 });
+  const fuente = t.dc.log ? JSON.parse(readFileSync(t.dc.log, 'utf8')) : null;   // el log de otra corrida, para volver a jugarlo
+  const j = new Juego(t.dc.semilla ?? fuente.seed, readFileSync(join(DC, 'public/content/maps', t.dc.mapa + '.txt'), 'utf8'), { param: t.dc.param ?? fuente?.param ?? 0 });
   const paso = () => j.update(j.over ? 0 : decidir(j, COLS, ROWS, (x, y) => j.walls[y][x]));
   for (let i = 0; i < (t.dc.saltar ?? 0); i++) paso();
+  let k = 0;
   for (let c = 0; c < t.cuadros; c++) {
-    if (c) { paso(); for (const s of j.events) g.sonido(s); }
+    if (fuente) {   // los mismos ticks que llevaba el programa en ese cuadro, con sus mismas teclas
+      const meta = fuente.logn[Math.min(fuente.logn.length - 1, c + (t.dc.desfase ?? 0))];
+      for (; k < meta && !j.over; k++) { j.update(fuente.log[k]); if (c) for (const s of j.events) g.sonido(s); }
+    } else if (c) { paso(); for (const s of j.events) g.sonido(s); }
     j.render(r);
-    g.estado({ body: j.body, dir: j.dir, tick: j.tick, interval: j.interval, eaten: j.eaten, score: j.score, over: j.over, food: j.food, bicho: j.bicho, held: 0 });
+    g.estado({ body: j.body, dir: j.dir, tick: j.tick, interval: j.interval, eaten: j.eaten, score: j.score, over: j.over, food: j.food, bicho: j.bicho, hambre: j.hambre, held: 0 });
     g.cuadro(p.leer());
   }
   g.guardar(t.salida);
