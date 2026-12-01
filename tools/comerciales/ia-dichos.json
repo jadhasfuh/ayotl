@@ -41,7 +41,10 @@
   "Yo también atrapo cosas al vuelo, como esas cubetas. Lo mío son los datos, y también se me escapan.",
   "¿Qué hace un pez? ¡Nada!",
   "¿Por qué los tiburones de {juego} no usan computadora? Porque les da miedo la red.",
-  "Mis chistes son como los peces de {juego}: tardan un poquito, pero al final pican."
+  "Mis chistes son como los peces de {juego}: tardan un poquito, pero al final pican.",
+  "En {juego}, hay que estar a la altura.",
+  "¿Por qué los huevos de {juego} nunca cuentan chistes? Porque se rompen de la risa.",
+  "¿Por qué la computadora tomó clases de vuelo? Porque quería aprender a subir archivos."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -85,7 +88,10 @@
   "I'm a lot like those buckets: I love catching things. Mostly exceptions, though.",
   "Why are fish so smart? They live in schools.",
   "What did the shark in {juego} say after stealing a catch? That was fin-tastic!",
-  "I'm a lot like a fisherman. I spend all day on the net."
+  "I'm a lot like a fisherman. I spend all day on the net.",
+  "In {juego}, you have to rise to the occasion.",
+  "Why don't the eggs in {juego} tell jokes? They'd crack each other up.",
+  "Why did the computer take flying lessons? It wanted to get better at uploading."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -126,6 +132,9 @@
   "{juego}のバケツは、受け止めるのがばっちりです！バケツだけに、ばっちり！",
   "魚が、うおーっと叫びました！",
   "サメのダジャレは、さめないうちにどうぞ！",
-  "{juego}でタイが釣れたら、めでタイです！"
+  "{juego}でタイが釣れたら、めでタイです！",
+  "槍の勝負は、やりがいがあります！",
+  "{juego}の卵は、たまらなくかわいいです！",
+  "わたしは雲の上に住んでいます。クラウドですから！"
  ]
 }
