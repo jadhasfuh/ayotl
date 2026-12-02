@@ -10,11 +10,22 @@ export const dynamic = "force-dynamic";
  * migración 20261021230000_ayotl_visitas.sql para las consultas. Los eventos
  * (`e`, sólo los de `EVENTOS`) van a `ayotl.eventos` (20261030190000_ayotl_eventos.sql).
  *
+ * De qué red llegan los que juegan el reto de Daily (los que vuelven = reto − estreno):
+ *   select origen, sum(veces) filter (where evento = 'reto') as retos,
+ *          sum(veces) filter (where evento = 'estreno') as estrenos,
+ *          sum(veces) filter (where evento = 'aviso') as avisos
+ *     from ayotl.eventos where sitio = 'dc' and fecha >= current_date - 14 group by 1 order by 2 desc;
+ *
  * Vive en ayotl.dev porque es el único sitio detrás de Cloudflare: el país lo
  * pone Cloudflare en `cf-ipcountry` y la IP no se mira para nada más que para
  * frenar a quien manda cientos. Nada de lo que llega se guarda tal cual: la
  * ruta se recorta y se le quitan los identificadores, y de dónde se llegó
  * queda sólo como sitio ('google', 'ayotl.dev'…).
+ *
+ * Los enlaces que ponemos nosotros en los perfiles llevan una etiqueta de origen
+ * (`?o=tiktok`, `?o=ig`…, ver ETIQUETAS): TikTok e Instagram abren los enlaces
+ * sin decir de dónde vienen y todo caía en «directo». El navegador la manda en
+ * `q` y aquí manda sobre la referencia.
  *
  * Siempre contesta 204, pase lo que pase: el beacon no lee la respuesta y a
  * quien prueba a mano no le dice qué se aceptó.
@@ -36,6 +47,26 @@ const EXTRAS = new Set(["warzone", "kazan", "procesion", "zanei", "panpam"]);
 // 20261030190000_ayotl_eventos.sql). Un evento que no esté aquí no se anota.
 const EVENTOS: Record<string, string[]> = {
   jlptest: ["cuenta"],
+  // Daily Challenge (2-dic-2026): de qué red llega quien JUEGA, no sólo quien entra. «reto» = jugó el reto
+  // del día (una vez por día y jugador); «estreno» = es su primer día con partida (los que vuelven son
+  // reto − estreno); «aviso» = activó los avisos push. El origen es el de la PRIMERA entrada de ese navegador.
+  dc: ["reto", "estreno", "aviso"],
+};
+
+// Etiquetas de origen de nuestros enlaces (`?o=`): la clave es lo que va en el enlace, el valor es el
+// origen que se anota, el mismo nombre que saldría por la referencia (así un enlace del perfil y una
+// publicación compartida de la misma red suman juntos). Una etiqueta que no esté aquí no cuenta: nadie
+// puede escribir lo que quiera en la columna de origen.
+const ETIQUETAS: Record<string, string> = {
+  tiktok: "tiktok", tt: "tiktok",
+  ig: "instagram", instagram: "instagram",
+  yt: "youtube", youtube: "youtube",
+  fb: "facebook", facebook: "facebook",
+  x: "x", tw: "x",
+  wa: "whatsapp", whatsapp: "whatsapp",
+  threads: "threads",
+  qr: "qr",
+  correo: "correo",
 };
 
 // Lo que no es una persona con un navegador (los que no corren JS ni llegan aquí).
@@ -101,9 +132,15 @@ function limpiarRuta(r: unknown): string | null {
   return ruta.slice(0, 120) || "/";
 }
 
-/** De dónde llegó: 'interno', 'directo', 'app', 'dc' (a un juego extra desde Daily) o el sitio. */
-function origenDe(o: unknown, primera: boolean, app: boolean, host: string, sitio: string): string {
+/**
+ * De dónde llegó: 'interno', 'directo', 'app', 'dc' (a un juego extra desde Daily) o el sitio.
+ * Si el enlace traía etiqueta (`q`, de `?o=`), manda la etiqueta. 'antes' es lo que guarda el navegador
+ * de quien ya visitaba el sitio antes de que se recordara la primera entrada (sólo llega en eventos).
+ */
+function origenDe(o: unknown, primera: boolean, app: boolean, host: string, sitio: string, q?: unknown): string {
   if (!primera) return "interno";
+  const etiqueta = typeof q === "string" ? ETIQUETAS[q.toLowerCase()] : undefined;
+  if (etiqueta) return etiqueta;
   if (typeof o !== "string" || !o) return app ? "app" : "directo";
   let h = o.toLowerCase();
   const desdeApp = h.startsWith("android-app:");
@@ -143,7 +180,7 @@ export async function POST(req: Request) {
     const base = ayotl();
     if (!sitio || !evento || !base) return nada();
     const { error } = await base.rpc("sumar_evento", {
-      p_sitio: sitio, p_evento: evento, p_origen: origenDe(c.o, true, app, host, sitio), p_pais: paisLimpio, p_app: app,
+      p_sitio: sitio, p_evento: evento, p_origen: origenDe(c.o, true, app, host, sitio, c.q), p_pais: paisLimpio, p_app: app,
     });
     if (error) console.warn("evento:", error.message);
     return nada();
@@ -159,7 +196,7 @@ export async function POST(req: Request) {
   const { error } = await base.rpc("sumar_visita", {
     p_sitio: sitio,
     p_ruta: ruta,
-    p_origen: origenDe(c.o, primera, app, host, sitio),
+    p_origen: origenDe(c.o, primera, app, host, sitio, c.q),
     p_app: app,
     p_nuevo: c.n === true,
     p_pais: paisLimpio,
