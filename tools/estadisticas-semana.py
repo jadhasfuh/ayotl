@@ -7,14 +7,14 @@ de todas las apps de la última semana» y «pon las mejoras que detectes para e
 El periodo son los N días de México (7 por omisión; --dias 15 para la quincena, 5-nov-2026) que acaban en --hasta (por
 omisión, ayer), y se compara con los N días anteriores.
 De dónde sale cada cosa (ninguna llave se imprime):
-- Visitas de los 7 sitios: ayotl.visitas_por_dia / visitantes / visitas (la base compartida, llave secreta de
-  jlptest/.env.local). Las apps nativas (Kazan, War Zone, La procesión) no cuentan: su dominio es localhost.
+- Visitas de los 7 sitios: ayotl.visitas_por_dia / visitantes / visitas (la base compartida, hoy en el VPS: URL y llave secreta
+  de jlptest/.env.local). Las apps nativas (Kazan, War Zone, La procesión) no cuentan: su dominio es localhost.
 - Daily Challenge: arcade.partidas (las del reto: partidas, jugadores, reintentos), perfiles nuevos y prácticas.
 - jlptest: perfiles nuevos y el evento «cuenta» de ayotl.eventos.
 - War Zone: warzone.salas y jugadores, con la llave pública del juego (como el juego mismo).
 - Kazan: /rondas del servidor (desde el 2-nov-2026 apunta cada ronda del reto: personas, aparatos, entradas).
 - ZANEI: arcade.zanei_ranking (los récords del modo arcade que se mandan al ranking mundial, desde el 4-nov-2026).
-- Mercadito: menu_eventos y altas de su propia base (~/.pgpass, línea 1), sólo conteos.
+- Mercadito: menu_eventos y altas de su propia base (en el VPS desde el 2-dic-2026, por ssh), sólo conteos.
 - YouTube: el canal y sus vídeos con el permiso de ttcode. La API de datos no da vistas por semana, así que cada
   corrida guarda una foto de las vistas de cada vídeo en tools/estadisticas/ (fuera de git) y la semana sale de
   restar la foto más cercana de 7 días antes; sin foto previa, sólo los totales y lo publicado en la semana.
@@ -156,12 +156,13 @@ def main():
 
     # ---- Mercadito ----
     print('## Mercadito')
-    mdb = subprocess.run(['awk', '-F:', 'NR==1{printf "postgresql://%s@%s:%s/%s",$4,$1,$2,$3}', f'{HOME}/.pgpass'], capture_output=True, text=True).stdout
     q = (f"select tipo, count(*), count(distinct session_id) from menu_eventos where created_at >= '{T0}' and created_at < '{T1}' group by 1 order by 2 desc;"
          f"select 'previa', count(*) from menu_eventos where created_at >= '{TA}' and created_at < '{T0}';"
          f"select 'usuarios', count(*) from usuarios where created_at >= '{T0}' and created_at < '{T1}';"
          f"select 'pedidos', count(*) from pedidos where created_at >= '{T0}' and created_at < '{T1}';")
-    r = subprocess.run(['/opt/homebrew/opt/libpq/bin/psql', mdb, '-At', '-F', ' ', '-c', q], capture_output=True, text=True)
+    # Desde el 2-dic-2026 la base de Mercadito vive en el VPS (base «mercadito» del Postgres propio): se consulta por ssh.
+    r = subprocess.run(['ssh', '-o', 'BatchMode=yes', 'root@209.145.59.253', 'docker exec -i supabase-db psql -U supabase_admin -d mercadito -X -At -F " "'],
+                       input=q, capture_output=True, text=True)
     for l in (r.stdout or r.stderr).strip().splitlines():
         print(f'- {l}')
     print()
