@@ -56,7 +56,7 @@ export const PROGRAMANDO: Programando[] = [
       en: "This is the video's code, as is: the one from [part 1](/en/learn/snake/codigo/parte-1) turned into [Daily Challenge's Snake](https://dailychallenge.click/juegos/snake), with the same names and the same logic. The map is text, with its walls; the randomness comes from a seed, today's date, so today every game starts the same (and tomorrow, another); every day three extra walls show up; every five fruits a bonus bug appears, and thirty seconds without eating end the game. When you crash, `verifyRun` replays the game with the very same keys, like the server, and writes the result to the browser's console.",
     },
     archivo: "snake-2.html",
-    video: null,
+    video: { es: { id: "FtoClcs76dA", desde: "2026-12-06T18:00:00-06:00" }, en: { id: "p-X5VCn5SPI", desde: "2026-12-06T18:20:00-06:00" } },
     archivos: parte2.archivos,
     lineas: parte2.lineas,
     junto: parte2.junto,
