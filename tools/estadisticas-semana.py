@@ -112,11 +112,21 @@ def main():
     pr = rest(f'practicas?select=fecha,partidas&fecha=gte.{A}&fecha=lte.{F}', 'arcade')
     print('## Daily Challenge')
     print(f'- partidas del reto: {len(x)}{cambio(len(x), len(xp))}, de {jug} jugadores (antes {len({p["usuario"] for p in xp})}); {sum(p["intento"] > 1 for p in x)} con ticket')
-    print(f'- perfiles nuevos: {nuevos} (antes {len(perf) - nuevos}); prácticas: {sum(p["partidas"] for p in pr if sem(p["fecha"]))}\n')
+    print(f'- perfiles nuevos: {nuevos} (antes {len(perf) - nuevos}); prácticas: {sum(p["partidas"] for p in pr if sem(p["fecha"]))}')
+    # De qué red llega quien JUEGA (eventos de DC en ayotl.eventos, desde el 2-dic-2026): el origen es el de la
+    # primera entrada de ese navegador (o la etiqueta ?o= del enlace del perfil). Los que vuelven = retos − estrenos.
+    evdc = rest(f'eventos?select=evento,origen,veces&sitio=eq.dc&fecha=gte.{I}&fecha=lte.{F}', 'ayotl')
+    red = defaultdict(Counter)
+    for e in evdc:
+        red[e['origen']][e['evento']] += e['veces']
+    if red:
+        print('- de qué red llegan los que juegan (retos/estrenos/avisos activados): '
+              + ', '.join(f'{o} {c["reto"]}/{c["estreno"]}/{c["aviso"]}' for o, c in sorted(red.items(), key=lambda x: -x[1]['reto'])))
+    print()
 
     # ---- jlptest ----
     jl = rest(f'perfiles?select=creado&creado=gte.{TA}&creado=lt.{T1}')
-    ev = rest(f'eventos?select=fecha,evento,veces&fecha=gte.{I}&fecha=lte.{F}', 'ayotl')
+    ev = rest(f'eventos?select=fecha,evento,veces&sitio=eq.jlptest&fecha=gte.{I}&fecha=lte.{F}', 'ayotl')
     print('## jlptest')
     print(f'- cuentas nuevas: {sum(p["creado"] >= T0 for p in jl)} (antes {sum(p["creado"] < T0 for p in jl)}); total {len(rest("perfiles?select=id"))}')
     print(f'- evento «cuenta» en ayotl.eventos: {sum(e["veces"] for e in ev if e["evento"] == "cuenta")}\n')
