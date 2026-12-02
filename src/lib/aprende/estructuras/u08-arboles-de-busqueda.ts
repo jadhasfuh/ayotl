@@ -42,6 +42,7 @@ export const U08: Unidad = {
   lecciones: [
     {
       id: "bst-buscar-insertar",
+      video: { es: { id: "Lca_wZQXz9Q", desde: "2026-12-06T16:00:00-06:00" }, en: { id: "XBs1LXLOYPA", desde: "2026-12-06T16:20:00-06:00" } },
       titulo: { es: "Buscar e insertar en un BST", en: "Searching and inserting in a BST" },
       resumen: {
         es: "Menores a la izquierda, mayores a la derecha: la regla que deja buscar descartando medio árbol en cada paso.",

@@ -3924,5 +3924,56 @@
   "idioma": "ja",
   "id": "DclUv4JoNsw",
   "en_tiktok": "2026-12-05T19:40:00-06:00"
+ },
+ {
+  "clave": "algoritmos-bst",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/estructuras-de-datos/bst-buscar-insertar",
+  "video": "salida/algoritmos-bst.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-06T16:00:00-06:00",
+  "titulo": "ALGORITMOS: El árbol binario de búsqueda en 1 minuto #Shorts",
+  "descripcion": "El árbol binario de búsqueda en 1 minuto: menores a la izquierda, mayores a la derecha. Para insertar, cada número se compara y baja hasta caer en un hueco vacío; el primero que entra es la raíz. Buscar es lo mismo: comparar y bajar, y cada paso descarta un lado entero. En el árbol de 8, 3, 10, 1, 6, 14, 4 y 7, el 7 sale en 4 pasos y el 10 y el 14 ni se miran; el 5 llega a un hueco vacío: no está. Recorrido en orden (izquierda, nodo, derecha), sale ordenado. Si está repartido, entre un millón de números se busca en 20 pasos: O(log n); pero si los datos llegan ya ordenados, el árbol se vuelve una lista y cuesta O(n). Por eso existen los árboles que se equilibran solos, como el AVL, de 1962. LeIA lo explica con el código en JavaScript línea por línea, y la lección con este mismo código se puede probar en el navegador.",
+  "cierre": "#Algoritmos #EstructurasDeDatos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "estructuras de datos",
+   "árbol binario de búsqueda",
+   "árbol binario",
+   "BST",
+   "árbol AVL",
+   "recursión",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ],
+  "id": "Lca_wZQXz9Q"
+ },
+ {
+  "clave": "algoritmos-bst-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/estructuras-de-datos/bst-buscar-insertar",
+  "video": "salida/algoritmos-bst-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-06T16:20:00-06:00",
+  "titulo": "ALGORITHMS: The binary search tree in 1 minute #Shorts",
+  "descripcion": "The binary search tree in 1 minute: smaller to the left, bigger to the right. To insert, each number compares and goes down until it falls into an empty gap; the first one in is the root. Searching is the same: compare and go down, and each step discards a whole side. In the tree of 8, 3, 10, 1, 6, 14, 4 and 7, 7 shows up in 4 steps and 10 and 14 are never looked at; 5 reaches an empty gap: it's not there. Walk it in order (left, node, right) and it comes out sorted. Balanced, searching among a million numbers takes 20 steps: O(log n); but if the data arrives already sorted, the tree turns into a list and it costs O(n). That's why there are trees that balance themselves, like the AVL tree, from 1962. LeIA walks through the JavaScript code line by line, and the lesson with this same code runs in your browser.",
+  "cierre": "#Algorithms #DataStructures #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "data structures",
+   "binary search tree",
+   "binary tree",
+   "BST",
+   "AVL tree",
+   "recursion",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ],
+  "id": "XBs1LXLOYPA"
  }
 ]
