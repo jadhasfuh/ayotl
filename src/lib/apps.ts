@@ -389,9 +389,9 @@ export const APPS: App[] = [
     // Juego de soltar y fusionar panes, noveno producto (27-nov-2026): pixel art
     // de 16 colores estilo PC-98, en negro y rosa. Es un DEMO EN PRUEBAS que se
     // juega en la web dentro de Daily Challenge como «juego extra»; la app con
-    // AdMob (dev.ayotl.panpam en Android y en iOS) todavía no está en ninguna
-    // tienda. La insignia de Google Play saldrá sola con paquetePlay; para la de
-    // la App Store falta añadir appStoreId el día que exista. Las cifras salen
+    // AdMob (dev.ayotl.panpam) es SÓLO PARA ANDROID: Apple la rechazó por 4.3(a)
+    // y desde el 2-dic-2026 PanPam! es Android y web, sin iOS. La insignia de
+    // Google Play saldrá sola con paquetePlay. Las cifras salen
     // del código: www/game/config.js (la cadena), www/core/paleta.js y
     // www/game/textos.js del repo ayotl-drop.
     id: "panpam",
@@ -400,7 +400,6 @@ export const APPS: App[] = [
     url: "https://dailychallenge.click/panpam",
     ficha: "https://dailychallenge.click/juegos/panpam",
     paquetePlay: "dev.ayotl.panpam",
-    bundleIos: "dev.ayotl.panpam",
     acento: "tierra",
     lema: {
       es: "Suelta panes, junta dos iguales y hazlos crecer hasta la gran Ayotl dorada.",
