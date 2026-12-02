@@ -3866,5 +3866,60 @@
   "idioma": "ja",
   "id": "LqEm4uxmI2c",
   "en_tiktok": "2026-12-04T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-01",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-01.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-03T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 1 de diciembre: 2,410 puntos en NIBBLER 🕹️ #shorts",
+  "descripcion": "El mejor del 1 de diciembre en Daily Challenge fue ADRIAN, con 2,410 puntos en NIBBLER. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "NIBBLER"
+  ],
+  "id": "1BpKORGbJik"
+ },
+ {
+  "clave": "mejor-2026-12-01-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-01-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-03T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 1: 2,410 points in NIBBLER 🕹️ #shorts",
+  "descripcion": "The best run of December 1 on Daily Challenge was by ADRIAN, with 2,410 points in NIBBLER. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "NIBBLER"
+  ],
+  "idioma": "en",
+  "id": "Jq8nLj8K95A"
+ },
+ {
+  "clave": "mejor-2026-12-01-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-01-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-03T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月1日のベスト、NIBBLERで2,410点 🕹️ #shorts",
+  "descripcion": "12月1日のDaily Challengeでいちばんだったのは、NIBBLERで2,410点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "ニブラー"
+  ],
+  "idioma": "ja",
+  "id": "DclUv4JoNsw"
  }
 ]

@@ -44,7 +44,10 @@
   "Mis chistes son como los peces de {juego}: tardan un poquito, pero al final pican.",
   "En {juego}, hay que estar a la altura.",
   "¿Por qué los huevos de {juego} nunca cuentan chistes? Porque se rompen de la risa.",
-  "¿Por qué la computadora tomó clases de vuelo? Porque quería aprender a subir archivos."
+  "¿Por qué la computadora tomó clases de vuelo? Porque quería aprender a subir archivos.",
+  "¿Qué le dijo la víbora de {juego} a su cola? Ya deja de seguirme, que me pones nerviosa.",
+  "¿Qué come una IA? Bytes, a mordiditas.",
+  "Yo también crezco con cada bocado, pero lo mío es comer datos."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -91,7 +94,10 @@
   "I'm a lot like a fisherman. I spend all day on the net.",
   "In {juego}, you have to rise to the occasion.",
   "Why don't the eggs in {juego} tell jokes? They'd crack each other up.",
-  "Why did the computer take flying lessons? It wanted to get better at uploading."
+  "Why did the computer take flying lessons? It wanted to get better at uploading.",
+  "Why is the snake in {juego} so good at math? Because it's an adder.",
+  "I only nibble on data. Bit by bit.",
+  "What did the snake in {juego} say to its tail? Quit following me!"
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -135,6 +141,9 @@
   "{juego}でタイが釣れたら、めでタイです！",
   "槍の勝負は、やりがいがあります！",
   "{juego}の卵は、たまらなくかわいいです！",
-  "わたしは雲の上に住んでいます。クラウドですから！"
+  "わたしは雲の上に住んでいます。クラウドですから！",
+  "ヘビーなヘビです！",
+  "{juego}のヘビは、食べるたびに、のびのびしています！",
+  "わたしのバイトは、データをかじることです！"
  ]
 }
