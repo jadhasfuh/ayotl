@@ -281,7 +281,7 @@ export const A03: Unidad = {
       retos: ["number-of-islands", "rotting-oranges"],
       enlaces: [
         { url: "/aprende/estructuras-de-datos/pilas", texto: { es: "Pilas, en «Estructuras de datos»", en: "Stacks, in \"Data structures\"" } },
-        { url: "https://dailychallenge.click/juegos/qix", texto: { es: "Qix, en Daily Challenge: usa este algoritmo", en: "Qix, on Daily Challenge: it uses this algorithm" } },
+        { url: "https://dailychallenge.click/juegos/parcelas", texto: { es: "Parcelas, en Daily Challenge: usa este algoritmo", en: "Parcelas, on Daily Challenge: it uses this algorithm" } },
         { url: "https://es.wikipedia.org/wiki/Algoritmo_de_relleno_por_difusi%C3%B3n", texto: { es: "Relleno por difusión (Wikipedia)", en: "Flood fill (Wikipedia, Spanish)" } },
       ],
       pasos: [
@@ -379,10 +379,10 @@ export const A03: Unidad = {
         },
         {
           tipo: "explica",
-          titulo: { es: "Para qué sirve: Qix y contar islas", en: "What it's for: Qix and counting islands" },
+          titulo: { es: "Para qué sirve: Parcelas y contar islas", en: "What it's for: Parcelas and counting islands" },
           texto: {
-            es: "En [Qix](https://dailychallenge.click/juegos/qix), de Daily Challenge, cuando cierras una línea el juego **rellena** cada pedazo que quedó sin dueño, con una pila como la de aquí, y le pone un número. Luego mira en cuáles anda el bicho: ésos se quedan libres y **los demás son tuyos**.\n\nLo mismo sirve para **contar regiones**: recorre las casillas y, cada vez que encuentres una sin pintar, rellénala entera y suma uno. Es el problema de «contar islas», un clásico de las entrevistas.",
-            en: "In [Qix](https://dailychallenge.click/juegos/qix), on Daily Challenge, when you close a line the game **fills** each unclaimed piece, with a stack like this one, and gives it a number. Then it checks which ones the creature is in: those stay free and **the rest are yours**.\n\nThe same works for **counting regions**: go over the cells and, each time you find one that's not painted, fill all of it and add one. It's the \"number of islands\" problem, an interview classic.",
+            es: "En [Parcelas](https://dailychallenge.click/juegos/parcelas), de Daily Challenge, cuando cierras una línea el juego **rellena** cada pedazo que quedó sin dueño, con una pila como la de aquí, y le pone un número. Luego mira en cuáles anda el bicho: ésos se quedan libres y **los demás son tuyos**.\n\nLo mismo sirve para **contar regiones**: recorre las casillas y, cada vez que encuentres una sin pintar, rellénala entera y suma uno. Es el problema de «contar islas», un clásico de las entrevistas.",
+            en: "In [Parcelas](https://dailychallenge.click/juegos/parcelas), on Daily Challenge, when you close a line the game **fills** each unclaimed piece, with a stack like this one, and gives it a number. Then it checks which ones the creature is in: those stay free and **the rest are yours**.\n\nThe same works for **counting regions**: go over the cells and, each time you find one that's not painted, fill all of it and add one. It's the \"number of islands\" problem, an interview classic.",
           },
           programa: {
             codigo: {
