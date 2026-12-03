@@ -3314,7 +3314,8 @@
    "LeIA",
    "Ayotl"
   ],
-  "id": "FtoClcs76dA"
+  "id": "FtoClcs76dA",
+  "en_tiktok": "2026-12-06T18:00:00-06:00"
  },
  {
   "clave": "programando-snake-2-en",
@@ -3343,7 +3344,8 @@
    "LeIA",
    "Ayotl"
   ],
-  "id": "p-X5VCn5SPI"
+  "id": "p-X5VCn5SPI",
+  "en_tiktok": "2026-12-06T18:20:00-06:00"
  },
  {
   "clave": "anecdota-atari",
@@ -4052,7 +4054,8 @@
    "CUEVA"
   ],
   "miniatura": "salida/mejor-2026-12-02.jpg",
-  "id": "pRpBoXuXh8g"
+  "id": "pRpBoXuXh8g",
+  "en_tiktok": "2026-12-06T19:00:00-06:00"
  },
  {
   "clave": "mejor-2026-12-02-en",
@@ -4072,7 +4075,8 @@
   ],
   "idioma": "en",
   "miniatura": "salida/mejor-2026-12-02-en.jpg",
-  "id": "-5S8xleJxhU"
+  "id": "-5S8xleJxhU",
+  "en_tiktok": "2026-12-06T19:20:00-06:00"
  },
  {
   "clave": "mejor-2026-12-02-ja",
@@ -4091,6 +4095,7 @@
   ],
   "idioma": "ja",
   "miniatura": "salida/mejor-2026-12-02-ja.jpg",
-  "id": "RFpIbnJs_ro"
+  "id": "RFpIbnJs_ro",
+  "en_tiktok": "2026-12-06T19:40:00-06:00"
  }
 ]
