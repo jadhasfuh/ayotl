@@ -4034,5 +4034,63 @@
   ],
   "id": "XBs1LXLOYPA",
   "en_tiktok": "2026-12-06T16:20:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-02",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-02.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-04T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 2 de diciembre: 7,640 puntos en CUEVA 🕹️",
+  "descripcion": "El mejor del 2 de diciembre en Daily Challenge fue IXTEMO, con 7,640 puntos en CUEVA. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "CUEVA"
+  ],
+  "miniatura": "salida/mejor-2026-12-02.jpg",
+  "id": "pRpBoXuXh8g"
+ },
+ {
+  "clave": "mejor-2026-12-02-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-02-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-04T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 2: 7,640 points in CUEVA 🕹️",
+  "descripcion": "The best run of December 2 on Daily Challenge was by IXTEMO, with 7,640 points in CUEVA. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "CUEVA"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-02-en.jpg",
+  "id": "-5S8xleJxhU"
+ },
+ {
+  "clave": "mejor-2026-12-02-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-02-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-04T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月2日のベスト、CUEVAで7,640点 🕹️",
+  "descripcion": "12月2日のDaily Challengeでいちばんだったのは、CUEVAで7,640点のIXTEMOさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "クエバ"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-02-ja.jpg",
+  "id": "RFpIbnJs_ro"
  }
 ]

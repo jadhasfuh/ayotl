@@ -47,7 +47,10 @@
   "¿Por qué la computadora tomó clases de vuelo? Porque quería aprender a subir archivos.",
   "¿Qué le dijo la víbora de {juego} a su cola? Ya deja de seguirme, que me pones nerviosa.",
   "¿Qué come una IA? Bytes, a mordiditas.",
-  "Yo también crezco con cada bocado, pero lo mío es comer datos."
+  "Yo también crezco con cada bocado, pero lo mío es comer datos.",
+  "En {juego}, la luciérnaga sí que se luce.",
+  "¿Por qué la luciérnaga de {juego} saca puros dieces? Porque es muy brillante.",
+  "Yo, como las luciérnagas, también tengo mis momentos de lucidez."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -97,7 +100,10 @@
   "Why did the computer take flying lessons? It wanted to get better at uploading.",
   "Why is the snake in {juego} so good at math? Because it's an adder.",
   "I only nibble on data. Bit by bit.",
-  "What did the snake in {juego} say to its tail? Quit following me!"
+  "What did the snake in {juego} say to its tail? Quit following me!",
+  "Firefly jokes? I glow for it.",
+  "Why did the firefly in {juego} get good grades? It was very bright.",
+  "Why did the AI explore the cave? It wanted to get deeper into deep learning."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -144,6 +150,9 @@
   "わたしは雲の上に住んでいます。クラウドですから！",
   "ヘビーなヘビです！",
   "{juego}のヘビは、食べるたびに、のびのびしています！",
-  "わたしのバイトは、データをかじることです！"
+  "わたしのバイトは、データをかじることです！",
+  "洞窟で、どうくつろぐ？",
+  "{juego}のホタルを見ると、ほっとします！ホタルだけに！",
+  "人工知能のわたしも、ホタルに負けず、ピカッとひらめきます！"
  ]
 }
