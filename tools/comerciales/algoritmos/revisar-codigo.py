@@ -4,7 +4,8 @@
 el vídeo enseña el MISMO programa que la lección: cuando un renglón no cabe en el teléfono se parte en dos, pero no
 se reescribe. Así que se comparan sin espacios, sin saltos y sin comentarios: el del vídeo tiene que estar entero
 dentro del archivo de la lección. Si el episodio trae PIEZAS (2-dic-2026, el árbol binario de búsqueda: insertar, buscar e
-inorden no caben juntas en el teléfono y el editor las enseña por turnos), se revisa cada una.
+inorden no caben juntas en el teléfono y el editor las enseña por turnos; 3-dic, el montículo: meter, subir, sacar y bajar),
+se revisa cada una.
 
   python3 tools/comerciales/algoritmos/revisar-codigo.py     # sale con 1 si alguno no cuadra
 """
@@ -25,7 +26,7 @@ def main():
     mal = 0
     for ruta in sorted(glob.glob(os.path.join(AQUI, '*.py'))):
         nombre = os.path.basename(ruta)[:-3]
-        if nombre in ('armar', 'renderizador', 'cajas', 'punteros', 'rejilla', 'pintura', 'celulas', 'torres', 'numeros', 'arbol', 'revisar-codigo'):
+        if nombre in ('armar', 'renderizador', 'cajas', 'punteros', 'rejilla', 'pintura', 'celulas', 'torres', 'numeros', 'arbol', 'monton', 'revisar-codigo'):
             continue
         spec = importlib.util.spec_from_file_location(nombre, ruta); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
         codigos = m.CODIGO if isinstance(m.CODIGO, dict) else {'es': m.CODIGO}

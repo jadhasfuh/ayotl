@@ -43,6 +43,7 @@ import celulas   # noqa: E402
 import torres   # noqa: E402
 import numeros   # noqa: E402
 import arbol   # noqa: E402
+import monton   # noqa: E402
 
 # la vista de cada algoritmo: las barras de siempre; con VISTA = 'cajas' en su archivo, la pila y la cola; con
 # VISTA = 'punteros', las barras de un arreglo ordenado con izq, der y medio (la búsqueda binaria); con
@@ -50,10 +51,12 @@ import arbol   # noqa: E402
 # rellena con su pila al lado (el flood fill); con VISTA = 'celulas', un tablero de casillas vivas y muertas (el Juego de
 # la vida); con VISTA = 'torres', tres postes con discos y la pila de llamadas al lado (las Torres de Hanói); con
 # VISTA = 'numeros', la cuadrícula del 1 al N que se va tachando (la criba de Eratóstenes); con VISTA = 'arbol', un árbol
-# binario que se dibuja nodo a nodo, con el código en piezas (el árbol binario de búsqueda)
+# binario que se dibuja nodo a nodo, con el código en piezas (el árbol binario de búsqueda); con VISTA = 'monton', un arreglo
+# y el árbol que guarda, los dos a la vez, con el código en piezas que se llaman entre sí (el montículo)
 FONDOS = {'barras': R.Fondo, 'cajas': cajas.FondoCajas, 'punteros': punteros.FondoPunteros,
           'rejilla': rejilla.FondoRejilla, 'pintura': pintura.FondoPintura, 'celulas': celulas.FondoCelulas,
-          'torres': torres.FondoTorres, 'numeros': numeros.FondoNumeros, 'arbol': arbol.FondoArbol}
+          'torres': torres.FondoTorres, 'numeros': numeros.FondoNumeros, 'arbol': arbol.FondoArbol,
+          'monton': monton.FondoMonton}
 
 PY = os.path.expanduser('~/Documents/code challenge/.venv/bin/python')
 VOZ = {'es': ('es-US-Chirp3-HD-Achernar', 'es-US'), 'en': ('en-US-Chirp3-HD-Achernar', 'en-US'), 'ja': ('ja-JP-Chirp3-HD-Achernar', 'ja-JP')}
@@ -69,7 +72,10 @@ PESO = {'pasada': 0.35, 'compara': 1.0, 'cambia': 1.0, 'mueve': 1.0, 'coloca': 0
         'torre': 1.0, 'disco': 1.6, 'prohibe': 4.0, 'bloque': 2.0, 'llama': 0.8, 'base': 1.0, 'vuelve': 0.6,   # torres.py
         'examina': 1.0, 'salta': 0.8, 'primo': 1.2, 'tacha': 1.0, 'excede': 2.5, 'pasa': 0.1, 'ola': 1.0,   # numeros.py
         'arbol': 0.3, 'brota': 3.0, 'inserta': 0.6, 'baja': 1.0, 'cuelga': 1.0, 'sube': 0.3, 'busca': 0.6, 'visita': 0.5,
-        'gira': 1.0, 'halla': 1.6, 'nulo': 1.8, 'recorre': 0.5, 'vacio': 0.25, 'anota': 0.8, 'entrega': 1.6}   # arbol.py
+        'gira': 1.0, 'halla': 1.6, 'nulo': 1.8, 'recorre': 0.5, 'vacio': 0.25, 'anota': 0.8, 'entrega': 1.6,   # arbol.py
+        'monton': 0.3, 'aparece': 3.0, 'regla': 0.6, 'pisos': 2.4, 'hijos': 1.5, 'padre_de': 1.5, 'push': 1.0, 'invoca': 0.4,
+        'subir': 0.5, 'padre': 0.6, 'cotejo': 1.0, 'trueque': 1.0, 'avanza': 0.4, 'queda': 0.9, 'minimo': 0.8, 'quita': 0.9,
+        'raiz': 1.1, 'agota': 0.4, 'bajar': 0.5, 'izqder': 0.7, 'elige': 0.8, 'regresa': 0.8, 'ordena': 0.4}   # monton.py
 MINIMO = {'pasada': 0.08, 'compara': 0.1, 'cambia': 0.12, 'mueve': 0.12, 'coloca': 0.08, 'fija': 0.12, 'marca': 0.1,
           'linea': 0.08, 'rango': 0.1, 'fin': 1.3,
           'caso': 0.3, 'lee': 0.15, 'mete': 0.3, 'saca': 0.6, 'resultado': 0.6, 'imprime': 0.4,
@@ -78,7 +84,10 @@ MINIMO = {'pasada': 0.08, 'compara': 0.1, 'cambia': 0.12, 'mueve': 0.12, 'coloca
           'torre': 0.3, 'disco': 0.15, 'prohibe': 1.5, 'bloque': 0.6, 'llama': 0.08, 'base': 0.15, 'vuelve': 0.06,
           'examina': 0.1, 'salta': 0.1, 'primo': 0.12, 'tacha': 0.04, 'excede': 1.0, 'pasa': 0.03, 'ola': 0.3,
           'arbol': 0.1, 'brota': 1.2, 'inserta': 0.08, 'baja': 0.12, 'cuelga': 0.15, 'sube': 0.05, 'busca': 0.1, 'visita': 0.08,
-          'gira': 0.12, 'halla': 0.4, 'nulo': 0.5, 'recorre': 0.06, 'vacio': 0.04, 'anota': 0.12, 'entrega': 0.5}
+          'gira': 0.12, 'halla': 0.4, 'nulo': 0.5, 'recorre': 0.06, 'vacio': 0.04, 'anota': 0.12, 'entrega': 0.5,
+          'monton': 0.1, 'aparece': 1.0, 'regla': 0.12, 'pisos': 0.9, 'hijos': 0.4, 'padre_de': 0.4, 'push': 0.12, 'invoca': 0.04,
+          'subir': 0.05, 'padre': 0.06, 'cotejo': 0.1, 'trueque': 0.12, 'avanza': 0.04, 'queda': 0.1, 'minimo': 0.08,
+          'quita': 0.1, 'raiz': 0.14, 'agota': 0.04, 'bajar': 0.05, 'izqder': 0.06, 'elige': 0.08, 'regresa': 0.1, 'ordena': 0.1}
 # la tarjeta final (la de comercial.py): la serie y la dirección de las lecciones
 MARCA = {'es': {'sitio': 'ayotl.dev/aprende', 'pie': 'Gratis, sin cuenta y en el navegador'},
          'en': {'sitio': 'ayotl.dev/en/learn', 'pie': 'Free, no account, in your browser'}}
