@@ -307,6 +307,13 @@ def minutos(m, lang):
     return f"{m} {('minuto' if m == 1 else 'minutos') if lang == 'es' else ('minute' if m == 1 else 'minutes')}"
 
 
+def voz_juego(info, datos):
+    """Cómo se dice el nombre del juego en cada idioma. Manda el título que pinta Daily Challenge (`info['titulo']`):
+    desde el 2-dic-2026 los juegos tienen nombre propio y su pronunciación va en `voz_por_titulo` de
+    datos-juegos.json; un título que no esté ahí (el de antes del cambio, o un juego que no cambió) usa la `voz` del juego."""
+    return datos.get('voz_por_titulo', {}).get(info['titulo']) or datos['juegos'][info['juego']]['voz']
+
+
 def nombre_de(n, lang, datos):
     """Cómo se pronuncia el nombre de un jugador: el de datos-juegos.json o, salvo en japonés, el mismo en Título."""
     v = (datos['nombres'].get(n) or {}).get(lang)
@@ -339,9 +346,10 @@ def guion(fecha, lang, info, datos, video, medir, ia=None):
     tx = TEXTOS[lang]; j = datos['juegos'][info['juego']]
     T = info['fin']; pts = info['puntaje']
     nombre_voz = nombre_de(info['nombre'], lang, datos)
-    juego_dice = j['voz']['ja'] if lang == 'ja' else info['titulo']
+    voz = voz_juego(info, datos)
+    juego_dice = voz['ja'] if lang == 'ja' else info['titulo']
     valores = {'leia': tx['leia'], 'dc': tx['dc'], 'sitio': tx['sitio'], 'fecha': (fecha_de(date.fromisoformat(fecha), lang),) * 2,
-               'nombre': (info['nombre'], nombre_voz), 'juego': (juego_dice, j['voz'][lang]),
+               'nombre': (info['nombre'], nombre_voz), 'juego': (juego_dice, voz[lang]),
                'pts': (f'{pts:,}', str(pts)), 'seg': (str(round(T)),) * 2, 'dur': (duracion(T, lang),) * 2}
     corta, larga = T < CORTA, T > LARGA
     lineas = [('feliz', marcar(tx['intro'] if nombre_voz else tx['intro_sin_nombre'], valores))]
@@ -562,7 +570,7 @@ def entrada(fecha, lang, info, datos, publicar, segundos):
     else:
         titulo = f'DAILY CHALLENGE: {fecha_de(f, "ja")}のベスト、{t}で{pts}点 🕹️{short}'
         desc = f'{fecha_de(f, "ja")}のDaily Challengeでいちばんだったのは、{t}で{pts}点の{n}さん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。'
-        etiquetas, cierre = ['Daily Challenge', 'レトロゲーム', 'アーケード', datos['juegos'][info['juego']]['voz']['ja']], '#DailyChallenge #レトロゲーム #アーケード'
+        etiquetas, cierre = ['Daily Challenge', 'レトロゲーム', 'アーケード', voz_juego(info, datos)['ja']], '#DailyChallenge #レトロゲーム #アーケード'
     v = {'clave': f'mejor-{fecha}{SUF[lang]}', 'app': 'dc', 'video': f'salida/mejor-{fecha}{SUF[lang]}.mp4', 'categoria': '20',
          'publicar': f'{publicar}T{HORA[lang]}:00-06:00', 'titulo': titulo, 'descripcion': desc, 'cierre': cierre, 'etiquetas': etiquetas}
     if lang != 'es':

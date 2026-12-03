@@ -302,8 +302,8 @@ console.log(log);`,
           tipo: "explica",
           titulo: { es: "Apretar no es mantener", en: "Pressing isn't holding" },
           texto: {
-            es: "A Snake le basta saber qué está apretado: `if (mask & BTN.UP && this.dir.y !== 1) …`. Pero otros juegos necesitan el **momento** en que se aprieta: en Tetris, mantener el botón no debe girar la pieza 30 veces por segundo. Para eso `buttons.js` trae una segunda función:\n\n`export const pressed = (mask, prev) => mask & ~prev;`\n\nDevuelve los bits que están **ahora** pero **no estaban** en el tick anterior: los flancos.",
-            en: "Snake only needs to know what's held: `if (mask & BTN.UP && this.dir.y !== 1) …`. But other games need the **moment** a button goes down: in Tetris, holding the button shouldn't rotate the piece 30 times a second. For that, `buttons.js` has a second function:\n\n`export const pressed = (mask, prev) => mask & ~prev;`\n\nIt returns the bits that are on **now** but **weren't** on the previous tick: the edges.",
+            es: "A Snake le basta saber qué está apretado: `if (mask & BTN.UP && this.dir.y !== 1) …`. Pero otros juegos necesitan el **momento** en que se aprieta: en un juego de piezas que caen, mantener el botón no debe girar la pieza 30 veces por segundo. Para eso `buttons.js` trae una segunda función:\n\n`export const pressed = (mask, prev) => mask & ~prev;`\n\nDevuelve los bits que están **ahora** pero **no estaban** en el tick anterior: los flancos.",
+            en: "Snake only needs to know what's held: `if (mask & BTN.UP && this.dir.y !== 1) …`. But other games need the **moment** a button goes down: in a falling-blocks game, holding the button shouldn't rotate the piece 30 times a second. For that, `buttons.js` has a second function:\n\n`export const pressed = (mask, prev) => mask & ~prev;`\n\nIt returns the bits that are on **now** but **weren't** on the previous tick: the edges.",
           },
           programa: {
             codigo: {

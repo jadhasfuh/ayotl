@@ -159,8 +159,8 @@ export const APPS: App[] = [
     paquetePlay: "click.dailychallenge.twa",
     acento: "caparazon",
     lema: {
-      es: "Un reto arcade nuevo cada día, estilo Atari 2600.",
-      en: "A new arcade challenge every day, Atari 2600 style.",
+      es: "Un reto arcade nuevo cada día, de píxel gordo y 128 colores.",
+      en: "A new arcade challenge every day, in fat pixels and 128 colours.",
     },
     descripcion: {
       es: "Una partida por persona y top 10 a medianoche. Gratis.",
