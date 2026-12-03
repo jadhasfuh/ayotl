@@ -87,6 +87,7 @@ export const U09: Unidad = {
   lecciones: [
     {
       id: "monticulo-en-arreglo",
+      video: { es: { id: "BVe_GB89iDQ", desde: "2026-12-08T16:00:00-06:00" }, en: { id: "KH1ngCEOTa8", desde: "2026-12-08T16:20:00-06:00" } },
       titulo: { es: "Un árbol guardado en un arreglo", en: "A tree stored in an array" },
       resumen: {
         es: "El montículo mínimo: el más chico siempre arriba, sin punteros, y meter o sacar en O(log n).",

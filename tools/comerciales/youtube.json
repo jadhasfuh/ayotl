@@ -4097,5 +4097,56 @@
   "miniatura": "salida/mejor-2026-12-02-ja.jpg",
   "id": "RFpIbnJs_ro",
   "en_tiktok": "2026-12-06T19:40:00-06:00"
+ },
+ {
+  "clave": "algoritmos-monticulo",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/estructuras-de-datos/monticulo-en-arreglo",
+  "video": "salida/algoritmos-monticulo.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-08T16:00:00-06:00",
+  "titulo": "ALGORITMOS: El montículo (heap) en 1 minuto #Shorts",
+  "descripcion": "El montículo (heap) en 1 minuto: un árbol donde cada padre es menor que sus hijos, guardado en un arreglo piso por piso, sin punteros. Los hijos de la posición i están en 2i + 1 y 2i + 2, y su padre en (i - 1) / 2. Para meter, el valor va al final y sube mientras sea menor que su padre: con 5, 3, 8, 1, 9 y 2, el 1 sube dos veces hasta la raíz. Para sacar el mínimo, el último pasa a la raíz y baja por el hijo menor. Si sacas todo, sale ordenado: eso es heapsort. Subir o bajar cuesta lo que la altura, y un millón de datos caben en 20 pisos: O(log n). Lo presentó J. W. J. Williams en 1964 para heapsort, y hoy es la cola de prioridad de Python (heapq) y de Java (PriorityQueue). LeIA lo explica con el código en JavaScript línea por línea, y la lección con este mismo código se puede probar en el navegador.",
+  "cierre": "#Algoritmos #EstructurasDeDatos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "estructuras de datos",
+   "montículo",
+   "heap",
+   "montículo binario",
+   "cola de prioridad",
+   "heapsort",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ],
+  "id": "BVe_GB89iDQ"
+ },
+ {
+  "clave": "algoritmos-monticulo-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/estructuras-de-datos/monticulo-en-arreglo",
+  "video": "salida/algoritmos-monticulo-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-08T16:20:00-06:00",
+  "titulo": "ALGORITHMS: The heap in 1 minute #Shorts",
+  "descripcion": "The heap in 1 minute: a tree where every parent is smaller than its children, stored in an array level by level, with no pointers. The children of position i are at 2i + 1 and 2i + 2, and its parent at (i - 1) / 2. To push, the value goes at the end and moves up while it's smaller than its parent: with 5, 3, 8, 1, 9 and 2, the 1 moves up twice to the root. To pop the minimum, the last one jumps to the root and sinks through the smaller child. Pop them all and they come out sorted: that's heapsort. Moving up or down costs the height, and a million items fit in 20 levels: O(log n). J. W. J. Williams introduced it in 1964 for heapsort, and today it's the priority queue in Python (heapq) and Java (PriorityQueue). LeIA walks through the JavaScript code line by line, and the lesson with this same code runs in your browser.",
+  "cierre": "#Algorithms #DataStructures #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "data structures",
+   "heap",
+   "binary heap",
+   "min-heap",
+   "priority queue",
+   "heapsort",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ],
+  "id": "KH1ngCEOTa8"
  }
 ]
