@@ -190,6 +190,10 @@ def main():
     ap.add_argument('--solo-hoja', action='store_true', help='rehace la hoja de cuadros del vídeo ya armado')
     a = ap.parse_args()
     alg = importlib.import_module(a.algoritmo); lang = a.idioma
+    vista = getattr(alg, 'VISTA', 'barras')
+    if vista not in FONDOS:   # una vista que trae lo suyo (4-dic-2026, cubetas.py y grafo.py): su FONDO, su PESO y su MINIMO
+        mod = importlib.import_module(vista)
+        FONDOS[vista] = mod.FONDO; PESO.update(mod.PESO); MINIMO.update(mod.MINIMO)
     trabajo = os.path.join(AQUI, alg.CLAVE); os.makedirs(trabajo, exist_ok=True)
     voz, idioma = VOZ[lang]
     with tempfile.TemporaryDirectory() as tmp:

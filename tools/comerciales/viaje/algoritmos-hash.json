@@ -1,0 +1,53 @@
+[
+ {
+  "clave": "algoritmos-hash",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/estructuras-de-datos/funcion-hash-y-cubetas",
+  "video": "salida/algoritmos-hash.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-10T16:00:00-06:00",
+  "titulo": "ALGORITMOS: La tabla hash en 1 minuto #Shorts",
+  "descripcion": "La tabla hash en 1 minuto: con la clave misma se calcula en qué cubeta va, así que para encontrarla no hay que recorrer nada. La función de la lección mezcla las letras (h por 31, más el código de cada letra, y el residuo entre el número de cubetas): «mango» da 2. Si dos claves caen en la misma cubeta, como «mango» y «guayaba», es una colisión, y no pasa nada: cada cubeta guarda una listita de pares [clave, valor] (encadenamiento). Volver a poner «mango» sólo cambia su valor, y buscar «kiwi», que no está, da undefined revisando una sola cubeta. Con mil claves en 1024 cubetas, la más llena tiene 5: O(1) en promedio; con una función que sólo mira cuántas letras hay, caen todas juntas y es O(n). Hans Peter Luhn, de IBM, ya proponía cubetas con listas en 1953, y hoy son los diccionarios de Python y el HashMap de Java. LeIA lo explica con el código en JavaScript línea por línea, y la lección con este mismo código se puede probar en el navegador.",
+  "cierre": "#Algoritmos #EstructurasDeDatos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "estructuras de datos",
+   "tabla hash",
+   "hash table",
+   "función hash",
+   "colisiones",
+   "encadenamiento",
+   "diccionario",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ]
+ },
+ {
+  "clave": "algoritmos-hash-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/estructuras-de-datos/funcion-hash-y-cubetas",
+  "video": "salida/algoritmos-hash-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-10T16:20:00-06:00",
+  "titulo": "ALGORITHMS: The hash table in 1 minute #Shorts",
+  "descripcion": "The hash table in 1 minute: the key itself tells you which bucket it goes in, so finding it means walking through nothing. The lesson's function mixes the letters (h times 31, plus each letter's code, and the remainder by the number of buckets): \"mango\" gives 2. When two keys land in the same bucket, like \"mango\" and \"guayaba\", that's a collision, and it's fine: each bucket keeps a little list of [key, value] pairs (chaining). Putting \"mango\" again just updates its value, and looking up \"kiwi\", which isn't there, gives undefined after checking a single bucket. With a thousand keys in 1,024 buckets, the fullest holds 5: O(1) on average; with a function that only counts letters, they all pile up and it's O(n). Hans Peter Luhn at IBM was already proposing buckets with lists in 1953, and today they're Python's dictionaries and Java's HashMap. LeIA walks through the JavaScript code line by line, and the lesson with this same code runs in your browser.",
+  "cierre": "#Algorithms #DataStructures #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "data structures",
+   "hash table",
+   "hash map",
+   "hash function",
+   "collisions",
+   "chaining",
+   "dictionary",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ]
+ }
+]
