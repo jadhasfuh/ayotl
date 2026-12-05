@@ -1,0 +1,2727 @@
+{
+ "juego": "War Zone",
+ "modo": "4 equipos de la CPU, todos contra todos",
+ "mapa": "edificio",
+ "semilla": 2,
+ "monigotesPorEquipo": 4,
+ "idioma": "es",
+ "pista": "hardcore",
+ "equipos": [
+  {
+   "nombre": "AZUL",
+   "dificultad": "dificil",
+   "monigotes": [
+    "APATZINGAN",
+    "SOCORRITO",
+    "LA BICHONGA",
+    "MANUEL GALVEZ"
+   ]
+  },
+  {
+   "nombre": "ROJO",
+   "dificultad": "dificil",
+   "monigotes": [
+    "LOLA",
+    "EL TORERO",
+    "TOÑO",
+    "CHUCHE EL AGUILA"
+   ]
+  },
+  {
+   "nombre": "VERDE",
+   "dificultad": "dificil",
+   "monigotes": [
+    "MARTA MANTECAS",
+    "LIOBAS",
+    "PEPE",
+    "MILANGO"
+   ]
+  },
+  {
+   "nombre": "AMARILLO",
+   "dificultad": "dificil",
+   "monigotes": [
+    "MEMO",
+    "BETO",
+    "TACO",
+    "NENA"
+   ]
+  }
+ ],
+ "ganador": "AMARILLO",
+ "resumen": {
+  "segundos": 251.6,
+  "turnos": 50,
+  "ganador": "AMARILLO",
+  "quedan": 1,
+  "vidaGanador": 14,
+  "explosiones": 20,
+  "pasa": 5,
+  "muertes": 11,
+  "alVacio": 4,
+  "headshots": 8,
+  "harakiri": 0,
+  "vuelos": 11,
+  "vueloMax": 105,
+  "subita": false,
+  "emotes": 11,
+  "armas": [
+   "laser",
+   "rifle",
+   "franco",
+   "bomba",
+   "granada",
+   "bazuca"
+  ],
+  "acelerado": 30,
+  "nota": 101.5,
+  "fuera": [
+   "AZUL@120.8",
+   "VERDE@241.03",
+   "ROJO@246.97"
+  ]
+ },
+ "leyenda": {
+  "t": "segundo del largo; enCorto: segundo dentro del corto",
+  "vida y vivos": "[AZUL, ROJO, VERDE, AMARILLO]: vida sumada y monigotes en pie al empezar el turno o tras la baja",
+  "tipos": "presentacion (la cámara recorre el mapa; con 3 o 4 equipos el juego no la hace), turno, disparo (quien y arma), pasa, explosion (arma por su tamaño), golpe (quien pierde cuánto y con cuánto queda), headshot, hara_kiri, muere, cae_al_vacio, sale_volando (distancia y alto en píxeles del juego: un monigote mide 10; va en el segundo en que sale), emote (jaja, grr, ups: las burlas de la CPU), muerte_subita y subita, equipo_fuera (con 3 o 4 equipos: a uno ya no le queda nadie), fin"
+ },
+ "momentos": [
+  {
+   "t": 0,
+   "texto": "Mapa EDIFICIO: AZUL (CPU difícil: APATZINGAN, SOCORRITO, LA BICHONGA, MANUEL GALVEZ) contra ROJO (CPU difícil: LOLA, EL TORERO, TOÑO, CHUCHE EL AGUILA) contra VERDE (CPU difícil: MARTA MANTECAS, LIOBAS, PEPE, MILANGO) contra AMARILLO (CPU difícil: MEMO, BETO, TACO, NENA)"
+  },
+  {
+   "t": 36.53,
+   "texto": "HEADSHOT de LA BICHONGA (AZUL) a EL TORERO (ROJO) con LASER"
+  },
+  {
+   "t": 36.53,
+   "texto": "EL TORERO (ROJO) muere (LASER de LA BICHONGA (AZUL)). Quedan AZUL 4 - ROJO 3 - VERDE 4 - AMARILLO 4"
+  },
+  {
+   "t": 44,
+   "texto": "LA BICHONGA (AZUL) sale volando 14 px y cae al vacío (BOMBA de TOÑO (ROJO))"
+  },
+  {
+   "t": 44,
+   "texto": "MANUEL GALVEZ (AZUL) sale volando 14 px y cae al vacío (BOMBA de TOÑO (ROJO))"
+  },
+  {
+   "t": 45.03,
+   "texto": "Baja: LA BICHONGA (AZUL). Quedan AZUL 2 - ROJO 3 - VERDE 4 - AMARILLO 4"
+  },
+  {
+   "t": 45.03,
+   "texto": "Baja: MANUEL GALVEZ (AZUL). Quedan AZUL 2 - ROJO 3 - VERDE 4 - AMARILLO 4"
+  },
+  {
+   "t": 51.53,
+   "texto": "HEADSHOT de TACO (AMARILLO) a LIOBAS (VERDE) con FRANCOTIRADOR"
+  },
+  {
+   "t": 51.53,
+   "texto": "LIOBAS (VERDE) muere (FRANCOTIRADOR de TACO (AMARILLO)). Quedan AZUL 2 - ROJO 3 - VERDE 3 - AMARILLO 4"
+  },
+  {
+   "t": 69.33,
+   "texto": "MILANGO (VERDE) muere (LASER de NENA (AMARILLO)). Quedan AZUL 2 - ROJO 3 - VERDE 2 - AMARILLO 4"
+  },
+  {
+   "t": 83.13,
+   "texto": "APATZINGAN (AZUL) sale volando 30 px y cae al vacío (BAZUCA de LOLA (ROJO))"
+  },
+  {
+   "t": 83.4,
+   "texto": "Baja: APATZINGAN (AZUL). Quedan AZUL 1 - ROJO 3 - VERDE 2 - AMARILLO 4"
+  },
+  {
+   "t": 87,
+   "texto": "HEADSHOT de MARTA MANTECAS (VERDE) a LOLA (ROJO) con RIFLE"
+  },
+  {
+   "t": 87,
+   "texto": "LOLA (ROJO) muere (RIFLE de MARTA MANTECAS (VERDE)). Quedan AZUL 1 - ROJO 2 - VERDE 2 - AMARILLO 4"
+  },
+  {
+   "t": 119.87,
+   "texto": "SOCORRITO (AZUL) sale volando 9 px y cae al vacío (GRANADA de BETO (AMARILLO))"
+  },
+  {
+   "t": 120.8,
+   "texto": "Baja: SOCORRITO (AZUL). Quedan AZUL 0 - ROJO 2 - VERDE 2 - AMARILLO 4"
+  },
+  {
+   "t": 120.8,
+   "texto": "AZUL queda fuera: siguen ROJO, VERDE, AMARILLO"
+  },
+  {
+   "t": 130.1,
+   "texto": "TOÑO (ROJO) muere (LASER de MARTA MANTECAS (VERDE)). Quedan AZUL 0 - ROJO 1 - VERDE 2 - AMARILLO 4"
+  },
+  {
+   "t": 167.4,
+   "texto": "HEADSHOT de CHUCHE EL AGUILA (ROJO) a TACO (AMARILLO) con FRANCOTIRADOR"
+  },
+  {
+   "t": 167.4,
+   "texto": "TACO (AMARILLO) muere (FRANCOTIRADOR de CHUCHE EL AGUILA (ROJO)). Quedan AZUL 0 - ROJO 1 - VERDE 2 - AMARILLO 3"
+  },
+  {
+   "t": 170.17,
+   "texto": "HEADSHOT de PEPE (VERDE) a MEMO (AMARILLO) con RIFLE"
+  },
+  {
+   "t": 170.17,
+   "texto": "MEMO (AMARILLO) muere (RIFLE de PEPE (VERDE)). Quedan AZUL 0 - ROJO 1 - VERDE 2 - AMARILLO 2"
+  },
+  {
+   "t": 182.67,
+   "texto": "PEPE (VERDE) muere (BOMBA de CHUCHE EL AGUILA (ROJO)). Quedan AZUL 0 - ROJO 1 - VERDE 1 - AMARILLO 2"
+  },
+  {
+   "t": 186.33,
+   "texto": "HEADSHOT de MARTA MANTECAS (VERDE) a BETO (AMARILLO) con FRANCOTIRADOR"
+  },
+  {
+   "t": 186.33,
+   "texto": "BETO (AMARILLO) muere (FRANCOTIRADOR de MARTA MANTECAS (VERDE)). Quedan AZUL 0 - ROJO 1 - VERDE 1 - AMARILLO 1"
+  },
+  {
+   "t": 236.9,
+   "texto": "NENA (AMARILLO) sale volando 105 px (BOMBA de MARTA MANTECAS (VERDE))"
+  },
+  {
+   "t": 241.03,
+   "texto": "HEADSHOT de NENA (AMARILLO) a MARTA MANTECAS (VERDE) con RIFLE"
+  },
+  {
+   "t": 241.03,
+   "texto": "MARTA MANTECAS (VERDE) muere (RIFLE de NENA (AMARILLO)). Quedan AZUL 0 - ROJO 1 - VERDE 0 - AMARILLO 1: uno contra uno"
+  },
+  {
+   "t": 241.03,
+   "texto": "VERDE queda fuera: siguen ROJO, AMARILLO"
+  },
+  {
+   "t": 246.97,
+   "texto": "HEADSHOT de NENA (AMARILLO) a CHUCHE EL AGUILA (ROJO) con RIFLE"
+  },
+  {
+   "t": 246.97,
+   "texto": "CHUCHE EL AGUILA (ROJO) muere (RIFLE de NENA (AMARILLO)). Quedan AZUL 0 - ROJO 0 - VERDE 0 - AMARILLO 1"
+  },
+  {
+   "t": 246.97,
+   "texto": "ROJO queda fuera"
+  },
+  {
+   "t": 247.6,
+   "texto": "GANA AMARILLO (CPU difícil) en 50 turnos: queda NENA (AMARILLO) con 14"
+  }
+ ],
+ "largo": {
+  "archivo": "largo.mp4",
+  "segundos": 251.6,
+  "resolucion": "1280x720",
+  "fps": 30
+ },
+ "acelerados": {
+  "nota": "Apuntando (girar el brazo y cargar la barra), con todo lo demás quieto, va a 2 ticks por cuadro: x2. Nunca en vuelos, explosiones ni caídas. Tiempos en segundos del largo.",
+  "tramos": [
+   {
+    "desde": 3.17,
+    "hasta": 3.63,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.77,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 9.63,
+    "hasta": 10.23,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 14.67,
+    "hasta": 15.97,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 21.53,
+    "hasta": 21.8,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 27.17,
+    "hasta": 28.33,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 35.63,
+    "hasta": 36.57,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 39.3,
+    "hasta": 40.07,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 48.2,
+    "hasta": 48.47,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 50.37,
+    "hasta": 51.57,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 57.27,
+    "hasta": 59.03,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 68.5,
+    "hasta": 69.37,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 72,
+    "hasta": 73,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 80.5,
+    "hasta": 81.1,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 86.67,
+    "hasta": 87.03,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 89.3,
+    "hasta": 89.53,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 97.93,
+    "hasta": 99.3,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 108.57,
+    "hasta": 109.43,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 111.33,
+    "hasta": 111.57,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 116,
+    "hasta": 116.93,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 123.9,
+    "hasta": 124.27,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 129.47,
+    "hasta": 130.13,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 133.93,
+    "hasta": 134.77,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 140.1,
+    "hasta": 140.63,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 142.9,
+    "hasta": 143.9,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 151.67,
+    "hasta": 152.13,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 155,
+    "hasta": 156.07,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 164.27,
+    "hasta": 165.2,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 167.1,
+    "hasta": 167.43,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 169.7,
+    "hasta": 170.2,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 172.1,
+    "hasta": 172.6,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 178.1,
+    "hasta": 178.73,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 186.2,
+    "hasta": 186.37,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 188.27,
+    "hasta": 189.03,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 195.87,
+    "hasta": 196.6,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 203.07,
+    "hasta": 203.73,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 205.63,
+    "hasta": 206.77,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 213.23,
+    "hasta": 213.93,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 220.9,
+    "hasta": 221.73,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 227.87,
+    "hasta": 228.03,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 230.3,
+    "hasta": 230.57,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 232.47,
+    "hasta": 232.97,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 240.77,
+    "hasta": 241.07,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 242.97,
+    "hasta": 243.13,
+    "ticksPorCuadro": 2
+   },
+   {
+    "desde": 246.7,
+    "hasta": 247,
+    "ticksPorCuadro": 2
+   }
+  ]
+ },
+ "cortos": [],
+ "eventos": [
+  {
+   "t": 0,
+   "tipo": "presentacion",
+   "mapa": "edificio",
+   "equipos": [
+    {
+     "nombre": "AZUL",
+     "dificultad": "dificil",
+     "monigotes": [
+      "APATZINGAN",
+      "SOCORRITO",
+      "LA BICHONGA",
+      "MANUEL GALVEZ"
+     ]
+    },
+    {
+     "nombre": "ROJO",
+     "dificultad": "dificil",
+     "monigotes": [
+      "LOLA",
+      "EL TORERO",
+      "TOÑO",
+      "CHUCHE EL AGUILA"
+     ]
+    },
+    {
+     "nombre": "VERDE",
+     "dificultad": "dificil",
+     "monigotes": [
+      "MARTA MANTECAS",
+      "LIOBAS",
+      "PEPE",
+      "MILANGO"
+     ]
+    },
+    {
+     "nombre": "AMARILLO",
+     "dificultad": "dificil",
+     "monigotes": [
+      "MEMO",
+      "BETO",
+      "TACO",
+      "NENA"
+     ]
+    }
+   ]
+  },
+  {
+   "t": 1.23,
+   "tipo": "pasa",
+   "quien": "APATZINGAN (AZUL)"
+  },
+  {
+   "t": 1.87,
+   "tipo": "turno",
+   "turno": 2,
+   "quien": "LOLA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    400,
+    400,
+    400,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 3.6,
+   "tipo": "disparo",
+   "quien": "LOLA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "LASER",
+   "id": "laser"
+  },
+  {
+   "t": 4.23,
+   "tipo": "turno",
+   "turno": 3,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    400,
+    400,
+    400,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 6.73,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 6.73,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "LOLA (ROJO)",
+     "dano": 20,
+     "vida": 80
+    }
+   ]
+  },
+  {
+   "t": 8.33,
+   "tipo": "turno",
+   "turno": 4,
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    400,
+    380,
+    400,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 10.2,
+   "tipo": "disparo",
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 10.2,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "LIOBAS (VERDE)",
+     "dano": 35,
+     "vida": 65
+    }
+   ]
+  },
+  {
+   "t": 11.8,
+   "tipo": "turno",
+   "turno": 5,
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "vida": [
+    400,
+    380,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 15.93,
+   "tipo": "disparo",
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 19.4,
+   "tipo": "turno",
+   "turno": 6,
+   "quien": "EL TORERO (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    400,
+    380,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 21.77,
+   "tipo": "disparo",
+   "quien": "EL TORERO (ROJO)",
+   "equipo": "ROJO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 22.4,
+   "tipo": "turno",
+   "turno": 7,
+   "quien": "LIOBAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    400,
+    380,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 23.67,
+   "tipo": "pasa",
+   "quien": "LIOBAS (VERDE)"
+  },
+  {
+   "t": 24.3,
+   "tipo": "turno",
+   "turno": 8,
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    400,
+    380,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 28.3,
+   "tipo": "disparo",
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 31.27,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": -4,
+   "y": 143
+  },
+  {
+   "t": 33.5,
+   "tipo": "turno",
+   "turno": 9,
+   "quien": "LA BICHONGA (AZUL)",
+   "equipo": "AZUL",
+   "vida": [
+    400,
+    380,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 36.53,
+   "tipo": "disparo",
+   "quien": "LA BICHONGA (AZUL)",
+   "equipo": "AZUL",
+   "arma": "LASER",
+   "id": "laser"
+  },
+  {
+   "t": 36.53,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "EL TORERO (ROJO)",
+     "dano": 100,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 36.53,
+   "tipo": "headshot",
+   "quien": "LA BICHONGA (AZUL)",
+   "a": "EL TORERO (ROJO)"
+  },
+  {
+   "t": 36.53,
+   "tipo": "muere",
+   "quien": "EL TORERO (ROJO)",
+   "equipo": "ROJO",
+   "vivos": [
+    4,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 37.17,
+   "tipo": "turno",
+   "turno": 10,
+   "quien": "TOÑO (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    400,
+    280,
+    365,
+    400
+   ],
+   "vivos": [
+    4,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 37.2,
+   "tipo": "emote",
+   "quien": "LA BICHONGA (AZUL)",
+   "emote": "jaja"
+  },
+  {
+   "t": 40.03,
+   "tipo": "disparo",
+   "quien": "TOÑO (ROJO)",
+   "equipo": "ROJO",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 44,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 81,
+   "y": 214
+  },
+  {
+   "t": 44,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "SOCORRITO (AZUL)",
+     "dano": 40,
+     "vida": 60
+    },
+    {
+     "quien": "LA BICHONGA (AZUL)",
+     "dano": 35,
+     "vida": 65
+    },
+    {
+     "quien": "MANUEL GALVEZ (AZUL)",
+     "dano": 35,
+     "vida": 65
+    }
+   ]
+  },
+  {
+   "t": 44,
+   "tipo": "sale_volando",
+   "quien": "LA BICHONGA (AZUL)",
+   "distancia": 14,
+   "alto": 12,
+   "termina": "cae al vacio"
+  },
+  {
+   "t": 44,
+   "tipo": "sale_volando",
+   "quien": "MANUEL GALVEZ (AZUL)",
+   "distancia": 14,
+   "alto": 12,
+   "termina": "cae al vacio"
+  },
+  {
+   "t": 44.67,
+   "tipo": "emote",
+   "quien": "SOCORRITO (AZUL)",
+   "emote": "grr"
+  },
+  {
+   "t": 45.03,
+   "tipo": "cae_al_vacio",
+   "quien": "LA BICHONGA (AZUL)",
+   "equipo": "AZUL",
+   "vivos": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 45.03,
+   "tipo": "cae_al_vacio",
+   "quien": "MANUEL GALVEZ (AZUL)",
+   "equipo": "AZUL",
+   "vivos": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 46.9,
+   "tipo": "turno",
+   "turno": 11,
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    160,
+    280,
+    365,
+    400
+   ],
+   "vivos": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 48.43,
+   "tipo": "disparo",
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 49.07,
+   "tipo": "turno",
+   "turno": 12,
+   "quien": "TACO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    160,
+    280,
+    365,
+    400
+   ],
+   "vivos": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "t": 51.53,
+   "tipo": "disparo",
+   "quien": "TACO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 51.53,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "LIOBAS (VERDE)",
+     "dano": 65,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 51.53,
+   "tipo": "headshot",
+   "quien": "TACO (AMARILLO)",
+   "a": "LIOBAS (VERDE)"
+  },
+  {
+   "t": 51.53,
+   "tipo": "muere",
+   "quien": "LIOBAS (VERDE)",
+   "equipo": "VERDE",
+   "vivos": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 52.17,
+   "tipo": "turno",
+   "turno": 13,
+   "quien": "APATZINGAN (AZUL)",
+   "equipo": "AZUL",
+   "vida": [
+    160,
+    280,
+    300,
+    400
+   ],
+   "vivos": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 53.43,
+   "tipo": "pasa",
+   "quien": "APATZINGAN (AZUL)"
+  },
+  {
+   "t": 54.07,
+   "tipo": "turno",
+   "turno": 14,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    160,
+    280,
+    300,
+    400
+   ],
+   "vivos": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 55.33,
+   "tipo": "pasa",
+   "quien": "CHUCHE EL AGUILA (ROJO)"
+  },
+  {
+   "t": 55.97,
+   "tipo": "turno",
+   "turno": 15,
+   "quien": "MILANGO (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    160,
+    280,
+    300,
+    400
+   ],
+   "vivos": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 59,
+   "tipo": "disparo",
+   "quien": "MILANGO (VERDE)",
+   "equipo": "VERDE",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 62.97,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 172,
+   "y": 126
+  },
+  {
+   "t": 62.97,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MEMO (AMARILLO)",
+     "dano": 51,
+     "vida": 49
+    },
+    {
+     "quien": "BETO (AMARILLO)",
+     "dano": 48,
+     "vida": 52
+    }
+   ]
+  },
+  {
+   "t": 62.97,
+   "tipo": "sale_volando",
+   "quien": "BETO (AMARILLO)",
+   "distancia": 28,
+   "alto": 16,
+   "termina": "aterriza"
+  },
+  {
+   "t": 62.97,
+   "tipo": "sale_volando",
+   "quien": "MEMO (AMARILLO)",
+   "distancia": 13,
+   "alto": 28,
+   "termina": "aterriza"
+  },
+  {
+   "t": 63.63,
+   "tipo": "emote",
+   "quien": "MEMO (AMARILLO)",
+   "emote": "grr"
+  },
+  {
+   "t": 65.73,
+   "tipo": "turno",
+   "turno": 16,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    160,
+    280,
+    300,
+    301
+   ],
+   "vivos": [
+    2,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 69.33,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "LASER",
+   "id": "laser"
+  },
+  {
+   "t": 69.33,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MILANGO (VERDE)",
+     "dano": 100,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 69.33,
+   "tipo": "muere",
+   "quien": "MILANGO (VERDE)",
+   "equipo": "VERDE",
+   "vivos": [
+    2,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 69.97,
+   "tipo": "turno",
+   "turno": 17,
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "vida": [
+    160,
+    280,
+    200,
+    301
+   ],
+   "vivos": [
+    2,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 72.97,
+   "tipo": "disparo",
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 75.93,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 414,
+   "y": 214
+  },
+  {
+   "t": 75.93,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "LOLA (ROJO)",
+     "dano": 26,
+     "vida": 54
+    },
+    {
+     "quien": "TOÑO (ROJO)",
+     "dano": 37,
+     "vida": 63
+    }
+   ]
+  },
+  {
+   "t": 75.93,
+   "tipo": "sale_volando",
+   "quien": "LOLA (ROJO)",
+   "distancia": 59,
+   "alto": 11,
+   "termina": "aterriza"
+  },
+  {
+   "t": 75.93,
+   "tipo": "sale_volando",
+   "quien": "TOÑO (ROJO)",
+   "distancia": 15,
+   "alto": 60,
+   "termina": "aterriza"
+  },
+  {
+   "t": 79.2,
+   "tipo": "turno",
+   "turno": 18,
+   "quien": "LOLA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    160,
+    217,
+    200,
+    301
+   ],
+   "vivos": [
+    2,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 81.07,
+   "tipo": "disparo",
+   "quien": "LOLA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "BAZUCA",
+   "id": "bazuca"
+  },
+  {
+   "t": 83.13,
+   "tipo": "explosion",
+   "arma": "bazuca",
+   "x": 18,
+   "y": 206
+  },
+  {
+   "t": 83.13,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "APATZINGAN (AZUL)",
+     "dano": 35,
+     "vida": 65
+    }
+   ]
+  },
+  {
+   "t": 83.13,
+   "tipo": "sale_volando",
+   "quien": "APATZINGAN (AZUL)",
+   "distancia": 30,
+   "alto": 18,
+   "termina": "cae al vacio"
+  },
+  {
+   "t": 83.4,
+   "tipo": "cae_al_vacio",
+   "quien": "APATZINGAN (AZUL)",
+   "equipo": "AZUL",
+   "vivos": [
+    1,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 85.37,
+   "tipo": "turno",
+   "turno": 19,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    60,
+    217,
+    200,
+    301
+   ],
+   "vivos": [
+    1,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 87,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 87,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "LOLA (ROJO)",
+     "dano": 54,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 87,
+   "tipo": "headshot",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "a": "LOLA (ROJO)"
+  },
+  {
+   "t": 87,
+   "tipo": "muere",
+   "quien": "LOLA (ROJO)",
+   "equipo": "ROJO",
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 87.63,
+   "tipo": "turno",
+   "turno": 20,
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    60,
+    163,
+    200,
+    301
+   ],
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 87.67,
+   "tipo": "emote",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "emote": "jaja"
+  },
+  {
+   "t": 89.5,
+   "tipo": "disparo",
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 93.47,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 153,
+   "y": 213
+  },
+  {
+   "t": 93.47,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MARTA MANTECAS (VERDE)",
+     "dano": 1,
+     "vida": 99
+    }
+   ]
+  },
+  {
+   "t": 95.7,
+   "tipo": "turno",
+   "turno": 21,
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "vida": [
+    60,
+    163,
+    199,
+    301
+   ],
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 99.27,
+   "tipo": "disparo",
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 103.23,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 224,
+   "y": 168
+  },
+  {
+   "t": 103.23,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "PEPE (VERDE)",
+     "dano": 1,
+     "vida": 99
+    },
+    {
+     "quien": "MEMO (AMARILLO)",
+     "dano": 2,
+     "vida": 47
+    }
+   ]
+  },
+  {
+   "t": 105.47,
+   "tipo": "turno",
+   "turno": 22,
+   "quien": "TOÑO (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    60,
+    163,
+    198,
+    299
+   ],
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 109.4,
+   "tipo": "disparo",
+   "quien": "TOÑO (ROJO)",
+   "equipo": "ROJO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 110.03,
+   "tipo": "turno",
+   "turno": 23,
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    60,
+    163,
+    198,
+    299
+   ],
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 111.53,
+   "tipo": "disparo",
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 111.53,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MEMO (AMARILLO)",
+     "dano": 20,
+     "vida": 27
+    }
+   ]
+  },
+  {
+   "t": 113.13,
+   "tipo": "turno",
+   "turno": 24,
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    60,
+    163,
+    198,
+    279
+   ],
+   "vivos": [
+    1,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 116.9,
+   "tipo": "disparo",
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 119.87,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 91,
+   "y": 221
+  },
+  {
+   "t": 119.87,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "SOCORRITO (AZUL)",
+     "dano": 38,
+     "vida": 22
+    }
+   ]
+  },
+  {
+   "t": 119.87,
+   "tipo": "sale_volando",
+   "quien": "SOCORRITO (AZUL)",
+   "distancia": 9,
+   "alto": 21,
+   "termina": "cae al vacio"
+  },
+  {
+   "t": 120.8,
+   "tipo": "cae_al_vacio",
+   "quien": "SOCORRITO (AZUL)",
+   "equipo": "AZUL",
+   "vivos": [
+    0,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 120.8,
+   "tipo": "equipo_fuera",
+   "equipo": "AZUL",
+   "quedan": [
+    "ROJO",
+    "VERDE",
+    "AMARILLO"
+   ],
+   "vivos": [
+    0,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 122.6,
+   "tipo": "turno",
+   "turno": 25,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    163,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 124.23,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "BAZUCA",
+   "id": "bazuca"
+  },
+  {
+   "t": 125.93,
+   "tipo": "explosion",
+   "arma": "bazuca",
+   "x": 322,
+   "y": 132
+  },
+  {
+   "t": 128.17,
+   "tipo": "turno",
+   "turno": 26,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    163,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 130.1,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "LASER",
+   "id": "laser"
+  },
+  {
+   "t": 130.1,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "TOÑO (ROJO)",
+     "dano": 63,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 130.1,
+   "tipo": "muere",
+   "quien": "TOÑO (ROJO)",
+   "equipo": "ROJO",
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 130.73,
+   "tipo": "turno",
+   "turno": 27,
+   "quien": "TACO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 130.77,
+   "tipo": "emote",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "emote": "jaja"
+  },
+  {
+   "t": 132,
+   "tipo": "pasa",
+   "quien": "TACO (AMARILLO)"
+  },
+  {
+   "t": 132.63,
+   "tipo": "turno",
+   "turno": 28,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 134.73,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "BAZUCA",
+   "id": "bazuca"
+  },
+  {
+   "t": 136.57,
+   "tipo": "explosion",
+   "arma": "bazuca",
+   "x": 312,
+   "y": 130
+  },
+  {
+   "t": 138.8,
+   "tipo": "turno",
+   "turno": 29,
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 140.6,
+   "tipo": "disparo",
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 141.23,
+   "tipo": "turno",
+   "turno": 30,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    198,
+    279
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 143.87,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 147.83,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 255,
+   "y": 167
+  },
+  {
+   "t": 147.83,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "PEPE (VERDE)",
+     "dano": 58,
+     "vida": 41
+    }
+   ]
+  },
+  {
+   "t": 147.83,
+   "tipo": "sale_volando",
+   "quien": "PEPE (VERDE)",
+   "distancia": 54,
+   "alto": 28,
+   "termina": "aterriza"
+  },
+  {
+   "t": 148.5,
+   "tipo": "emote",
+   "quien": "PEPE (VERDE)",
+   "emote": "grr"
+  },
+  {
+   "t": 150.37,
+   "tipo": "turno",
+   "turno": 31,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    140,
+    279
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 152.1,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 152.1,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "TACO (AMARILLO)",
+     "dano": 35,
+     "vida": 65
+    }
+   ]
+  },
+  {
+   "t": 153.7,
+   "tipo": "turno",
+   "turno": 32,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    140,
+    244
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 156.03,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 159,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 206,
+   "y": 126
+  },
+  {
+   "t": 161.23,
+   "tipo": "turno",
+   "turno": 33,
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    140,
+    244
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 165.17,
+   "tipo": "disparo",
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 165.8,
+   "tipo": "turno",
+   "turno": 34,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    140,
+    244
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": 167.4,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 167.4,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "TACO (AMARILLO)",
+     "dano": 65,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 167.4,
+   "tipo": "headshot",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "a": "TACO (AMARILLO)"
+  },
+  {
+   "t": 167.4,
+   "tipo": "muere",
+   "quien": "TACO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vivos": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": 168.03,
+   "tipo": "turno",
+   "turno": 35,
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    140,
+    179
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": 168.07,
+   "tipo": "emote",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "emote": "jaja"
+  },
+  {
+   "t": 170.17,
+   "tipo": "disparo",
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 170.17,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MEMO (AMARILLO)",
+     "dano": 27,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 170.17,
+   "tipo": "headshot",
+   "quien": "PEPE (VERDE)",
+   "a": "MEMO (AMARILLO)"
+  },
+  {
+   "t": 170.17,
+   "tipo": "muere",
+   "quien": "MEMO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vivos": [
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "t": 170.8,
+   "tipo": "turno",
+   "turno": 36,
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    140,
+    152
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "t": 170.83,
+   "tipo": "emote",
+   "quien": "PEPE (VERDE)",
+   "emote": "jaja"
+  },
+  {
+   "t": 172.57,
+   "tipo": "disparo",
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "BAZUCA",
+   "id": "bazuca"
+  },
+  {
+   "t": 173.43,
+   "tipo": "explosion",
+   "arma": "bazuca",
+   "x": 295,
+   "y": 166
+  },
+  {
+   "t": 173.43,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "PEPE (VERDE)",
+     "dano": 37,
+     "vida": 4
+    }
+   ]
+  },
+  {
+   "t": 176.8,
+   "tipo": "turno",
+   "turno": 37,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    103,
+    152
+   ],
+   "vivos": [
+    0,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "t": 178.7,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 182.67,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 292,
+   "y": 214
+  },
+  {
+   "t": 182.67,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "PEPE (VERDE)",
+     "dano": 4,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 182.67,
+   "tipo": "muere",
+   "quien": "PEPE (VERDE)",
+   "equipo": "VERDE",
+   "vivos": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "t": 184.9,
+   "tipo": "turno",
+   "turno": 38,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    99,
+    152
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "t": 186.33,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "FRANCOTIRADOR",
+   "id": "franco"
+  },
+  {
+   "t": 186.33,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "BETO (AMARILLO)",
+     "dano": 52,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 186.33,
+   "tipo": "headshot",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "a": "BETO (AMARILLO)"
+  },
+  {
+   "t": 186.33,
+   "tipo": "muere",
+   "quien": "BETO (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 186.97,
+   "tipo": "turno",
+   "turno": 39,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    99,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 187,
+   "tipo": "emote",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "emote": "jaja"
+  },
+  {
+   "t": 189,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 191.97,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 187,
+   "y": 154
+  },
+  {
+   "t": 194.2,
+   "tipo": "turno",
+   "turno": 40,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    99,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 196.57,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 199.53,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 154,
+   "y": 212
+  },
+  {
+   "t": 201.77,
+   "tipo": "turno",
+   "turno": 41,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    99,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 203.7,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 204.33,
+   "tipo": "turno",
+   "turno": 42,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    99,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 206.73,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 209.7,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 187,
+   "y": 154
+  },
+  {
+   "t": 211.93,
+   "tipo": "turno",
+   "turno": 43,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    99,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 213.9,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "GRANADA",
+   "id": "granada"
+  },
+  {
+   "t": 216.87,
+   "tipo": "explosion",
+   "arma": "granada",
+   "x": 149,
+   "y": 182
+  },
+  {
+   "t": 216.87,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MARTA MANTECAS (VERDE)",
+     "dano": 44,
+     "vida": 55
+    }
+   ]
+  },
+  {
+   "t": 216.87,
+   "tipo": "sale_volando",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "distancia": 18,
+   "alto": 33,
+   "termina": "aterriza"
+  },
+  {
+   "t": 217.53,
+   "tipo": "emote",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "emote": "grr"
+  },
+  {
+   "t": 219.6,
+   "tipo": "turno",
+   "turno": 44,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    55,
+    100
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 221.7,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "BAZUCA",
+   "id": "bazuca"
+  },
+  {
+   "t": 222.7,
+   "tipo": "explosion",
+   "arma": "bazuca",
+   "x": 333,
+   "y": 163
+  },
+  {
+   "t": 222.7,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "NENA (AMARILLO)",
+     "dano": 37,
+     "vida": 63
+    }
+   ]
+  },
+  {
+   "t": 223.37,
+   "tipo": "emote",
+   "quien": "NENA (AMARILLO)",
+   "emote": "grr"
+  },
+  {
+   "t": 224.93,
+   "tipo": "turno",
+   "turno": 45,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    55,
+    63
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 228,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 228.63,
+   "tipo": "turno",
+   "turno": 46,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    55,
+    63
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 230.53,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 231.17,
+   "tipo": "turno",
+   "turno": 47,
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vida": [
+    0,
+    100,
+    55,
+    63
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 232.93,
+   "tipo": "disparo",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "arma": "BOMBA",
+   "id": "bomba"
+  },
+  {
+   "t": 236.9,
+   "tipo": "explosion",
+   "arma": "bomba",
+   "x": 308,
+   "y": 170
+  },
+  {
+   "t": 236.9,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "NENA (AMARILLO)",
+     "dano": 49,
+     "vida": 14
+    }
+   ]
+  },
+  {
+   "t": 236.9,
+   "tipo": "sale_volando",
+   "quien": "NENA (AMARILLO)",
+   "distancia": 105,
+   "alto": 29,
+   "termina": "aterriza"
+  },
+  {
+   "t": 239.47,
+   "tipo": "turno",
+   "turno": 48,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    55,
+    14
+   ],
+   "vivos": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "t": 241.03,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 241.03,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "MARTA MANTECAS (VERDE)",
+     "dano": 55,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 241.03,
+   "tipo": "headshot",
+   "quien": "NENA (AMARILLO)",
+   "a": "MARTA MANTECAS (VERDE)"
+  },
+  {
+   "t": 241.03,
+   "tipo": "muere",
+   "quien": "MARTA MANTECAS (VERDE)",
+   "equipo": "VERDE",
+   "vivos": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 241.03,
+   "tipo": "equipo_fuera",
+   "equipo": "VERDE",
+   "quedan": [
+    "ROJO",
+    "AMARILLO"
+   ],
+   "vivos": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 241.67,
+   "tipo": "turno",
+   "turno": 49,
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vida": [
+    0,
+    100,
+    0,
+    14
+   ],
+   "vivos": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 243.1,
+   "tipo": "disparo",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 243.73,
+   "tipo": "turno",
+   "turno": 50,
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "vida": [
+    0,
+    100,
+    0,
+    14
+   ],
+   "vivos": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 246.97,
+   "tipo": "disparo",
+   "quien": "NENA (AMARILLO)",
+   "equipo": "AMARILLO",
+   "arma": "RIFLE",
+   "id": "rifle"
+  },
+  {
+   "t": 246.97,
+   "tipo": "golpe",
+   "golpes": [
+    {
+     "quien": "CHUCHE EL AGUILA (ROJO)",
+     "dano": 100,
+     "vida": 0
+    }
+   ]
+  },
+  {
+   "t": 246.97,
+   "tipo": "headshot",
+   "quien": "NENA (AMARILLO)",
+   "a": "CHUCHE EL AGUILA (ROJO)"
+  },
+  {
+   "t": 246.97,
+   "tipo": "muere",
+   "quien": "CHUCHE EL AGUILA (ROJO)",
+   "equipo": "ROJO",
+   "vivos": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 246.97,
+   "tipo": "equipo_fuera",
+   "equipo": "ROJO",
+   "quedan": [
+    "AMARILLO"
+   ],
+   "vivos": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "t": 247.6,
+   "tipo": "fin",
+   "ganador": "AMARILLO",
+   "dificultad": "dificil",
+   "turnos": 50,
+   "quedan": [
+    {
+     "quien": "NENA (AMARILLO)",
+     "vida": 14
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "fuente": "pixel",
+ "voz": "en-US-Chirp3-HD-Achernar",
+ "idioma": "en-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#e8e07a",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "warzone/logo.png",
+  "logo_ancho": 744,
+  "lema": "Turn-based artillery",
+  "sitio": "dailychallenge.click/warzone",
+  "pie": "Free in the browser, on Android and iPhone"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/warzone-4cpu-edificio-en.mp4",
+ "musica": {
+  "archivo": "warzone-4cpu-edificio/en/largo.mp4",
+  "desde": 0,
+  "volumen": 0.09
+ },
+ "marcador": "warzone-4cpu-edificio/marcador-en.json",
+ "escenas": [
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 10.674,
+   "cara": "feliz",
+   "voz": "Hi! I'm Leia. Today in War Zone: four teams, every team for itself, on the Building map. All four teams are played by the computer, on hard.",
+   "dice": "Hi! I'm LeIA. Today in War Zone: four teams, every team for itself, on the Building map. All four teams are played by the computer, on hard.",
+   "capitulo": "Four teams"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 10.674,
+   "dur": 7.026,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Blue, Red, Green and Yellow, with four soldiers each. Only one team can be left standing."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 17.7,
+   "dur": 7.506,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Check the sides of the screen: there are the four teams, their soldiers and everyone's health. The little arrow shows who's shooting."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 25.206,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 25.656,
+   "dur": 7.674,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The map is Building: two teams start outside, one on each side, and two inside, on the first and second floors."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 33.33,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 33.78,
+   "dur": 0.954,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Come on!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 34.734,
+   "dur": 1.796,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 36.53,
+   "dur": 7.218,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The laser! La Bichonga was saving it, and El Torero goes down in one shot. Red has three left.",
+   "capitulo": "First down"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 43.748,
+   "dur": 0.252,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 44.0,
+   "dur": 1.03,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 45.03,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Double kill! Toño's bomb sends La Bichonga and Manuel Gálvez into the void. Blue is down to two."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 52.368,
+   "dur": 5.394,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Clean headshot! Taco takes out Liobas. Green has three left."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 57.762,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Toño is on fire: two kills!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 61.188,
+   "dur": 4.914,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Playing for Yellow: Memo, Beto, Taco and Nena."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 66.102,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 66.552,
+   "dur": 1.434,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "This is tense!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 67.986,
+   "dur": 1.344,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 69.33,
+   "dur": 5.058,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "Zap! Nena's laser takes out Milango. Green is down to two."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 74.388,
+   "dur": 5.538,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Outside each door there's a pit into the void. You can jump it… unless someone pushes you."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 79.926,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 80.376,
+   "dur": 3.024,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 83.4,
+   "dur": 7.746,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Apatzingán falls into the void! That was Lola's bazooka. Blue has just one left: Socorrito."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 91.146,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Headshot! Marta Mantecas hits Lola right in the head with the rifle. Red has two left."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 96.732,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A minute and a half in. Nine soldiers left: Blue with one, Red with two, Green with two and Yellow with four."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 104.07,
+   "dur": 4.434,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Nobody starts on the rooftop, but you can climb up by the stairs on the left."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 108.504,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 108.954,
+   "dur": 7.986,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Some of the computer’s soldiers have house names: Liobas, Chuche el Águila, Manuel Gálvez and El Torero…"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 116.94,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 117.39,
+   "dur": 1.626,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "It's getting good!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 119.016,
+   "dur": 1.784,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 120.8,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Into the void! Beto's grenade knocks Socorrito off the edge. And Blue is out!",
+   "capitulo": "Blue is out"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 126.386,
+   "dur": 3.618,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Three teams left: Red, Green and Yellow."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 130.004,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 130.104,
+   "dur": 8.226,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "The laser! Marta Mantecas was saving it, and Toño goes down in one shot. Red is down to Chuche el Águila alone."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 138.33,
+   "dur": 3.954,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Marta Mantecas has two kills. Watch out for Green!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 142.284,
+   "dur": 5.274,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The laser is unlocked in the campaign: a single shot, a hundred damage."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 147.558,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 148.008,
+   "dur": 3.186,
+   "continua": true,
+   "cara": "triste",
+   "voz": "Ouch! Pepe loses 58 health."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 151.194,
+   "dur": 4.746,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The rifle never runs out and does twenty damage… but a headshot kills."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 155.94,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 156.39,
+   "dur": 7.146,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "War Zone has a campaign: ten missions, and at the end, General Bones, who shows up in a helicopter."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 163.536,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 163.986,
+   "dur": 1.578,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Oh boy, oh boy!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 165.564,
+   "dur": 1.836,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 167.4,
+   "dur": 7.074,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Right in the head! Taco goes down to Chuche el Águila's sniper rifle. Yellow is down to three."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 174.474,
+   "dur": 5.298,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Clean headshot! Pepe takes out Memo. Yellow has two left."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 179.772,
+   "dur": 0.228,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 180.0,
+   "dur": 2.67,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 182.67,
+   "dur": 7.074,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "Boom! Chuche el Águila's bomb takes out Pepe. Green has just one left: Marta Mantecas."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 189.744,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Headshot! Marta Mantecas hits Beto right in the head with the sniper rifle. Yellow is down to Nena alone."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 196.41,
+   "dur": 5.754,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Now every team is down to one soldier: Chuche el Águila, Marta Mantecas and Nena!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 202.164,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Chuche el Águila already has two kills."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 205.59,
+   "dur": 3.546,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Marta Mantecas is on fire: three kills!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 209.136,
+   "dur": 8.058,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Three and a half minutes in. Three soldiers left: Red with one, Green with one and Yellow with one."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 217.194,
+   "dur": 3.786,
+   "continua": true,
+   "cara": "triste",
+   "voz": "That hurt! Marta Mantecas is down to 55 health."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 220.98,
+   "dur": 6.834,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The boot barely does damage, but it pushes. Next to a cliff, it's the deadliest weapon."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 227.814,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 228.264,
+   "dur": 6.234,
+   "continua": true,
+   "cara": "guino",
+   "voz": "What does an AI do in an artillery war? Calculates the perfect arc… and misses anyway."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 234.498,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 234.948,
+   "dur": 1.952,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 236.9,
+   "dur": 3.018,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Nena goes flying and lands with 14 health!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 239.918,
+   "dur": 1.112,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 241.03,
+   "dur": 2.298,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Headshot on Marta Mantecas!",
+   "capitulo": "Green is out"
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 243.328,
+   "dur": 3.594,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "One on one! Chuche el Águila against Nena."
+  },
+  {
+   "video": "warzone-4cpu-edificio/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.922,
+   "dur": 8.778,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Headshot on Chuche el Águila! And it's over: Yellow wins! Nena is the last one standing, with 14 health."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "In 50 turns, Nena took out three rivals. Think you can beat the computer?",
+   "capitulo": "Play free"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Play free in the browser at dailychallenge dot click, slash war zone, or on Android and iPhone.",
+   "dice": "Play free in the browser at dailychallenge.click/warzone, or on Android and iPhone.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Are you subscribed yet? Follow us for more matches like this one.",
+   "continua": true
+  }
+ ]
+}

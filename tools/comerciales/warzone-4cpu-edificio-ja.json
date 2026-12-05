@@ -1,0 +1,589 @@
+{
+ "fuente": "pixel-ja12",
+ "voz": "ja-JP-Chirp3-HD-Achernar",
+ "idioma": "ja-JP",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#e8e07a",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "warzone/logo.png",
+  "logo_ancho": 744,
+  "lema": "ターン制の砲撃バトル",
+  "sitio": "dailychallenge.click/warzone",
+  "pie": "ブラウザ・Android・iPhoneで無料"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/warzone-4cpu-edificio-ja.mp4",
+ "musica": {
+  "archivo": "warzone-4cpu-edificio/ja/largo.mp4",
+  "desde": 0,
+  "volumen": 0.09
+ },
+ "marcador": "warzone-4cpu-edificio/marcador-ja.json",
+ "escenas": [
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 11.658,
+   "cara": "feliz",
+   "voz": "こんにちは！レイアです。今日のウォーゾーンは、4チームのバトルロイヤル。マップはビルです。4チームともコンピューターが、しかもハードで戦います。",
+   "dice": "こんにちは！LeIAです。今日のWar Zoneは、4チームのバトルロイヤル。マップはビルです。4チームともコンピューターが、しかもハードで戦います。",
+   "capitulo": "4チームのバトル"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 11.658,
+   "dur": 8.658,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "青、赤、緑、黄。各チーム4人の兵士で、最後まで生き残れるのは1チームだけ。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 20.316,
+   "dur": 9.738,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "画面の左右を見てね。4つのチームと兵士たち、それぞれのHPが出ています。矢印は今撃っている兵士です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 30.054,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 30.504,
+   "dur": 5.394,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "きいろチームのメンバーはメモ、ベト、タコとネナ。",
+   "dice": "黄チームのメンバーはMemo、Beto、TacoとNena。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 35.898,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 36.348,
+   "dur": 0.182,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 36.53,
+   "dur": 8.106,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "レーザー！ラ・ビチョンガがとっておきの一発でエル・トレロをたおしました！あかチームは残り3人。",
+   "dice": "レーザー！La Bichongaがとっておきの一発でEl Toreroをたおしました！赤チームは残り3人。",
+   "capitulo": "最初の脱落"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 44.636,
+   "dur": 0.394,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 45.03,
+   "dur": 7.818,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ダブルキル！トニョのばくだんでラ・ビチョンガとマヌエル・ガルベスが奈落へ！あおチーム、あと2人です。",
+   "dice": "ダブルキル！Toñoの爆弾でLa BichongaとManuel Galvezが奈落へ！青チーム、あと2人です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 52.848,
+   "dur": 6.234,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ヘッドショット！タコがリオバスをたおしました。みどりチームは残り3人。",
+   "dice": "ヘッドショット！TacoがLiobasをたおしました。緑チームは残り3人。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 59.082,
+   "dur": 4.194,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "トニョが絶好調！もう2人たおしました。",
+   "dice": "Toñoが絶好調！もう2人たおしました。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 63.276,
+   "dur": 4.914,
+   "continua": true,
+   "cara": "triste",
+   "voz": "痛そう！メモの残りHPは49。",
+   "dice": "痛そう！Memoの残りHPは49。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 68.19,
+   "dur": 1.14,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 69.33,
+   "dur": 7.314,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "出た、ネナのレーザー！ミランゴ、一撃でダウン！みどりチーム、あと2人です。",
+   "dice": "出た、Nenaのレーザー！Milango、一撃でダウン！緑チーム、あと2人です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 76.644,
+   "dur": 5.898,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "レーザーはキャンペーンで手に入ります。1発だけ、ダメージは100。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 82.542,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 82.992,
+   "dur": 0.408,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 83.4,
+   "dur": 7.314,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "アパツィンガン、奈落に落ちました！ロラのバズーカです。あおチームはソコリートひとりだけ。",
+   "dice": "Apatzingan、奈落に落ちました！Lolaのバズーカです。青チームはSocorritoひとりだけ。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 90.714,
+   "dur": 7.626,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ヘッドショット！マルタ・マンテカスがライフルでロラの頭を撃ちぬきました！あかチームは残り2人。",
+   "dice": "ヘッドショット！Marta MantecasがライフルでLolaの頭を撃ちぬきました！赤チームは残り2人。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 98.34,
+   "dur": 10.986,
+   "continua": true,
+   "cara": "normal",
+   "voz": "1分半経過。残りの兵士は9人：あおチーム1人、あかチーム2人、みどりチーム2人ときいろチーム4人。",
+   "dice": "1分半経過。残りの兵士は9人：青チーム1人、赤チーム2人、緑チーム2人と黄チーム4人。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 109.326,
+   "dur": 9.018,
+   "continua": true,
+   "cara": "normal",
+   "voz": "マップはビル。2チームは外の左右から、2チームはビルの中の2階と3階からスタートします。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 118.344,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 118.794,
+   "dur": 2.006,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 120.8,
+   "dur": 8.466,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "奈落へまっさかさま！ベトのグレネードでソコリートが落ちました。これであおチームは全滅！",
+   "dice": "奈落へまっさかさま！BetoのグレネードでSocorritoが落ちました。これで青チームは全滅！",
+   "capitulo": "青チーム脱落"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 129.266,
+   "dur": 5.154,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "残るはあかチーム、みどりチームときいろチームの3チーム。",
+   "dice": "残るは赤チーム、緑チームと黄チームの3チーム。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 134.42,
+   "dur": 9.306,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "レーザー！マルタ・マンテカスがとっておきの一発でトニョをたおしました！あかチームに残るのはチュチェ・エル・アギラだけです。",
+   "dice": "レーザー！Marta Mantecasがとっておきの一発でToñoをたおしました！赤チームに残るのはChuche el Aguilaだけです。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.726,
+   "dur": 5.274,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "マルタ・マンテカス、2キル目！みどりチームに注目です。",
+   "dice": "Marta Mantecas、2キル目！緑チームに注目です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 149.0,
+   "dur": 4.146,
+   "continua": true,
+   "cara": "triste",
+   "voz": "いたっ！ペペに58のダメージ。",
+   "dice": "いたっ！Pepeに58のダメージ。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 153.146,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "入口の外には奈落への穴。ジャンプでこえられます…押されなければ。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 159.812,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 160.262,
+   "dur": 6.066,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "屋上からスタートするチームはないけど、左の階段からのぼれます。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 166.328,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 166.778,
+   "dur": 0.622,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 167.4,
+   "dur": 8.394,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "頭に命中！タコ、チュチェ・エル・アギラのスナイパーにやられました。きいろチーム、あと3人です。",
+   "dice": "頭に命中！Taco、Chuche el Aguilaのスナイパーにやられました。黄チーム、あと3人です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 175.794,
+   "dur": 6.306,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ヘッドショット！ペペがメモをたおしました。きいろチームは残り2人。",
+   "dice": "ヘッドショット！PepeがMemoをたおしました。黄チームは残り2人。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 182.1,
+   "dur": 0.57,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 182.67,
+   "dur": 9.138,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "ドカーン！チュチェ・エル・アギラのばくだんがペペをたおしました。みどりチームはマルタ・マンテカスひとりだけ。",
+   "dice": "ドカーン！Chuche el Aguilaの爆弾がPepeをたおしました。緑チームはMarta Mantecasひとりだけ。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 191.808,
+   "dur": 8.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ヘッドショット！マルタ・マンテカスがスナイパーでベトの頭を撃ちぬきました！きいろチームに残るのはネナだけです。",
+   "dice": "ヘッドショット！Marta MantecasがスナイパーでBetoの頭を撃ちぬきました！黄チームに残るのはNenaだけです。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 200.634,
+   "dur": 6.618,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "これでどのチームも残り1人！チュチェ・エル・アギラ、マルタ・マンテカスとネナです。",
+   "dice": "これでどのチームも残り1人！Chuche el Aguila、Marta MantecasとNenaです。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 207.252,
+   "dur": 3.498,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "チュチェ・エル・アギラ、これで2人目！",
+   "dice": "Chuche el Aguila、これで2人目！"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 210.75,
+   "dur": 4.938,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "マルタ・マンテカスが絶好調！もう3人たおしました。",
+   "dice": "Marta Mantecasが絶好調！もう3人たおしました。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 215.688,
+   "dur": 10.098,
+   "continua": true,
+   "cara": "guino",
+   "voz": "コンピューターの兵士には、おなじみの名前もあります。リオバス、チュチェ・エル・アギラ、マヌエル・ガルベスとエル・トレロ…",
+   "dice": "コンピューターの兵士には、おなじみの名前もあります。Liobas、Chuche el Aguila、Manuel GalvezとEl Torero…"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 225.786,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 226.236,
+   "dur": 7.386,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ライフルは撃ちほうだいでダメージ20。でも頭に当たれば一撃です。"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 233.622,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 234.072,
+   "dur": 1.866,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "がんばれ！"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.938,
+   "dur": 0.962,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 236.9,
+   "dur": 4.218,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ネナがふっ飛ばされて、HP14で着地！",
+   "dice": "Nenaがふっ飛ばされて、HP14で着地！"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 241.118,
+   "dur": 3.066,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "マルタ・マンテカスにヘッドショット！",
+   "dice": "Marta Mantecasにヘッドショット！",
+   "capitulo": "緑チーム脱落"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 244.184,
+   "dur": 1.866,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "一騎打ち！"
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.05,
+   "dur": 0.72,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.77,
+   "dur": 0.2,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.97,
+   "dur": 9.786,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "チュチェ・エル・アギラにヘッドショット！試合終了！勝ったのはきいろチーム！ネナがHP14で生き残りました！",
+   "dice": "Chuche el Aguilaにヘッドショット！試合終了！勝ったのは黄チーム！NenaがHP14で生き残りました！"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "50ターンで、ネナが3人をたおしました。コンピューターに挑戦してみる？",
+   "dice": "50ターンで、Nenaが3人をたおしました。コンピューターに挑戦してみる？",
+   "capitulo": "無料で遊ぶ"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "ブラウザで無料：デイリーチャレンジ・ドット・クリック、スラッシュ、ウォーゾーン。AndroidとiPhoneでも遊べます。",
+   "dice": "ブラウザで無料：dailychallenge.click/warzone。AndroidとiPhoneでも遊べます。",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "チャンネル登録はもうした？こういう対戦をもっと見たいなら、フォローしてね！",
+   "continua": true
+  }
+ ]
+}

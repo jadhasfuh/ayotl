@@ -1,0 +1,580 @@
+{
+ "fuente": "pixel",
+ "voz": "es-US-Chirp3-HD-Achernar",
+ "idioma": "es-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#e8e07a",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "warzone/logo.png",
+  "logo_ancho": 744,
+  "lema": "Artillería por turnos",
+  "sitio": "dailychallenge.click/warzone",
+  "pie": "Gratis en el navegador, Android y iPhone"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/warzone-4cpu-edificio.mp4",
+ "musica": {
+  "archivo": "warzone-4cpu-edificio/es/largo.mp4",
+  "desde": 0,
+  "volumen": 0.09
+ },
+ "marcador": "warzone-4cpu-edificio/marcador-es.json",
+ "escenas": [
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 12.546,
+   "cara": "feliz",
+   "voz": "¡Hola! Soy Leia. Hoy, en Guar Zon: cuatro equipos, todos contra todos, en el mapa Edificio. Las cuatro computadoras juegan solas, y todas en difícil.",
+   "dice": "¡Hola! Soy LeIA. Hoy, en War Zone: cuatro equipos, todos contra todos, en el mapa Edificio. Las cuatro computadoras juegan solas, y todas en difícil.",
+   "capitulo": "Cuatro equipos"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 12.546,
+   "dur": 8.586,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Azul, rojo, verde y amarillo, con cuatro soldados cada uno. Sólo un equipo puede quedar en pie."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 21.132,
+   "dur": 9.474,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Fíjate en los lados: ahí están los cuatro equipos, sus soldados y la vida de cada uno. La flechita marca quién tira."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 30.606,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 31.056,
+   "dur": 4.314,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Traté de ponerme a dieta, pero mi archivo no se dejó comprimir."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 35.37,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 35.82,
+   "dur": 0.71,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 36.53,
+   "dur": 7.506,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡El láser! La Bichonga lo tenía guardado, y El Torero cae de un solo disparo. Al rojo le quedan tres.",
+   "capitulo": "Primera baja"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 44.036,
+   "dur": 0.994,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 45.03,
+   "dur": 8.106,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Doble baja! La bomba de Toño manda al vacío a La Bichonga y Manuel Gálvez. El azul se queda con dos."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 53.136,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Tiro a la cabeza! Taco elimina a Liobas. Al verde le quedan tres."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 58.722,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Toño va que vuela: dos bajas!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 62.028,
+   "dur": 5.346,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Por el amarillo juegan Memo, Beto, Taco y Nena."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 67.374,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 67.824,
+   "dur": 1.506,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 69.33,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "¡Zas, el láser de Nena! Milango queda fuera. El verde se queda con dos."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 75.996,
+   "dur": 5.946,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Afuera de cada puerta hay un foso al vacío. Se salta… si no te empujan."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 81.942,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 82.392,
+   "dur": 1.008,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 83.4,
+   "dur": 8.418,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Apatzingán se cae al vacío! Fue la bazuca de Lola. Al azul le queda uno solo: Socorrito."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 91.818,
+   "dur": 7.314,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Headshot! Marta Mantecas le da en la cabeza a Lola con el rifle. Al rojo le quedan dos."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 99.132,
+   "dur": 10.266,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Llevamos minuto y medio. Quedan nueve soldados: el azul con uno, el rojo con dos, el verde con dos y el amarillo con cuatro."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 109.398,
+   "dur": 9.666,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El mapa es Edificio: dos equipos empiezan afuera, uno a cada lado, y dos adentro, en el primer y el segundo piso."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 119.064,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 119.514,
+   "dur": 1.286,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 120.8,
+   "dur": 5.634,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Al vacío! La granada de Beto deja a Socorrito sin piso. ¡Y el azul queda fuera!",
+   "capitulo": "Fuera el azul"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 126.434,
+   "dur": 5.034,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Quedan tres equipos: el rojo, el verde y el amarillo."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 131.468,
+   "dur": 9.834,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "¡El láser! Marta Mantecas lo tenía guardado, y Toño cae de un solo disparo. El rojo se queda sólo con Chuche el Águila."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 141.302,
+   "dur": 4.554,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Marta Mantecas suma dos bajas. ¡Cuidado con el verde!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 145.856,
+   "dur": 6.426,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "A la azotea no sale nadie, pero se puede subir por la escalera de la izquierda."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 152.282,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 152.732,
+   "dur": 8.466,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Algunos nombres de la computadora son de la casa: Liobas, Chuche el Águila, Manuel Gálvez y El Torero…"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 161.198,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 161.648,
+   "dur": 5.034,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "El láser se gana en la campaña: un solo disparo, de cien de daño."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 166.682,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 167.132,
+   "dur": 0.268,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 167.4,
+   "dur": 8.058,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡A la cabeza! Taco cae con el francotirador de Chuche el Águila. El amarillo se queda con tres."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 175.458,
+   "dur": 6.234,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Tiro a la cabeza! Pepe elimina a Memo. Al amarillo le quedan dos."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 181.692,
+   "dur": 0.978,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 182.67,
+   "dur": 7.386,
+   "continua": true,
+   "cara": "enojo",
+   "voz": "¡Bum! La bomba de Chuche el Águila acaba con Pepe. Al verde le queda uno solo: Marta Mantecas."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 190.056,
+   "dur": 7.458,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Headshot! Marta Mantecas le da en la cabeza a Beto con el francotirador. El amarillo se queda sólo con Nena."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 197.514,
+   "dur": 6.234,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Ahora queda uno solo en cada equipo: Chuche el Águila, Marta Mantecas y Nena!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 203.748,
+   "dur": 3.714,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Chuche el Águila ya lleva dos bajas."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 207.462,
+   "dur": 4.266,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Marta Mantecas va que vuela: tres bajas!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.728,
+   "dur": 5.058,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El rifle es infinito y quita veinte… pero a la cabeza, mata."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 216.786,
+   "dur": 0.45,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 217.236,
+   "dur": 5.826,
+   "continua": true,
+   "cara": "triste",
+   "voz": "¡Eso dolió! A Marta Mantecas le quedan 55 de vida."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 223.062,
+   "dur": 9.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Llevamos tres minutos y medio. Quedan tres soldados: el rojo con uno, el verde con uno y el amarillo con uno."
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 232.608,
+   "dur": 2.154,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Vamos!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 234.762,
+   "dur": 2.138,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 236.9,
+   "dur": 3.954,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Nena sale volando y aterriza con 14 de vida!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 240.854,
+   "dur": 0.176,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 241.03,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Headshot a Marta Mantecas!",
+   "capitulo": "Fuera el verde"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 244.336,
+   "dur": 2.418,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "¡Uno contra uno!"
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.754,
+   "dur": 0.216,
+   "continua": true
+  },
+  {
+   "video": "warzone-4cpu-edificio/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 246.97,
+   "dur": 7.938,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Headshot a Chuche el Águila! ¡Y se acabó: gana el amarillo! Nena queda en pie, con 14 de vida."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "En 50 turnos, Nena eliminó a tres rivales. ¿Te atreves contra la computadora?",
+   "capitulo": "Juega gratis"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Juega gratis en el navegador, en Daily Challenge punto click, barra Guar Zon, o en Android y iPhone.",
+   "dice": "Juega gratis en el navegador, en dailychallenge.click/warzone, o en Android y iPhone.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "¿Ya estás suscrito? Síguenos para más partidas como esta.",
+   "continua": true
+  }
+ ]
+}
