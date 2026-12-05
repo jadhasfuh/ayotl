@@ -6,6 +6,7 @@ export const U05: Unidad = {
   lecciones: [
     {
       id: "funcion-hash-y-cubetas",
+      video: { es: { id: "fZh5-0a_Db0", desde: "2026-12-10T16:00:00-06:00" }, en: { id: "bCgKm6h0-ZU", desde: "2026-12-10T16:20:00-06:00" } },
       titulo: { es: "La función hash y las cubetas", en: "The hash function and the buckets" },
       resumen: {
         es: "Convertir una clave en el número de un cajón para encontrarla sin recorrer nada. Colisiones, factor de carga y por qué es O(1).",

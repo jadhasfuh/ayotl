@@ -590,6 +590,7 @@ console.log(contarIslas(mapa));`,
     },
     {
       id: "dijkstra",
+      video: { es: { id: "Y8teisc884k", desde: "2026-12-12T16:00:00-06:00" }, en: { id: "FLNDEPDhPeQ", desde: "2026-12-12T16:20:00-06:00" } },
       titulo: { es: "El camino más corto: Dijkstra", en: "The shortest path: Dijkstra" },
       resumen: {
         es: "Cuando las aristas pesan distinto, menos saltos no es menos kilómetros. El algoritmo de los mapas.",
