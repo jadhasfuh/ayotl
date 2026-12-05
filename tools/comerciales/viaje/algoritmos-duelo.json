@@ -1,0 +1,53 @@
+[
+ {
+  "clave": "algoritmos-duelo",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/algoritmos/rapido",
+  "video": "salida/algoritmos-duelo.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-14T16:00:00-06:00",
+  "titulo": "ALGORITMOS: Burbuja contra rápido (quicksort) #Shorts",
+  "descripcion": "Duelo de ordenamientos: burbuja contra rápido (quicksort), con los mismos 10 números y una comparación por turno. Burbuja compara vecinos y los cambia si están al revés; el rápido elige un pivote, deja a los menores a su izquierda y repite con cada lado. Con estos números el rápido termina en 23 comparaciones, cuando burbuja va a la mitad: con 10 números, burbuja siempre hace 45. Con mil, son 499 500 contra unas 10 800, y con un millón, medio billón contra unos 24 millones: n² contra n log n (las del rápido, contadas corriendo el código de la lección con números al azar). El quicksort lo inventó Tony Hoare en 1959, en Moscú, para ordenar las palabras de una frase antes de buscarlas en un diccionario; según contó él mismo, su primera idea fue la burbuja, y la descartó por lenta. LeIA lo narra con el código en JavaScript de las dos lecciones, que se pueden probar en el navegador.",
+  "cierre": "#Algoritmos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "ordenamiento",
+   "algoritmos de ordenamiento",
+   "quicksort",
+   "ordenamiento rápido",
+   "ordenamiento por burbuja",
+   "bubble sort",
+   "notación O grande",
+   "Tony Hoare",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ]
+ },
+ {
+  "clave": "algoritmos-duelo-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/algoritmos/rapido",
+  "video": "salida/algoritmos-duelo-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-14T16:20:00-06:00",
+  "titulo": "ALGORITHMS: Bubble sort vs quicksort #Shorts",
+  "descripcion": "Sorting duel: bubble sort versus quicksort, with the same 10 numbers and one comparison per turn. Bubble sort compares neighbors and swaps them if they're out of order; quicksort picks a pivot, moves the smaller numbers to its left and repeats on each side. With these numbers quicksort finishes in 23 comparisons, while bubble sort is only halfway: with 10 numbers, bubble sort always makes 45. With a thousand, it's 499,500 versus about 10,800, and with a million, half a trillion versus about 24 million: n² versus n log n (quicksort's, counted by running the lesson's code on random numbers). Tony Hoare invented quicksort in 1959, in Moscow, to sort the words of a sentence before looking them up in a dictionary; in his own telling, his first idea was bubble sort, and he dropped it for being too slow. LeIA walks through it with the JavaScript code from both lessons, which run in your browser.",
+  "cierre": "#Algorithms #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "sorting",
+   "sorting algorithms",
+   "quicksort",
+   "bubble sort",
+   "big O notation",
+   "Tony Hoare",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ]
+ }
+]
