@@ -8,7 +8,10 @@ Zone, con 4 equipos (el juego los admite desde el 6-nov) en uno de los mapas nue
 
   PY="$HOME/Documents/code challenge/.venv/bin/python"
   "$PY" tools/comerciales/warzone-4cpu.py cuatrofrentes 5 [--n 4] [--publicar 2026-11-12] [--idiomas es,en,ja]
-        [--seco] [--sin-plan]
+        [--seco] [--sin-plan] [--sin-repetir CLAVES]
+
+Por omisión, los datos y chistes que LeIA ya contó en las otras partidas largas de War Zone (warzone-4cpu-*.json en
+español) van al final de la cola, para que cada vídeo cuente cosas nuevas (4-dic, la tercera, en Edificio).
 
 Para escoger mapa y semilla, en territorio war: node tools/anuncio.js --partida cuatrofrentes,archipielago,edificio
 --buscar --semillas 1-12 --n 4 --equipos 4 (las de nota alta: mucha acción, sin muerte súbita y un final de uno solo;
@@ -33,7 +36,7 @@ mirar también en «fuera» que los equipos no caigan todos juntos).
 vídeos sin tocar youtube.json, y --solo-plan --publicar AAAA-MM-DD sólo escribe youtube.json (con los vídeos ya armados y
 revisados).
 """
-import argparse, colorsys, json, os, re, subprocess, sys, tempfile, time, unicodedata
+import argparse, colorsys, glob, json, os, re, subprocess, sys, tempfile, time, unicodedata
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -111,6 +114,8 @@ TX = {
         'siguen3': 'Quedan tres equipos: {lista}.',
         'siguen2': 'Quedan dos equipos: {a} contra {b}.',
         'uno_contra_uno': '¡Uno contra uno! {s1} contra {s2}.',
+        'uno_por_equipo': '¡Ahora queda uno solo en cada equipo: {lista}!',
+        'vuelo_casi': '¡{quien} sale volando y aterriza con {vida} de vida!',
         'vuelo': ['¡Uf! {quien} sale volando {dist} píxeles, pero aterriza.', '¡Qué vuelo! {quien} recorre {dist} píxeles por el aire… y sigue en pie.', '¡Allá va {quien}! {dist} píxeles de vuelo, y se levanta.'],
         'golpe': ['¡Auch! {quien} pierde {dano} de vida.', '¡Eso dolió! A {quien} le quedan {vida} de vida.', '¡Uy! {dano} de daño para {quien}.'],
         'casi': ['¡{quien} sigue en pie con {vida} de vida! Por un pelo.', '¡Por poco! A {quien} le quedan {vida} de vida.'],
@@ -163,6 +168,8 @@ TX = {
         'siguen3': 'Three teams left: {lista}.',
         'siguen2': 'Two teams left: {a} against {b}.',
         'uno_contra_uno': 'One on one! {s1} against {s2}.',
+        'uno_por_equipo': 'Now every team is down to one soldier: {lista}!',
+        'vuelo_casi': '{quien} goes flying and lands with {vida} health!',
         'vuelo': ['Whoa! {quien} flies {dist} pixels, but lands.', 'What a flight! {quien} travels {dist} pixels through the air… and is still standing.', 'There goes {quien}! {dist} pixels of air time, and back up again.'],
         'golpe': ['Ouch! {quien} loses {dano} health.', 'That hurt! {quien} is down to {vida} health.', 'Oof! {dano} damage to {quien}.'],
         'casi': ['{quien} is still standing with {vida} health! By a hair.', 'Close one! {quien} is down to {vida} health.'],
@@ -215,6 +222,8 @@ TX = {
         'siguen3': '残るは{lista}の3チーム。',
         'siguen2': '残り2チーム！{a}対{b}です。',
         'uno_contra_uno': '一騎打ち！{s1}対{s2}！',
+        'uno_por_equipo': 'これでどのチームも残り1人！{lista}です。',
+        'vuelo_casi': '{quien}がふっ飛ばされて、HP{vida}で着地！',
         'vuelo': ['うわっ！{quien}が{dist}ピクセルふっ飛んだけど、着地！', 'すごい飛距離！{quien}、{dist}ピクセル飛んでもまだ生きてます。', '{quien}が{dist}ピクセル飛ばされた！でも立ち上がります。'],
         'golpe': ['いたっ！{quien}に{dano}のダメージ。', '痛そう！{quien}の残りHPは{vida}。', 'うわっ、{quien}に{dano}ダメージ！'],
         'casi': ['{quien}、HP{vida}でギリギリ生きてます！', 'あぶない！{quien}の残りHPは{vida}だけ。'],
@@ -327,9 +336,10 @@ DATOS = [
     {'cara': 'normal', 'es': 'Cada soldado empieza con cien de vida. Las barras de arriba son la vida de cada equipo.',
      'en': "Every soldier starts with a hundred health. The bars at the top are each team's health.",
      'ja': '兵士のHPは最初100。上のバーはチームごとのHPです。'},
-    {'cara': 'feliz', 'es': 'Cada mapa tiene su música, y toda es de la familia del hardcore: gabber, breakcore, frenchcore…',
-     'en': "Every map has its own track, and they're all from the hardcore family: gabber, breakcore, frenchcore…",
-     'ja': 'マップごとに曲があって、ぜんぶハードコア系。ガバ、ブレイクコア、フレンチコア…'},
+    # (4-dic: los tres mapas nuevos no tienen pieza propia, suena la hardcore: ya no dice «cada mapa tiene su música»)
+    {'cara': 'feliz', 'es': 'La música del juego son doce piezas propias, todas de la familia del hardcore: gabber, breakcore, frenchcore…',
+     'en': "The game's music is twelve original tracks, all from the hardcore family: gabber, breakcore, frenchcore…",
+     'ja': 'ゲームの音楽はオリジナル12曲。ぜんぶハードコア系です。ガバ、ブレイクコア、フレンチコア…'},
     {'cara': 'guino', 'es': 'Mi mamá era una calculadora. Por eso siempre cuento contigo.',
      'en': "My mom was a calculator. That's why I can always count on you.",
      'ja': 'パソコンに冷たくしないでね。すぐフリーズしちゃうから。'},
@@ -401,6 +411,24 @@ DATOS_MAPA = {
 }
 
 
+YA_DICHOS = set()   # los DATOS que LeIA ya contó en las partidas largas anteriores (--sin-repetir): van al final de la cola
+
+
+def ya_dichos(claves):
+    """Los DATOS que ya salen en los guiones en español de esas claves (<clave>.json), por su primera página (como
+    kazan-larga.py). El primero (los lados) va siempre primero."""
+    vistos, base = set(), {'leia': TX['es']['leia'], 'wz': TX['es']['wz']}
+    for c in claves:
+        ruta = os.path.join(AQUI, f'{c}.json')
+        if not os.path.exists(ruta):
+            sys.exit(f'--sin-repetir: no está {c}.json')
+        dicho = '\n'.join(e['voz'] for e in json.load(open(ruta, encoding='utf-8'))['escenas'] if e.get('voz'))
+        for k, d in enumerate(DATOS):
+            if k and marcas(paginas(marcar(d['es'], base), 'es')[0])[1] in dicho:
+                vistos.add(k)
+    return vistos
+
+
 # ---------------------------------------------------------------------------------------------------- marcas
 def marcas(s):
     """'{Chuche el Aguila|チュチェ・エル・アギラ}…' -> (lo que se lee, lo que se pronuncia)."""
@@ -417,7 +445,8 @@ def marcar(plantilla, valores):
 
 
 def sin_acentos(s):
-    return ''.join(ch for ch in unicodedata.normalize('NFD', s) if unicodedata.category(ch) != 'Mn')
+    """Los nombres en japonés, como los escribe el juego: sin acentos, pero con la ñ (TOÑO, no «Tono»; 4-dic)."""
+    return unicodedata.normalize('NFC', ''.join(ch for ch in unicodedata.normalize('NFD', s) if unicodedata.category(ch) != 'Mn' or ch == '\u0303'))
 
 
 def trozos(s, corte):
@@ -654,7 +683,7 @@ def guion(p, mapa, lang, carpeta, medir, n):
             cap = tx['cap']['doble']
         suceso(g['t'], 6, 9, 'sorpresa' if len(vs) > 1 or vs[0]['nombre'] in g['cabeza'] or vs[0]['vacio'] else 'enojo', texto, corta, cap, 'baja')
         if fuera:   # quiénes siguen
-            vivos = g['vivos']; siguen = [i for i, x in enumerate(vivos) if x > 0]
+            vivos = g['vivos']; siguen = [i for i, x in enumerate(vivos) if x > 0]; corta_ = None
             if len(siguen) == 3:
                 m = marcar(tx['siguen3'], {'lista': lista([eq(i)['el_eq'] for i in siguen])})
             elif len(siguen) == 2:
@@ -662,12 +691,17 @@ def guion(p, mapa, lang, carpeta, medir, n):
                 if vivos[i1] == 1 and vivos[i2] == 1:
                     s1, s2 = [next(n_ for n_ in p.soldados[i] if n_ not in {x['nombre'] for gg in p.grupos[:gi + 1] for x in gg['victimas']}) for i in siguen]
                     m = marcar(tx['uno_contra_uno'], {'s1': nom(s1), 's2': nom(s2)})
+                    corta_ = tx['uno_contra_uno'].split('{')[0].strip()   # «¡Uno contra uno!» si no cabe entero
                 else:
                     m = marcar(tx['siguen2'], {'a': eq(i1)['el_eq'], 'b': eq(i2)['el_eq']})
             else:
                 m = None
             if m:
-                suceso(g['t_fin'] + 0.2, 5, 14, 'pensando', m, tipo='siguen')
+                suceso(g['t_fin'] + 0.2, 5, 14, 'pensando', m, corta_, tipo='siguen')
+        elif sum(1 for x in g['vivos'] if x) >= 3 and all(x <= 1 for x in g['vivos']):   # uno solo en cada equipo (4-dic, Edificio 2)
+            siguen = [i for i, x in enumerate(g['vivos']) if x]
+            ult = [next(n_ for n_ in p.soldados[i] if n_ not in {x['nombre'] for gg in p.grupos[:gi + 1] for x in gg['victimas']}) for i in siguen]
+            suceso(g['t_fin'] + 0.2, 5, 20, 'sorpresa', marcar(tx['uno_por_equipo'], {'lista': lista([nom(x) for x in ult])}), tipo='siguen')
         if a and ea not in eqs and bajas_de[a] >= 2:
             k_ = bajas_de[a]
             suceso(g['t_fin'] + 0.5, 2, 30, 'feliz', marcar(variante('racha', gi), {'quien': nom(a), 'k': num(k_), **eq(ea)}), tipo='racha')
@@ -680,7 +714,13 @@ def guion(p, mapa, lang, carpeta, medir, n):
     for e in p.E:
         if e['tipo'] == 'sale_volando' and e['termina'] == 'aterriza' and e['distancia'] >= 60:
             q = p.quien(e['quien'])
-            if muere_en.get(q, 1e9) - e['t'] > 4:
+            # si además se queda con 15 de vida o menos, las dos cosas en una frase que se dice siempre (4-dic, Edificio 2:
+            # Nena vuela 105 px y queda con 14; la frase del vuelo no cabía antes de la baja siguiente y sólo dijo «¡Vamos!»)
+            vida = next((gl['vida'] for x in p.E if x['tipo'] == 'golpe' and abs(x['t'] - e['t']) < 1 for gl in x['golpes']
+                         if p.quien(gl['quien']) == q and gl['vida'] > 0), None)
+            if muere_en.get(q, 1e9) - e['t'] > 4 and vida is not None and vida <= 15:
+                suceso(e['t'], 5, 4, 'sorpresa', marcar(tx['vuelo_casi'], {'quien': nom(q), 'dist': (str(e['distancia']),) * 2, 'vida': (str(vida),) * 2}), tipo='vuelo_casi')
+            elif muere_en.get(q, 1e9) - e['t'] > 4:
                 suceso(e['t'], 3, 3, 'sorpresa', marcar(variante('vuelo'), {'quien': nom(q), 'dist': (str(e['distancia']),) * 2}), tipo='vuelo')
         elif e['tipo'] == 'golpe':
             for gl in e['golpes']:
@@ -715,7 +755,8 @@ def guion(p, mapa, lang, carpeta, medir, n):
         relleno(marcar(dm[lang], base), dm['cara'], desde=30 + 60 * k)
     if len(casa) >= 3:
         relleno(marcar(tx['casa'], {'lista': lista([nom(x) for x in casa[:4]])}), 'guino', desde=60)
-    for d in DATOS[1:]:
+    # lo que ya contó en las partidas largas anteriores (YA_DICHOS) va al final, para que cada vídeo cuente cosas nuevas
+    for d in (DATOS[k] for k in [k for k in range(1, len(DATOS)) if k not in YA_DICHOS] + sorted(YA_DICHOS)):
         relleno(marcar(d[lang], base), d['cara'], desde=d.get('desde', 0), hasta=d.get('hasta', 1e9))
 
     # --- el tiempo: lo que pasa en cuanto pasa; en los huecos, lo siguiente que quepa
@@ -766,6 +807,8 @@ def guion(p, mapa, lang, carpeta, medir, n):
                 m = s['corta']
             if s['tipo'] in ('golpe', 'vuelo', 'casi') and t - dichos.get(s['tipo'], -99) < 8:
                 vivas.remove(s); dicha = True; break   # no dos «¡auch!» seguidos
+            if s['tipo'] in ('siguen', 'vuelo_casi') and t + cuanto(m) > fin_voz + 0.3:
+                vivas.remove(s); dicha = True; break   # no se come la última baja: la dice el final (4-dic)
             if t + cuanto(m) <= tope or s['prio'] >= 5:   # una baja se dice siempre, aunque empuje lo que sigue
                 cap = s['capitulo'] if s['capitulo'] and all(abs(t - c) >= 11 for c in caps) else None
                 if cap:
@@ -941,9 +984,17 @@ def main():
     ap.add_argument('--seco', action='store_true')
     ap.add_argument('--sin-plan', action='store_true')
     ap.add_argument('--solo-plan', action='store_true', help='no arma los vídeos (ya están en salida/): sólo escribe youtube.json')
+    ap.add_argument('--sin-repetir', help='claves de partidas largas anteriores, con comas: los datos y chistes que LeIA ya contó en '
+                    'ellas van al final (por omisión, todas las warzone-4cpu-* en español menos ésta; "" para ninguna)')
     a = ap.parse_args()
     idiomas = a.idiomas.split(',')
     carpeta = f'warzone-4cpu-{a.mapa}'
+    if a.sin_repetir is None:
+        a.sin_repetir = ','.join(sorted(c for c in (os.path.basename(r)[:-5] for r in glob.glob(os.path.join(AQUI, 'warzone-4cpu-*.json')))
+                                        if not re.search(r'-(en|ja)$', c) and c != carpeta))
+    YA_DICHOS.update(ya_dichos([c for c in a.sin_repetir.split(',') if c]))
+    if YA_DICHOS:
+        print(f'sin repetir ({a.sin_repetir}): {len(YA_DICHOS)} de los {len(DATOS)} datos y chistes ya se dijeron; van al final')
     base = os.path.join(AQUI, carpeta)
     for lang in ['es'] + [l for l in idiomas if l != 'es']:   # la española siempre: de ahí salen los tiempos
         dir_ = os.path.join(base, lang)
