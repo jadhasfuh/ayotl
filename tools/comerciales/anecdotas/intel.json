@@ -1,0 +1,260 @@
+{
+ "_nota": "Segunda anécdota de TI, para el jueves 10-dic-2026: Intel y Busicom, el encargo de una calculadora japonesa que acabó en el 4004. Hecha por un agente el 4-dic (Adrián, de viaje del 7 al 17-dic). Cada dato está en dos fuentes o más. No se dice cuántos chips pedía Busicom porque las fuentes no coinciden (Intel dice 12; Wikipedia, siete; Shima habló de ocho); ni que Shima «se enfureció» (sólo lo cuenta IEEE Spectrum, citando a Faggin): sí que no había nada hecho, que está en las dos.",
+ "juego": "Intel, Busicom y el 4004",
+ "clave": "anecdota-intel",
+ "app": "anecdotas",
+ "acento": "#6cb4f0",
+ "hechos": [
+  "En abril de 1969 Busicom (Nippon Calculating Machine Corp.), fabricante japonés de calculadoras, le encargó a Intel un juego de chips a la medida para su calculadora 141-PF (Wikipedia, Intel, IEEE Spectrum).",
+  "A Ted Hoff, de Intel, el diseño le pareció demasiado complicado (Intel: «too unwieldy»; Spectrum: le preocupaba fabricar tantos chips); con Stan Mazor propuso cuatro chips, uno de ellos un procesador programable: el MCS-4 con el 4004 (Wikipedia, Intel, Computer History Museum).",
+  "Federico Faggin llegó a Intel desde Fairchild en abril de 1970 y tomó el proyecto; Masatoshi Shima, de Busicom, llegó ese mes y vio que no se había avanzado nada desde su visita anterior (Wikipedia: «no further work had been done»; Spectrum: «no work had been done in the five months»). Shima se quedó unos seis meses a ayudar (Wikipedia, Spectrum).",
+  "Busicom recibió los chips funcionando en marzo de 1971 (Wikipedia, Spectrum).",
+  "Faggin grabó sus iniciales, F.F., en el silicio del 4004 (Wikipedia, Spectrum).",
+  "Las calculadoras bajaron de precio y Busicom pidió un descuento; en mayo de 1971 Intel le devolvió los 60 000 dólares que había puesto para el desarrollo a cambio de poder vender el chip para todo menos calculadoras (Intel, Wikipedia; Spectrum y Wikipedia de Busicom confirman el cambio).",
+  "El 15 de noviembre de 1971 Intel lo anunció en Electronic News: «Announcing a new era of integrated electronics»; fue el primer microprocesador comercial (Wikipedia, Intel, Computer History Museum).",
+  "El 4004 tenía 2300 transistores (Wikipedia, IEEE Spectrum, Computer History Museum; una fuente dice 2250: se dice la que dan las tres).",
+  "Busicom quebró en 1974 (Wikipedia de Busicom, Intel).",
+  "Faggin fundó Zilog en 1974 y con Shima hizo el Z80, lanzado en 1976 (Wikipedia de Faggin, Shima y Z80; IEEE Spectrum).",
+  "La máquina de arcade de Pac-Man lleva un Z80 a 3.072 MHz (Wikipedia del Z80, la wiki de NESdev, Time Extension)."
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Intel_4004",
+  "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+  "https://spectrum.ieee.org/chip-hall-of-fame-intel-4004-microprocessor",
+  "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/",
+  "https://www.computerhistory.org/tdih/november/15/",
+  "https://en.wikipedia.org/wiki/Masatoshi_Shima",
+  "https://en.wikipedia.org/wiki/Federico_Faggin",
+  "https://en.wikipedia.org/wiki/Busicom",
+  "https://en.wikipedia.org/wiki/Zilog_Z80",
+  "https://spectrum.ieee.org/chip-hall-of-fame-zilog-z80-microprocessor",
+  "https://obscure.nesdev.org/wiki/Namco_Pac-Man",
+  "https://www.timeextension.com/news/2024/04/the-processor-used-in-pac-man-is-being-discontinued-48-years-after-it-launched"
+ ],
+ "escenas": [
+  {
+   "imagen": "1-encargo.png",
+   "cara": "normal",
+   "es": {
+    "texto": "EL ENCARGO",
+    "frases": [
+     {
+      "dice": "1969: Busicom, una empresa japonesa de calculadoras, le pide a Intel los chips de un modelo nuevo.",
+      "voz": "Mil novecientos sesenta y nueve: Bísicom, una empresa japonesa de calculadoras, le pide a Íntel los chips de un modelo nuevo."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE ORDER",
+    "frases": [
+     {
+      "dice": "1969: Busicom, a Japanese calculator company, asks Intel to make the chips for a new calculator.",
+      "voz": "Nineteen sixty-nine: Bizzicom, a Japanese calculator company, asks Intel to make the chips for a new calculator."
+     }
+    ]
+   }
+  },
+  {
+   "imagen": "2-idea.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "UNA IDEA MEJOR",
+    "frases": [
+     {
+      "dice": "Ted Hoff, de Intel, ve el diseño y piensa: son demasiados chips.",
+      "voz": "Ted Jof, de Íntel, ve el diseño y piensa: son demasiados chips."
+     },
+     {
+      "dice": "Con Stan Mazor propone otra cosa: cuatro chips, y uno de ellos, un procesador que se programa.",
+      "voz": "Con Estan Méisor propone otra cosa: cuatro chips, y uno de ellos, un procesador que se programa."
+     }
+    ]
+   },
+   "en": {
+    "texto": "A BETTER IDEA",
+    "frases": [
+     "Intel's Ted Hoff looks at the design and thinks: that's way too many chips.",
+     "With Stan Mazor, he pitches something else: four chips, one of them a processor you can program."
+    ]
+   }
+  },
+  {
+   "imagen": "3-vacio.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "ABRIL DE 1970",
+    "frases": [
+     {
+      "dice": "Pasan meses. En abril de 1970 llega Masatoshi Shima, de Busicom, a ver cómo va… ¡y no hay nada hecho!",
+      "voz": "Pasan meses. En abril de mil novecientos setenta llega Masatoshi Shima, de Bísicom, a ver cómo va… ¡y no hay nada hecho!"
+     },
+     {
+      "dice": "Faggin, el encargado, acaba de llegar. Shima se queda a ayudarle, y en 1971 los chips ya funcionan.",
+      "voz": "Fáyin, el encargado, acaba de llegar. Shima se queda a ayudarle, y en mil novecientos setenta y uno los chips ya funcionan."
+     }
+    ]
+   },
+   "en": {
+    "texto": "APRIL 1970",
+    "frases": [
+     {
+      "dice": "Months go by. In April 1970, Masatoshi Shima comes from Busicom to check on it… and nothing's been done!",
+      "voz": "Months go by. In April 1970, Masatoshi Shima comes from Bizzicom to check on it… and nothing's been done!"
+     },
+     {
+      "dice": "Faggin, the new lead, has just joined. Shima stays to help, and by 1971 the chips work.",
+      "voz": "Fadjeen, the new lead, has just joined. Shima stays to help, and by 1971 the chips work."
+     }
+    ]
+   }
+  },
+  {
+   "imagen": "4-descuento.png",
+   "cara": "guino",
+   "es": {
+    "texto": "EL DESCUENTO",
+    "frases": [
+     {
+      "dice": "Pero las calculadoras bajan de precio, y Busicom pide un descuento.",
+      "voz": "Pero las calculadoras bajan de precio, y Bísicom pide un descuento."
+     },
+     {
+      "dice": "Intel le devuelve 60 mil dólares… y a cambio puede vender el chip para todo, menos calculadoras.",
+      "voz": "Íntel le devuelve sesenta mil dólares… y a cambio puede vender el chip para todo, menos calculadoras."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE DISCOUNT",
+    "frases": [
+     {
+      "dice": "But calculator prices drop, and Busicom asks for a discount.",
+      "voz": "But calculator prices drop, and Bizzicom asks for a discount."
+     },
+     "Intel gives back 60,000 dollars… and in return it can sell the chip for anything but calculators."
+    ]
+   }
+  },
+  {
+   "imagen": "5-anuncio.png",
+   "cara": "feliz",
+   "es": {
+    "texto": "15 DE NOVIEMBRE DE 1971",
+    "frases": [
+     {
+      "dice": "Y el 15 de noviembre de 1971, Intel anuncia el 4004: el primer microprocesador que se vendió.",
+      "voz": "Y el quince de noviembre de mil novecientos setenta y uno, Íntel anuncia el cuatro cero cero cuatro: el primer microprocesador que se vendió."
+     },
+     {
+      "dice": "Tenía 2,300 transistores… y las iniciales de Faggin grabadas en el silicio.",
+      "voz": "Tenía dos mil trescientos transistores… y las iniciales de Fáyin grabadas en el silicio."
+     }
+    ]
+   },
+   "en": {
+    "texto": "NOVEMBER 15, 1971",
+    "frases": [
+     {
+      "dice": "And on November 15, 1971, Intel announces the 4004: the first microprocessor you could buy.",
+      "voz": "And on November 15, 1971, Intel announces the four oh oh four: the first microprocessor you could buy."
+     },
+     {
+      "dice": "It had 2,300 transistors… and Faggin's initials etched into the silicon.",
+      "voz": "It had 2,300 transistors… and Fadjeen's initials etched into the silicon."
+     }
+    ]
+   }
+  },
+  {
+   "imagen": "6-despues.png",
+   "cara": "feliz",
+   "es": {
+    "texto": "¿Y DESPUÉS?",
+    "frases": [
+     {
+      "dice": "Busicom quebró en 1974. Faggin y Shima hicieron después el Z80: el chip de las maquinitas de Pac-Man.",
+      "voz": "Bísicom quebró en mil novecientos setenta y cuatro. Fáyin y Shima hicieron después el zeta ochenta: el chip de las maquinitas de Pac Man."
+     }
+    ]
+   },
+   "en": {
+    "texto": "AND THEN?",
+    "frases": [
+     {
+      "dice": "Busicom went bust in 1974. Faggin and Shima later made the Z80: the chip in Pac-Man arcade machines.",
+      "voz": "Bizzicom went bust in 1974. Fadjeen and Shima later made the Z eighty: the chip in Pac-Man arcade machines."
+     }
+    ]
+   }
+  }
+ ],
+ "pregunta": {
+  "imagen": "7-pregunta.png",
+  "cara": "feliz",
+  "es": {
+   "texto": "¿Y TÚ?",
+   "frases": [
+    {
+     "dice": "¿Tú qué le habrías encargado a Intel en 1969? Cuéntame en los comentarios.",
+     "voz": "¿Tú qué le habrías encargado a Íntel en mil novecientos sesenta y nueve? Cuéntame en los comentarios."
+    }
+   ]
+  },
+  "en": {
+   "texto": "HOW ABOUT YOU?",
+   "frases": [
+    "What would you have ordered from Intel in 1969? Tell me in the comments."
+   ]
+  }
+ },
+ "cierre": {
+  "es": {
+   "voz": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en Daily Challenge punto click.",
+   "dice": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en dailychallenge.click"
+  },
+  "en": {
+   "voz": "And if you like retro games, there's a different one every day, free, at Daily Challenge dot click.",
+   "dice": "And if you like retro games, there's a different one every day, free, at dailychallenge.click"
+  }
+ },
+ "youtube": {
+  "es": {
+   "titulo": "ANÉCDOTAS DE TI: Una calculadora japonesa dio origen al microprocesador #shorts",
+   "descripcion": "En 1969, Busicom, una empresa japonesa de calculadoras, le encargó a Intel los chips de una calculadora nueva. Ted Hoff y Stan Mazor propusieron algo más simple: cuatro chips, uno de ellos un procesador que se podía programar. Federico Faggin y Masatoshi Shima lo hicieron realidad, Busicom vendió los derechos a cambio de un descuento y, el 15 de noviembre de 1971, Intel anunció el 4004, el primer microprocesador comercial. LeIA te cuenta cómo pasó.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: Intel, IEEE Spectrum, Computer History Museum, Time Extension, la wiki de NESdev y Wikipedia en inglés.",
+   "etiquetas": [
+    "Intel",
+    "Intel 4004",
+    "Busicom",
+    "microprocesador",
+    "Federico Faggin",
+    "Masatoshi Shima",
+    "Ted Hoff",
+    "Z80",
+    "historia de la computación",
+    "anécdotas",
+    "tecnología",
+    "LeIA"
+   ],
+   "cierre": "#Intel #HistoriaDeLaComputación #RetroComputing"
+  },
+  "en": {
+   "titulo": "TECH TALES: A Japanese calculator gave us the microprocessor #shorts",
+   "descripcion": "In 1969, Busicom, a Japanese calculator company, asked Intel to make the chips for a new calculator. Ted Hoff and Stan Mazor pitched something simpler: four chips, one of them a processor you could program. Federico Faggin and Masatoshi Shima made it real, Busicom gave up the rights in exchange for a discount and, on November 15, 1971, Intel announced the 4004, the first commercial microprocessor. LeIA tells you how it happened.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: Intel, IEEE Spectrum, Computer History Museum, Time Extension, the NESdev wiki and English Wikipedia.",
+   "etiquetas": [
+    "Intel",
+    "Intel 4004",
+    "Busicom",
+    "microprocessor",
+    "Federico Faggin",
+    "Masatoshi Shima",
+    "Ted Hoff",
+    "Z80",
+    "computer history",
+    "tech stories",
+    "technology",
+    "LeIA"
+   ],
+   "cierre": "#Intel #ComputerHistory #RetroComputing"
+  }
+ }
+}

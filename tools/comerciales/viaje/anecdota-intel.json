@@ -1,0 +1,51 @@
+[
+ {
+  "clave": "anecdota-intel",
+  "app": "anecdotas",
+  "video": "salida/anecdota-intel.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-10T13:00:00-06:00",
+  "titulo": "ANÉCDOTAS DE TI: Una calculadora japonesa dio origen al microprocesador #shorts",
+  "descripcion": "En 1969, Busicom, una empresa japonesa de calculadoras, le encargó a Intel los chips de una calculadora nueva. Ted Hoff y Stan Mazor propusieron algo más simple: cuatro chips, uno de ellos un procesador que se podía programar. Federico Faggin y Masatoshi Shima lo hicieron realidad, Busicom vendió los derechos a cambio de un descuento y, el 15 de noviembre de 1971, Intel anunció el 4004, el primer microprocesador comercial. LeIA te cuenta cómo pasó.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: Intel, IEEE Spectrum, Computer History Museum, Time Extension, la wiki de NESdev y Wikipedia en inglés.",
+  "etiquetas": [
+   "Intel",
+   "Intel 4004",
+   "Busicom",
+   "microprocesador",
+   "Federico Faggin",
+   "Masatoshi Shima",
+   "Ted Hoff",
+   "Z80",
+   "historia de la computación",
+   "anécdotas",
+   "tecnología",
+   "LeIA"
+  ],
+  "cierre": "#Intel #HistoriaDeLaComputación #RetroComputing"
+ },
+ {
+  "clave": "anecdota-intel-en",
+  "app": "anecdotas",
+  "video": "salida/anecdota-intel-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-10T13:20:00-06:00",
+  "titulo": "TECH TALES: A Japanese calculator gave us the microprocessor #shorts",
+  "descripcion": "In 1969, Busicom, a Japanese calculator company, asked Intel to make the chips for a new calculator. Ted Hoff and Stan Mazor pitched something simpler: four chips, one of them a processor you could program. Federico Faggin and Masatoshi Shima made it real, Busicom gave up the rights in exchange for a discount and, on November 15, 1971, Intel announced the 4004, the first commercial microprocessor. LeIA tells you how it happened.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: Intel, IEEE Spectrum, Computer History Museum, Time Extension, the NESdev wiki and English Wikipedia.",
+  "etiquetas": [
+   "Intel",
+   "Intel 4004",
+   "Busicom",
+   "microprocessor",
+   "Federico Faggin",
+   "Masatoshi Shima",
+   "Ted Hoff",
+   "Z80",
+   "computer history",
+   "tech stories",
+   "technology",
+   "LeIA"
+  ],
+  "cierre": "#Intel #ComputerHistory #RetroComputing",
+  "idioma": "en"
+ }
+]
