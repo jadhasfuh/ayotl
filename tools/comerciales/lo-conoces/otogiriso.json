@@ -1,0 +1,335 @@
+{
+ "_nota": "Quinta ficha de «¿Lo conoces?» (4-dic-2026), para el sábado 12-dic. Cada dato salió de las fuentes de abajo, leídas ese día, con dos fuentes o más. No se cuenta ningún final ni el secreto de Nami (sólo que lo hay). NO se dice: el «lenguaje de las flores» (復讐 «venganza» según el artículo del juego, 怨念・迷信 según el de la planta: no coinciden), la silla de ruedas de la momia (sólo la Wikipedia en inglés) ni la cifra exacta de ventas (en: «around 300,000» y «shipped over 300,000»; ja: 30万本以上: en la descripción, «más de 300 000»). Ojo con lo de Sweet Home: lo dicen las Wikipedias en inglés de «Otogirisō» y de «Sweet Home (video game)», pero las dos citan la misma entrevista de Koichi Nakamura con Jeremy Parish (Polygon, 17-dic-2018), que no se pudo abrir desde aquí. Pronunciación: en español «Otoguirisó» y en inglés «Otoghiriso» (voz), en japonés おとぎりそう y なみ.",
+ "juego": "Otogirisō (弟切草)",
+ "clave": "lo-conoces-otogiriso",
+ "fuente_ja": "pixel-ja12",
+ "ficha": {
+  "plataforma": "Super Famicom",
+  "fecha": "1992-03-07",
+  "empresa": "Chunsoft",
+  "autor": "Koichi Nakamura (director), Shukei Nagasaka (長坂秀佳) (guion)",
+  "solo_en_japon": "sí, oficialmente (traducción de aficionados al inglés en 2024)"
+ },
+ "hechos": [
+  "Salió el 7 de marzo de 1992 para Super Famicom; es de Chunsoft y fue el primer juego que Chunsoft publicó con su propia marca (antes desarrollaba para otras, como Enix con Dragon Quest).",
+  "Es la primera «sound novel» (サウンドノベル), la serie de Chunsoft: el texto se lee encima de dibujos, con música y efectos de sonido (puertas, pasos, gritos; en japonés: puertas y el agua del acuario).",
+  "La trama: el protagonista (sin nombre en la versión de Super Famicom) y su novia Nami se pierden en coche por un camino de montaña lleno de flores (オトギリソウ); aparece otro coche de frente, los frenos fallan, el coche queda inservible, llueve y se refugian en una mansión de estilo europeo rodeada de esas flores.",
+  "En la mansión hay una armadura, un acuario (turbio, en inglés) y una momia; poco a poco se descubre que Nami tiene que ver con esa casa.",
+  "Cada elección cambia la historia; al volver a jugar salen opciones, historias y finales nuevos (y, al final, la «pinku no shiori», el separador rosa).",
+  "Oficialmente sólo salió en Japón (Super Famicom; PlayStation en 1999 como Otogirisō Sosei-hen; Consola Virtual de Wii y Wii U en Japón). En 2024 salió una traducción al inglés hecha por aficionados.",
+  "El título es el nombre japonés de la planta Hypericum erectum (flores amarillas). La leyenda: un hermano mayor mató a su hermano menor por revelar el secreto de una medicina hecha con ella, y las manchitas negras de sus hojas serían su sangre.",
+  "Vendió más de 300 000 copias. En 2001 tuvo película.",
+  "Su director, Koichi Nakamura, dijo que Sweet Home (Capcom, 1989) daba tanto miedo que no querías seguir jugando, y que quería que en Otogirisō diera miedo apretar el botón para seguir la historia (ver la nota)."
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Otogirisō",
+  "https://ja.wikipedia.org/wiki/弟切草_(ゲーム)",
+  "https://ja.wikipedia.org/wiki/オトギリソウ",
+  "https://ja.wikipedia.org/wiki/サウンドノベル",
+  "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
+  "https://en.wikipedia.org/wiki/Chunsoft",
+  "https://en.wikipedia.org/wiki/Hypericum",
+  "https://professionalmoron.com/2021/06/20/otogiriso-snes-visual-novel-1992/ («a Japan-only release»)",
+  "https://www.timeextension.com/news/2024/03/32-years-on-spike-chunsofts-first-game-has-been-translated-into-english (titular: 32 años después, la traducción al inglés)"
+ ],
+ "escenas": [
+  {
+   "imagen": "1-camino.png",
+   "cara": "normal",
+   "es": {
+    "texto": "IMAGINA QUE…",
+    "frases": [
+     "Imagina que vas en coche con tu novia, Nami, por un camino de montaña lleno de flores amarillas.",
+     "Oscurece y se pierden. De pronto, otro coche aparece de frente… y los frenos no responden."
+    ]
+   },
+   "en": {
+    "texto": "IMAGINE…",
+    "frases": [
+     "Imagine you're driving with your girlfriend, Nami, down a mountain road full of yellow flowers.",
+     "It's getting dark and you're lost. Suddenly, another car comes at you… and the brakes don't work."
+    ]
+   },
+   "ja": {
+    "texto": "想像してみて…",
+    "frases": [
+     {
+      "dice": "想像してみてください。恋人の奈美と、黄色い花が咲く山道をドライブしています。",
+      "voz": "想像してみてください。恋人のなみと、黄色い花が咲く山道をドライブしています。"
+     },
+     "日が暮れて、道に迷ったそのとき、目の前に対向車が！ブレーキを踏んでも、効きません。"
+    ]
+   }
+  },
+  {
+   "imagen": "2-mansion.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "PERO HAY UN PROBLEMA",
+    "frases": [
+     "Pero hay un problema: el coche queda inservible y empieza a llover.",
+     "El único refugio es una vieja mansión de estilo europeo, rodeada de esas mismas flores."
+    ]
+   },
+   "en": {
+    "texto": "BUT THERE'S A PROBLEM",
+    "frases": [
+     "But there's a problem: the car is wrecked, and it starts to rain.",
+     "The only shelter is an old European-style mansion, surrounded by those same flowers."
+    ]
+   },
+   "ja": {
+    "texto": "ところが、問題が…",
+    "frases": [
+     "ところが、問題があります。車は壊れ、雨まで降ってきました。",
+     "逃げ込める場所は、あの花に囲まれた、古い洋館だけです。"
+    ]
+   }
+  },
+  {
+   "imagen": "3-adentro.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "¿HAY ALGUIEN?",
+    "frases": [
+     "Adentro hay una armadura, un acuario turbio… y una momia.",
+     "Y poco a poco descubren que Nami tiene algo que ver con esta casa."
+    ]
+   },
+   "en": {
+    "texto": "IS ANYONE HERE?",
+    "frases": [
+     "Inside, there's a suit of armor, a murky aquarium… and a mummy.",
+     "And little by little, you find out that Nami has some connection to this house."
+    ]
+   },
+   "ja": {
+    "texto": "誰かいるの？",
+    "frases": [
+     "館の中には、西洋の鎧、にごった水槽……そして、ミイラ。",
+     {
+      "dice": "そして少しずつ、奈美とこの館との、意外なつながりが見えてきます。",
+      "voz": "そして少しずつ、なみとこの館との、意外なつながりが見えてきます。"
+     }
+    ]
+   }
+  },
+  {
+   "imagen": "4-decisiones.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "TÚ DECIDES",
+    "frases": [
+     "Entonces ahora tú tendrás que decidir qué hacer: cada elección cambia la historia.",
+     "Y si vuelves a jugar, todo puede ser distinto: otra historia, otro final."
+    ]
+   },
+   "en": {
+    "texto": "YOU DECIDE",
+    "frases": [
+     "So now you have to decide what to do: every choice changes the story.",
+     "And if you play again, everything can be different: another story, another ending."
+    ]
+   },
+   "ja": {
+    "texto": "選ぶのは、あなた",
+    "frases": [
+     "そこであなたは、選択肢を選んで進むことに。選ぶたびに、物語が変わります。",
+     "もう一度遊べば、まったく別の物語と、別の結末が待っているかもしれません。"
+    ]
+   }
+  },
+  {
+   "imagen": "5-cartucho.png",
+   "cara": "feliz",
+   "es": {
+    "texto": "OTOGIRISO · 1992",
+    "frases": [
+     {
+      "dice": "Este dilema le pasa a un protagonista sin nombre y a Nami en Otogirisō, de Chunsoft.",
+      "voz": "Este dilema le pasa a un protagonista sin nombre y a Nami en Otoguirisó, de Chunsoft."
+     },
+     "Salió para Super Famicom en 1992, y oficialmente sólo en Japón."
+    ]
+   },
+   "en": {
+    "texto": "OTOGIRISO · 1992",
+    "frases": [
+     {
+      "dice": "This is what happens to a nameless hero and Nami in Otogirisō, by Chunsoft.",
+      "voz": "This is what happens to a nameless hero and Nami in Otoghiriso, by Chunsoft."
+     },
+     "It came out in 1992 for the Super Famicom, and officially only in Japan."
+    ]
+   },
+   "ja": {
+    "texto": "弟切草 · 1992",
+    "frases": [
+     {
+      "dice": "これは、チュンソフトの「弟切草」で、名前のない主人公と奈美に起きる出来事です。",
+      "voz": "これは、チュンソフトの「おとぎりそう」で、名前のない主人公となみに起きる出来事です。"
+     },
+     "1992年にスーパーファミコンで、日本だけで発売されました。"
+    ]
+   }
+  },
+  {
+   "imagen": "6-novela.png",
+   "cara": "guino",
+   "es": {
+    "texto": "UNA NOVELA CON SONIDO",
+    "frases": [
+     "Fue la primera «novela sonora»: texto sobre dibujos, con música y ruidos de puertas."
+    ]
+   },
+   "en": {
+    "texto": "A NOVEL WITH SOUND",
+    "frases": [
+     "It was the first “sound novel”: text over drawings, with music and creaking doors."
+    ]
+   },
+   "ja": {
+    "texto": "元祖サウンドノベル",
+    "frases": [
+     "これが最初の「サウンドノベル」。絵の上に文章が流れ、音楽やドアの音が響きます。"
+    ]
+   }
+  },
+  {
+   "imagen": "7-flor.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "UNA FLOR CON LEYENDA",
+    "frases": [
+     "El título es el de esas flores. Su leyenda: un hombre mató a su hermano menor por contar un secreto.",
+     "Y las manchitas negras de sus hojas serían su sangre."
+    ]
+   },
+   "en": {
+    "texto": "A FLOWER WITH A LEGEND",
+    "frases": [
+     "The title is the name of those flowers. The legend: a man killed his younger brother for telling a secret.",
+     "And the little black spots on its leaves are said to be his blood."
+    ]
+   },
+   "ja": {
+    "texto": "花の名前の伝説",
+    "frases": [
+     "タイトルは、あの花の名前。言い伝えでは、葉の黒い点は、秘密をもらして兄に斬られた、弟の血だそうです。"
+    ]
+   }
+  },
+  {
+   "imagen": "8-legado.png",
+   "cara": "guino",
+   "es": {
+    "texto": "MIEDO A LO SWEET HOME",
+    "frases": [
+     "Su director quería que asustara como Sweet Home, el primero de esta serie: que no te atrevieras a seguir."
+    ]
+   },
+   "en": {
+    "texto": "SCARY LIKE SWEET HOME",
+    "frases": [
+     "Its director wanted it as scary as Sweet Home, the first game in this series: too scary to press the button."
+    ]
+   },
+   "ja": {
+    "texto": "目標はスウィートホーム",
+    "frases": [
+     {
+      "dice": "ディレクターの中村光一さんの目標は、「スウィートホーム」のように、怖くてボタンを押せないゲーム。このシリーズの最初に紹介した、あの作品です。",
+      "voz": "ディレクターのなかむらこういちさんの目標は、「スウィートホーム」のように、怖くてボタンを押せないゲーム。このシリーズの最初に紹介した、あの作品です。"
+     }
+    ]
+   }
+  }
+ ],
+ "pregunta": {
+  "imagen": "5-cartucho.png",
+  "cara": "feliz",
+  "es": {
+   "texto": "¿LO CONOCÍAS?",
+   "frases": [
+    "¿Lo conocías? Cuéntame en los comentarios."
+   ]
+  },
+  "en": {
+   "texto": "DID YOU KNOW IT?",
+   "frases": [
+    "Did you know it? Tell me in the comments."
+   ]
+  },
+  "ja": {
+   "texto": "知っていましたか？",
+   "frases": [
+    "知っていましたか？コメントで教えてね。"
+   ]
+  }
+ },
+ "cierre": {
+  "es": {
+   "voz": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en Daily Challenge punto click.",
+   "dice": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en dailychallenge.click"
+  },
+  "en": {
+   "voz": "And if you like retro games, there's a different one every day, free, at Daily Challenge dot click.",
+   "dice": "And if you like retro games, there's a different one every day, free, at dailychallenge.click"
+  },
+  "ja": {
+   "voz": "レトロゲームが好きなら、デイリーチャレンジ・ドット・クリックで毎日ちがうゲームが無料で遊べるよ。",
+   "dice": "レトロゲームが好きなら、dailychallenge.clickで毎日ちがうゲームが無料で遊べるよ。"
+  }
+ },
+ "youtube": {
+  "es": {
+   "titulo": "¿LO CONOCES?: el juego de terror que se lee como una novela #shorts",
+   "descripcion": "LeIA te cuenta de qué trata Otogirisō (弟切草), de Chunsoft: salió el 7 de marzo de 1992 para Super Famicom y fue la primera «sound novel» (novela sonora): el texto se lee encima de los dibujos, con música y efectos de sonido, y cada elección cambia la historia. Fue el primer juego que Chunsoft publicó con su propia marca, vendió más de 300 000 copias y oficialmente sólo salió en Japón. Su director, Koichi Nakamura, se inspiró en el miedo de Sweet Home, el primer juego de esta serie. Sin spoilers.\n\nLos dibujos son nuestros: no son imágenes del juego.\n\n«¿Lo conoces?»: juegos retro poco conocidos, contados por LeIA, la presentadora de los juegos de Ayotl. ¿Lo conocías? ¿Cuál quieres que cuente después?\n\nFuentes: Wikipedia en inglés y en japonés, «Otogirisō», «弟切草 (ゲーム)», «オトギリソウ» y «Sweet Home (video game)».",
+   "etiquetas": [
+    "Otogiriso",
+    "弟切草",
+    "Chunsoft",
+    "Super Famicom",
+    "sound novel",
+    "novela visual",
+    "Sweet Home",
+    "juegos de terror",
+    "juegos retro",
+    "LeIA"
+   ],
+   "cierre": "#Otogiriso #Chunsoft #SuperFamicom #JuegosRetro #NovelaVisual #RetroGaming"
+  },
+  "en": {
+   "titulo": "DO YOU KNOW IT?: the horror game you read like a novel #shorts",
+   "descripcion": "LeIA tells you what Otogirisō (弟切草) is about: Chunsoft's horror game, released on March 7, 1992 for the Super Famicom, and the very first “sound novel”: you read the text over the drawings, with music and sound effects, and every choice changes the story. It was the first game Chunsoft published under its own brand, it sold over 300,000 copies, and it was officially released only in Japan. Its director, Koichi Nakamura, was inspired by how scary Sweet Home was, the first game in this series. No spoilers.\n\nThe drawings are ours: they are not images from the game.\n\n“Do you know it?”: little-known retro games, told by LeIA, the host of Ayotl's games. Did you know it? Which one should she tell next?\n\nSources: Wikipedia in English and Japanese, “Otogirisō”, “弟切草 (ゲーム)”, “オトギリソウ” and “Sweet Home (video game)”.",
+   "etiquetas": [
+    "Otogiriso",
+    "弟切草",
+    "Chunsoft",
+    "Super Famicom",
+    "sound novel",
+    "visual novel",
+    "Sweet Home",
+    "horror games",
+    "retro games",
+    "LeIA"
+   ],
+   "cierre": "#Otogiriso #Chunsoft #SuperFamicom #RetroGaming #VisualNovel #HorrorGames"
+  },
+  "ja": {
+   "titulo": "知ってる？: 元祖サウンドノベル、スーパーファミコンの「弟切草」 #shorts",
+   "descripcion": "LeIAが「弟切草」を紹介します。チュンソフトが1992年3月7日にスーパーファミコンで発売した、サウンドノベルシリーズの第一作。絵の上に文章が表示され、音楽と効果音の中で、選択肢によって物語が変わります。チュンソフトの自社ブランド第一作で、30万本以上を売り上げました。ディレクターの中村光一さんは、「スウィートホーム」の怖さに影響を受けたと語っています。ネタバレなし。\n\nイラストは自作で、ゲームの画像ではありません。\n\n「知ってる？」：あまり知られていないレトロゲームを、Ayotlのゲームの案内役LeIAが紹介します。知っていましたか？次はどのゲームがいいですか？\n\n出典：Wikipedia（英語版・日本語版）「Otogirisō」「弟切草 (ゲーム)」「オトギリソウ」「Sweet Home (video game)」。",
+   "etiquetas": [
+    "弟切草",
+    "チュンソフト",
+    "スーパーファミコン",
+    "サウンドノベル",
+    "スウィートホーム",
+    "ホラーゲーム",
+    "レトロゲーム",
+    "LeIA"
+   ],
+   "cierre": "#弟切草 #チュンソフト #サウンドノベル #スーパーファミコン #レトロゲーム"
+  }
+ }
+}

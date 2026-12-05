@@ -26,11 +26,12 @@ MARCA = {'es': ('Un reto nuevo cada día', 'Gratis, en el navegador y sin descar
          'ja': ('毎日新しいチャレンジ', '無料・ブラウザで・ダウンロード不要')}
 
 
-def renglones(texto, lang):
+def renglones(texto, lang, ja_por_renglon=26):
     """Cuántos renglones ocupa en el cuadro de diálogo vertical de comercial.py (642 px: 23 letras de Press Start a
-    27 px, o 26 caracteres japoneses a 24 px). Caben 5: el sexto se sale del cuadro y comercial.py no avisa."""
+    27 px, o 26 caracteres japoneses de PixelMplus12 a 24 px; Misaki sale un tercio más grande, a 32 px: 20 por
+    renglón, medido en la hoja de Otogirisō el 4-dic-2026). Caben 5: el sexto se sale del cuadro y comercial.py no avisa."""
     if lang == 'ja':
-        return -(-len(texto) // 26)
+        return -(-len(texto) // ja_por_renglon)
     n, largo = 1, 0
     for palabra in texto.split():
         if largo and largo + 1 + len(palabra) > 23:
@@ -42,6 +43,9 @@ def renglones(texto, lang):
 
 def guion(ficha, juego, lang, carpeta=AQUI):
     clave = ficha['clave'] + ('' if lang == 'es' else '-' + lang)
+    # el japonés: Misaki (8x8, como los cuatro primeros) o, si la ficha dice "fuente_ja": "pixel-ja12", PixelMplus12, cuyos
+    # kanji de 11x11 se leen mejor (ver feedback-japones-legible; desde Otogirisō, 4-dic-2026)
+    fuente_ja = ficha.get('fuente_ja', 'pixel-ja')
     escenas = []
     for e in ficha['escenas'] + [ficha['pregunta']]:   # una escena de comercial.py por frase, con el mismo dibujo y el mismo título
         for frase in e[lang]['frases']:
@@ -53,10 +57,10 @@ def guion(ficha, juego, lang, carpeta=AQUI):
         ancho = sum(1 if ord(ch) > 0x2E7F else 0.5 for ch in e.get('texto', '')) if lang == 'ja' else len(e.get('texto', ''))   # en japonés, lo latino mide la mitad
         if ancho > (13 if lang == 'ja' else 23):
             sys.exit(f"{clave}: el título no cabe en un renglón ({ancho:g} letras): {e['texto']}")
-        if renglones(e.get('dice') or e['voz'], lang) > 5:
+        if renglones(e.get('dice') or e['voz'], lang, 26 if fuente_ja == 'pixel-ja12' else 20) > 5:
             sys.exit(f"{clave}: no cabe en el cuadro de diálogo (más de 5 renglones): {e['voz']}")
     return clave, {
-        'fuente': 'pixel-ja' if lang == 'ja' else 'pixel', 'salida': os.path.join(COM, 'salida', clave + '.mp4'), 'voz': VOZ[lang][0], 'idioma': VOZ[lang][1],
+        'fuente': fuente_ja if lang == 'ja' else 'pixel', 'salida': os.path.join(COM, 'salida', clave + '.mp4'), 'voz': VOZ[lang][0], 'idioma': VOZ[lang][1],
         'bpm': 84, 'acercamiento': False, 'presentadora': {'nombre': 'LeIA', 'caras': os.path.join(COM, 'avatar')},
         'colores': {'fondo': '#000000', 'acento': ficha.get('acento', '#f0c850'), 'texto': '#ffffff', 'tenue': '#9a9aa8', 'sobre_acento': '#000000', 'borde': '#3a3a48'},
         'marca': {'logo': os.path.join(COM, 'dc', 'logo.png'), 'logo_ancho': 944, 'lema': MARCA[lang][0], 'sitio': 'dailychallenge.click', 'pie': MARCA[lang][1]},
