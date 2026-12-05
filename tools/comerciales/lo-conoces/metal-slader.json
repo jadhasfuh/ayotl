@@ -1,0 +1,296 @@
+{
+ "_nota": "Sexta ficha de «¿Lo conoces?» (4-dic-2026), para el martes 15-dic. Cada dato salió de las fuentes de abajo, leídas ese día, con dos fuentes o más. Sin spoilers: no se dice de dónde salió el robot, quién lo pilotaba ni contra quién fue la guerra. NO se dice: el año de la historia (2062 sólo en la Wikipedia en inglés), que el juego «quebró» a HAL (en inglés lo culpan del atraso y el costo; en japonés, la quiebra de 1992 se achaca al edificio de Yamanashi y a las ventas flojas, y lo del juego es lo que dice un coleccionista en Game Center CX y Sakurai: por eso sólo «HAL se llenó de deudas»), ni que la quiebra fuera «total» (en inglés «al borde de la quiebra»; en japonés 倒産 con 和議). El robot de los dibujos es un diseño nuestro, no el GLORY. Pronunciación: «Metal Sleider Glori» en español y «Metal Slayder Glory» en inglés (voz); «Jal» para HAL en español; en japonés ひむかいただし, よしみる, いわたさとる.",
+ "juego": "Metal Slader Glory (メタルスレイダーグローリー)",
+ "clave": "lo-conoces-metal-slader",
+ "fuente_ja": "pixel-ja12",
+ "ficha": {
+  "plataforma": "Famicom",
+  "fecha": "1991-08-30",
+  "empresa": "HAL Laboratory",
+  "autor": "Yoshimiru (☆よしみる): historia, diseño, dibujo y dirección; Satoru Iwata (producción y programación, sin crédito)",
+  "solo_en_japon": "sí, oficialmente (traducción de aficionados al inglés en 2018)"
+ },
+ "hechos": [
+  "Salió el 30 de agosto de 1991 para Famicom, de HAL Laboratory; es una aventura de elegir comandos.",
+  "El protagonista, Tadashi (日向忠), maneja máquinas pesadas de trabajo y tiene su propio taller; le llega un robot de trabajo y, al subirse, sale un mensaje: «La Tierra está en peligro. Busca al creador de esta Metal Slader».",
+  "Las Metal Slader son máquinas de trabajo convertidas en armas; la suya era un robot de guerra disfrazado de máquina de trabajo. La historia pasa ocho años después de una gran guerra.",
+  "Viaja a las estaciones, colonias espaciales y la Luna con su novia, Elina, y su hermana menor, Azusa.",
+  "Lo ideó, escribió, dibujó y dirigió Yoshimiru, dibujante de manga (salió de su manga Akū Tensō Fixallia); lo produjo y programó Satoru Iwata (sin crédito).",
+  "Es el juego más grande de Famicom: 8 megabits (1 MB), con el chip especial MMC5; tardaron unos cuatro años (en japonés, 4 años y 2 meses, más dos de planeación).",
+  "Salió casi un año después de la Super Famicom; hubo pocas copias y se volvió de los juegos más caros y buscados de Japón.",
+  "Fue el último juego de HAL como empresa independiente. En 1992 HAL se llenó de deudas y Nintendo la rescató con la condición de que Satoru Iwata fuera su presidente (lo fue desde 1993); de 2002 a 2015, Iwata fue presidente de Nintendo.",
+  "Oficialmente sólo salió en Japón (Famicom; Consola Virtual de Wii y Wii U en Japón); hay traducción de aficionados al inglés desde 2018.",
+  "Su remake, Metal Slader Glory: Director's Cut (2000), fue el último juego oficial de Super Famicom."
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Metal_Slader_Glory",
+  "https://ja.wikipedia.org/wiki/メタルスレイダーグローリー",
+  "https://en.wikipedia.org/wiki/HAL_Laboratory",
+  "https://ja.wikipedia.org/wiki/ハル研究所",
+  "https://en.wikipedia.org/wiki/Satoru_Iwata",
+  "https://ja.wikipedia.org/wiki/岩田聡",
+  "https://ja.wikipedia.org/wiki/☆よしみる",
+  "https://www.rpgsite.net/news/7674-metal-slader-glory-has-finally-been-fan-translated-into-english (fecha, sin salida en EE. UU. ni Europa, «one of, if not the biggest Famicom/NES games», la guerra de hace ocho años)"
+ ],
+ "escenas": [
+  {
+   "imagen": "1-taller.png",
+   "cara": "normal",
+   "es": {
+    "texto": "IMAGINA QUE ERES…",
+    "frases": [
+     "Imagina que eres un muchacho que maneja máquinas pesadas y tiene su propio taller.",
+     "Un día te llega un robot de trabajo. Te subes a probarlo… y en la pantalla aparece un mensaje."
+    ]
+   },
+   "en": {
+    "texto": "IMAGINE YOU ARE…",
+    "frases": [
+     "Imagine you're a young guy who operates heavy machines and runs his own workshop.",
+     "One day, a worker robot arrives. You climb in to try it… and a message appears on the screen."
+    ]
+   },
+   "ja": {
+    "texto": "想像してみて…",
+    "frases": [
+     "想像してみてください。あなたは重機の操縦を仕事にしていて、自分の作業所を持っています。",
+     "ある日、作業用のロボットが届きます。乗りこんでみると……画面にメッセージが。"
+    ]
+   }
+  },
+  {
+   "imagen": "2-mensaje.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "UN MENSAJE…",
+    "frases": [
+     {"dice": "«La Tierra está en peligro. Busca al creador de esta Metal Slader.»", "voz": "«La Tierra está en peligro. Busca al creador de esta Metal Sleider.»"}
+    ]
+   },
+   "en": {
+    "texto": "A MESSAGE…",
+    "frases": [
+     {"dice": "“Earth is in danger. Find the creator of this Metal Slader.”", "voz": "“Earth is in danger. Find the creator of this Metal Slayder.”"}
+    ]
+   },
+   "ja": {
+    "texto": "謎のメッセージ",
+    "frases": [
+     "「地球は危機に瀕している……。このメタルスレイダーの創造主を探せ……。」"
+    ]
+   }
+  },
+  {
+   "imagen": "3-robot.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "PERO HAY UN PROBLEMA",
+    "frases": [
+     "Pero hay un problema: no es una máquina de trabajo. Es un robot de guerra, disfrazado.",
+     "Y la última guerra fue hace apenas ocho años."
+    ]
+   },
+   "en": {
+    "texto": "BUT THERE'S A PROBLEM",
+    "frases": [
+     "But there's a problem: it's not a worker machine. It's a war robot, in disguise.",
+     "And the last war was only eight years ago."
+    ]
+   },
+   "ja": {
+    "texto": "ところが、問題が…",
+    "frases": [
+     "ところが、問題があります。それは作業用ではなく、作業用に見せかけた、戦闘用のロボットでした。",
+     "しかも、大きな戦争が終わってから、まだ8年しかたっていません。"
+    ]
+   }
+  },
+  {
+   "imagen": "4-viaje.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "RUMBO AL ESPACIO",
+    "frases": [
+     "Entonces ahora tú tendrás que viajar a las colonias del espacio y a la Luna a buscar a su creador.",
+     "Y no vas solo: te acompañan tu novia, Elina, y tu hermana menor, Azusa."
+    ]
+   },
+   "en": {
+    "texto": "OFF TO SPACE",
+    "frases": [
+     "So now you have to travel to the space colonies and the Moon to find out who built it.",
+     "And you're not alone: your girlfriend, Elina, and your little sister, Azusa, come along."
+    ]
+   },
+   "ja": {
+    "texto": "宇宙へ",
+    "frases": [
+     "そこであなたは、作った人を探して、宇宙のコロニーや月へ向かうことになります。",
+     "いっしょに行くのは、ガールフレンドのエリナと、妹のあずさです。"
+    ]
+   }
+  },
+  {
+   "imagen": "5-cartucho.png",
+   "cara": "feliz",
+   "es": {
+    "texto": "METAL SLADER GLORY",
+    "frases": [
+     {"dice": "Este dilema le pasa a Tadashi en Metal Slader Glory, de HAL Laboratory.", "voz": "Este dilema le pasa a Tadashi en Metal Sleider Glori, de Jal Laboratory."},
+     "Salió para Famicom en 1991, y oficialmente sólo en Japón."
+    ]
+   },
+   "en": {
+    "texto": "METAL SLADER GLORY",
+    "frases": [
+     {"dice": "This is what happens to Tadashi in Metal Slader Glory, by HAL Laboratory.", "voz": "This is what happens to Tadashi in Metal Slayder Glory, by Hal Laboratory."},
+     "It came out in 1991 for the Famicom, and officially only in Japan."
+    ]
+   },
+   "ja": {
+    "texto": "メタルスレイダーグローリー",
+    "frases": [
+     {"dice": "これは、ハル研究所の「メタルスレイダーグローリー」で、日向忠に起きる出来事です。", "voz": "これは、ハル研究所の「メタルスレイダーグローリー」で、ひむかいただしに起きる出来事です。"},
+     "1991年にファミコンで、日本だけで発売されました。"
+    ]
+   }
+  },
+  {
+   "imagen": "6-dibujo.png",
+   "cara": "guino",
+   "es": {
+    "texto": "DIBUJADO POR YOSHIMIRU",
+    "frases": [
+     "Lo escribió y lo dibujó Yoshimiru, un dibujante de manga. Y lo produjo Satoru Iwata.",
+     "Tardaron cuatro años, y fue el juego más grande de la Famicom: un megabyte."
+    ]
+   },
+   "en": {
+    "texto": "DRAWN BY YOSHIMIRU",
+    "frases": [
+     "It was written and drawn by Yoshimiru, a manga artist. And it was produced by Satoru Iwata.",
+     "It took four years, and it was the biggest Famicom game ever: one megabyte."
+    ]
+   },
+   "ja": {
+    "texto": "絵と物語は☆よしみる",
+    "frases": [
+     {"dice": "物語と絵は、漫画家の☆よしみるさん。プロデュースは岩田聡さんです。", "voz": "物語と絵は、漫画家のよしみるさん。プロデュースは、いわたさとるさんです。"},
+     "開発には4年以上かかり、ファミコンで最大の、8メガビットのソフトになりました。"
+    ]
+   }
+  },
+  {
+   "imagen": "7-legado.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "UNA JOYA CARÍSIMA",
+    "frases": [
+     "Pero salió casi un año después de la Super Famicom. Hubo pocas copias… y hoy es una joya carísima.",
+     "Al año siguiente HAL se llenó de deudas. Nintendo la rescató con una condición: Iwata de presidente.",
+     "Sí: el mismo Satoru Iwata que años después dirigió Nintendo."
+    ]
+   },
+   "en": {
+    "texto": "A PRICEY TREASURE",
+    "frases": [
+     "But it came out almost a year after the Super Famicom. There were few copies… and now it is a pricey treasure.",
+     "The next year, HAL was deep in debt. Nintendo saved it on one condition: Iwata as its president.",
+     "Yes: the same Satoru Iwata who later ran Nintendo."
+    ]
+   },
+   "ja": {
+    "texto": "幻のプレミアソフト",
+    "frases": [
+     "でも発売は、スーパーファミコンの登場から約1年後。出回った数が少なく、今ではプレミアソフトです。",
+     {"dice": "翌年、ハル研究所は経営危機に。任天堂は、岩田聡さんを社長にすることを条件に支援しました。", "voz": "翌年、ハル研究所は経営危機に。任天堂は、いわたさとるさんを社長にすることを条件に支援しました。"},
+     "そう、のちに任天堂の社長になる、あの岩田さんです。"
+    ]
+   }
+  }
+ ],
+ "pregunta": {
+  "imagen": "5-cartucho.png",
+  "cara": "feliz",
+  "es": {
+   "texto": "¿LO CONOCÍAS?",
+   "frases": [
+    "¿Lo conocías? Cuéntame en los comentarios."
+   ]
+  },
+  "en": {
+   "texto": "DID YOU KNOW IT?",
+   "frases": [
+    "Did you know it? Tell me in the comments."
+   ]
+  },
+  "ja": {
+   "texto": "知っていましたか？",
+   "frases": [
+    "知っていましたか？コメントで教えてね。"
+   ]
+  }
+ },
+ "cierre": {
+  "es": {
+   "voz": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en Daily Challenge punto click.",
+   "dice": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en dailychallenge.click"
+  },
+  "en": {
+   "voz": "And if you like retro games, there's a different one every day, free, at Daily Challenge dot click.",
+   "dice": "And if you like retro games, there's a different one every day, free, at dailychallenge.click"
+  },
+  "ja": {
+   "voz": "レトロゲームが好きなら、デイリーチャレンジ・ドット・クリックで毎日ちがうゲームが無料で遊べるよ。",
+   "dice": "レトロゲームが好きなら、dailychallenge.clickで毎日ちがうゲームが無料で遊べるよ。"
+  }
+ },
+ "youtube": {
+  "es": {
+   "titulo": "¿LO CONOCES?: el juego más grande de Famicom, producido por Satoru Iwata #shorts",
+   "descripcion": "LeIA te cuenta de qué trata Metal Slader Glory (メタルスレイダーグローリー), la aventura de ciencia ficción de HAL Laboratory que salió el 30 de agosto de 1991 para Famicom. La escribió, dibujó y dirigió Yoshimiru, dibujante de manga, y la produjo Satoru Iwata. Con 8 megabits (un megabyte) es el juego más grande de Famicom; tardaron unos cuatro años en hacerlo y salió cuando la Super Famicom ya llevaba casi un año, así que hubo pocas copias. Fue el último juego de HAL como empresa independiente, y oficialmente sólo salió en Japón. Su remake, Director's Cut (2000), fue el último juego oficial de Super Famicom. Sin spoilers.\n\nLos dibujos son nuestros: no son imágenes del juego.\n\n«¿Lo conoces?»: juegos retro poco conocidos, contados por LeIA, la presentadora de los juegos de Ayotl. ¿Lo conocías? ¿Cuál quieres que cuente después?\n\nFuentes: Wikipedia en inglés y en japonés, «Metal Slader Glory», «メタルスレイダーグローリー», «HAL Laboratory», «ハル研究所», «Satoru Iwata» y «岩田聡».",
+   "etiquetas": [
+    "Metal Slader Glory",
+    "メタルスレイダーグローリー",
+    "HAL Laboratory",
+    "Satoru Iwata",
+    "Yoshimiru",
+    "Famicom",
+    "juegos retro",
+    "retro gaming",
+    "LeIA"
+   ],
+   "cierre": "#MetalSladerGlory #Famicom #SatoruIwata #JuegosRetro #RetroGaming"
+  },
+  "en": {
+   "titulo": "DO YOU KNOW IT?: the biggest Famicom game, produced by Satoru Iwata #shorts",
+   "descripcion": "LeIA tells you what Metal Slader Glory (メタルスレイダーグローリー) is about: HAL Laboratory's sci-fi adventure, released on August 30, 1991 for the Famicom. It was written, drawn and directed by manga artist Yoshimiru and produced by Satoru Iwata. At 8 megabits (one megabyte), it is the biggest Famicom game; it took about four years to make and came out when the Super Famicom was almost a year old, so there were few copies. It was HAL's last game as an independent company, and it was officially released only in Japan. Its remake, Director's Cut (2000), was the last official Super Famicom game. No spoilers.\n\nThe drawings are ours: they are not images from the game.\n\n“Do you know it?”: little-known retro games, told by LeIA, the host of Ayotl's games. Did you know it? Which one should she tell next?\n\nSources: Wikipedia in English and Japanese, “Metal Slader Glory”, “メタルスレイダーグローリー”, “HAL Laboratory”, “ハル研究所”, “Satoru Iwata” and “岩田聡”.",
+   "etiquetas": [
+    "Metal Slader Glory",
+    "メタルスレイダーグローリー",
+    "HAL Laboratory",
+    "Satoru Iwata",
+    "Yoshimiru",
+    "Famicom",
+    "retro games",
+    "retro gaming",
+    "LeIA"
+   ],
+   "cierre": "#MetalSladerGlory #Famicom #SatoruIwata #RetroGaming #HALLaboratory"
+  },
+  "ja": {
+   "titulo": "知ってる？: ファミコン最大の8メガ、岩田聡がプロデュースした「メタルスレイダーグローリー」 #shorts",
+   "descripcion": "LeIAが「メタルスレイダーグローリー」を紹介します。ハル研究所が1991年8月30日にファミコンで発売したSFアドベンチャー。企画・ストーリー・グラフィック・ディレクターは漫画家の☆よしみるさん、プロデュースは岩田聡さん。ファミコン最大の8メガビットROMを使い、開発には4年以上。スーパーファミコンの登場から約1年後の発売で、流通量が少なくプレミアソフトになりました。ハル研究所が独立メーカーとして出した最後の作品です。リメイク版『ディレクターズカット』（2000年）は、スーパーファミコン最後の公式タイトルです。ネタバレなし。\n\nイラストは自作で、ゲームの画像ではありません。\n\n「知ってる？」：あまり知られていないレトロゲームを、Ayotlのゲームの案内役LeIAが紹介します。知っていましたか？次はどのゲームがいいですか？\n\n出典：Wikipedia（英語版・日本語版）「Metal Slader Glory」「メタルスレイダーグローリー」「HAL Laboratory」「ハル研究所」「Satoru Iwata」「岩田聡」。",
+   "etiquetas": [
+    "メタルスレイダーグローリー",
+    "ハル研究所",
+    "岩田聡",
+    "よしみる",
+    "ファミコン",
+    "レトロゲーム",
+    "LeIA"
+   ],
+   "cierre": "#メタルスレイダーグローリー #ファミコン #ハル研究所 #岩田聡 #レトロゲーム"
+  }
+ }
+}
