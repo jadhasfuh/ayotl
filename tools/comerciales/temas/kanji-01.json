@@ -1,0 +1,183 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "木",
+  "nivel": "N5",
+  "kun": "き",
+  "on": "モク・ボク",
+  "significado": "árbol, madera",
+  "dibujo": "arbol",
+  "pregunta": "¿Qué kanji salió de este dibujo?",
+  "palabras": [
+   {
+    "id": 1052,
+    "jp": "木[き]",
+    "es": "árbol"
+   },
+   {
+    "id": 102723,
+    "jp": "木曜日[もくようび]",
+    "es": "jueves"
+   }
+  ],
+  "remate": {
+   "titulo": "Y con más árboles…",
+   "kanji": [
+    [
+     "木",
+     "き",
+     "árbol"
+    ],
+    [
+     "林",
+     "はやし",
+     "arboleda"
+    ],
+    [
+     "森",
+     "もり",
+     "bosque"
+    ]
+   ],
+   "voz": [
+    {
+     "texto": "Dos árboles:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はやし。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "arboleda.",
+     "despues": 0.35
+    },
+    {
+     "texto": "Tres:",
+     "despues": 0.15
+    },
+    {
+     "texto": "もり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "bosque."
+    }
+   ]
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un árbol:",
+     "despues": 0.2
+    },
+    {
+     "texto": "arriba, las ramas,",
+     "despues": 0.15
+    },
+    {
+     "texto": "y abajo, las raíces.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así."
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa árbol, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "き。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee moku, como en jueves:",
+     "despues": 0.25
+    },
+    {
+     "texto": "もくようび。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-remate",
+   "voces": [
+    {
+     "texto": "Dos árboles:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はやし。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "arboleda.",
+     "despues": 0.35
+    },
+    {
+     "texto": "Tres:",
+     "despues": 0.15
+    },
+    {
+     "texto": "もり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "bosque."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-01.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-07",
+ "hora": "20:00",
+ "nivel": "N5",
+ "pie": "Kanji con historia: 木 (き, モク), árbol.\n\nEmpezó como el dibujo de un árbol, con las ramas arriba y las raíces abajo. Las dos rayas de abajo del kanji son esas raíces.\n\n木(き): árbol\n木曜日(もくようび): jueves\n\nY con más árboles: 林(はやし), arboleda; 森(もり), bosque.\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: el Shuowen Jiezi (説文解字) y Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "fuentes": [
+  "Shuowen Jiezi (説文解字), entrada 木: «从屮，下象其根» (arriba, el tronco y las ramas; abajo, sus raíces), citado en ja.wiktionary.org/wiki/木 (字源)",
+  "en.wiktionary.org/wiki/木, Glyph origin: «Pictogram (象形) – a tree: branches on top, roots on the bottom»",
+  "ja.wiktionary.org/wiki/林 y /森 (字源): 会意, 「木」×2 y 「木」×3"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Partículas",
+  "gancho": {
+   "linea1": "Las dos se traducen «en»",
+   "linea2": "pero no son lo mismo",
+   "voz": "Las dos se traducen como «en», pero no son lo mismo."
+  },
+  "a": {
+   "forma": "に",
+   "regla": "Dónde está algo",
+   "nota": "con いる y ある",
+   "ej": "猫[ねこ]が 部屋[へや]{に} います。",
+   "es": "El gato está en el cuarto.",
+   "explica": "marca dónde está algo. Va con iru y aru."
+  },
+  "b": {
+   "forma": "で",
+   "regla": "Dónde pasa una acción",
+   "nota": "dormir, comer, estudiar…",
+   "ej": "猫[ねこ]が 部屋[へや]{で} 寝[ね]て います。",
+   "es": "El gato está durmiendo en el cuarto.",
+   "explica": "marca dónde pasa una acción: dormir, comer, estudiar."
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen como «en», pero no son lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "ねこがへやにいます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "に。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "marca dónde está algo. Va con iru y aru."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ねこがへやでねています。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "で。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "marca dónde pasa una acción: dormir, comer, estudiar."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Si sólo está ahí:",
+     "despues": 0.15
+    },
+    {
+     "texto": "に。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "si hace algo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "で。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-01.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-07",
+ "hora": "14:00",
+ "nivel": "N5",
+ "pie": "¿に o で? Las dos se traducen «en», pero no son lo mismo.\n\nに dice dónde está algo (va con いる y ある):\n猫(ねこ)が部屋(へや)にいます。 El gato está en el cuarto.\n\nで dice dónde pasa una acción:\n猫(ねこ)が部屋(へや)で寝(ね)ています。 El gato está durmiendo en el cuarto.\n\nGuárdalo para repasar. Las fichas de に y で, con sus otros usos y más ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "fuente_contenido": "jlptest, fichas de gramática n5-ni y n5-de («no confundir con»)"
+}

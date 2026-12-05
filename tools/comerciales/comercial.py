@@ -27,7 +27,10 @@ El guion es un JSON:
   - `palabra: {jp, lectura, es, num?}`: la tarjeta de una palabra en japonés (fuente IPAex de jlptest);
   - `cuenta: {numero, arriba, abajo}`: el número en grande (la cuenta regresiva al JLPT), con una línea
     arriba y otra abajo;
-  - `final: true`: la tarjeta de la marca.
+  - `final: true`: la tarjeta de la marca;
+  - `lamina: <tipo>`: la dibuja otro módulo, el `.py` que diga `laminas` en el guion (su `dibujar()`; las series
+    «¿Cuál es la diferencia?» y «Kanji con historia» de jlptest-temas.py). Con `voces`, `e['_tiempos']` trae dónde
+    empieza y acaba cada frase, para que la lámina se mueva con lo que se dice.
   `capitulo` en una escena la apunta en `<salida>.capitulos.json` (minuto y título) para la descripción.
   `continua: true` en una escena: sigue el mismo vídeo que la anterior, así que entra sin cruce (la partida
   entera del «mejor del día», partida en tramos por lo que dice LeIA). `"acercamiento": false` en el guion
@@ -73,6 +76,7 @@ JAPONES = False         # `"fuente": "pixel-ja"`: lo que lleve kana o kanji va e
 # feedback-japones-legible); va en múltiplos de 12, donde sus píxeles caen enteros
 PIXELMPLUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fuentes', 'PixelMplus12-Regular.ttf')
 JAPONES_12 = False
+LAMINAS = None          # el módulo de las escenas `lamina` (`laminas` en el guion)
 
 
 def pixel(tam, texto=''):
@@ -368,16 +372,27 @@ def narrar(texto, voz, idioma, cabecera):
     return np.frombuffer(crudo, dtype=np.int16).astype(np.float32) / 32768
 
 
+def recortar(a, umbral=0.01, antes=0.06, despues=0.15):
+    """Quita el silencio de los bordes de una frase (Google deja 0.3-0.7 s delante de cada una): con `"recortar": true`
+    en el guion, para los reels cortos de frases sueltas (jlptest-temas.py, 4-dic-2026)."""
+    idx = np.nonzero(np.abs(a) > umbral)[0]
+    if not len(idx):
+        return a
+    return a[max(0, idx[0] - int(antes * SR)):min(len(a), idx[-1] + int(despues * SR))]
+
+
 def voz_de(e, g, cab):
     """La voz de una escena: una frase, varias seguidas (con su silencio `despues`), o nada."""
+    rec = recortar if g.get('recortar') else (lambda a: a)
     if e.get('voces'):
-        partes = []
+        partes = []; e['_tiempos'] = []; t = 0.0   # dónde empieza y acaba cada frase (s, desde que arranca la voz): las láminas se sincronizan con ellas
         for v in e['voces']:
-            partes.append(narrar(v['texto'], v.get('voz', g['voz']), v.get('idioma', g['idioma']), cab))
+            a = rec(narrar(v['texto'], v.get('voz', g['voz']), v.get('idioma', g['idioma']), cab))
+            partes.append(a); e['_tiempos'].append((t, t + len(a) / SR)); t += len(a) / SR + int(v.get('despues', 0.35) * SR) / SR
             partes.append(np.zeros(int(v.get('despues', 0.35) * SR), dtype=np.float32))
         return np.concatenate(partes[:-1])
     if e.get('voz'):
-        return narrar(e['voz'], g['voz'], g['idioma'], cab)
+        return rec(narrar(e['voz'], g['voz'], g['idioma'], cab))
     return np.zeros(0, dtype=np.float32)
 
 
@@ -476,7 +491,7 @@ class Escena:
         self.eco = eco   # (escena anterior, lo que duró su voz, lo que duró ella): su cuadro sigue un rato en este tramo sin voz
         self.fondo = color(g['colores']['fondo'])
         self.fija = None   # el cuadro, si no cambia (la tarjeta de una palabra)
-        if e.get('final') or e.get('palabra') or e.get('cuenta'):
+        if e.get('final') or e.get('palabra') or e.get('cuenta') or e.get('lamina'):
             return
         if e.get('completo'):   # el vídeo llena el cuadro
             self.clip = Clip(e['video'], e.get('desde', 0), e.get('recorte'), W, dur, e.get('pixel', False), alto=H, hasta=e.get('hasta'))
@@ -534,6 +549,8 @@ class Escena:
             return self.arriba(f)
         if self.e.get('vertical'):
             return self.vertical(f)
+        if self.e.get('lamina'):   # la dibuja el módulo de `laminas` del guion (las series de jlptest, 4-dic-2026)
+            return LAMINAS.dibujar(self.e, self.g, f, self.dur, self.voz_dur, W, H)
         if self.fija is not None:
             return self.fija.copy()
         im = Image.new('RGB', (W, H), self.fondo); d = ImageDraw.Draw(im)
@@ -807,6 +824,11 @@ def main():
         g['presentadora']['caras'] = os.path.join(base, os.path.expanduser(g['presentadora'].get('caras', 'avatar')))
     if isinstance(g.get('marcador'), str):   # el marcador de los lados de las escenas `arriba`, en su JSON
         g['marcador'] = json.load(open(os.path.join(base, os.path.expanduser(g['marcador'])), encoding='utf-8'))
+    if g.get('laminas'):   # un .py con dibujar(e, g, f, dur, voz_dur, W, H) -> Image para las escenas `lamina`
+        import importlib.util
+        global LAMINAS
+        spec = importlib.util.spec_from_file_location('laminas', os.path.join(base, os.path.expanduser(g['laminas'])))
+        LAMINAS = importlib.util.module_from_spec(spec); spec.loader.exec_module(LAMINAS)
     with tempfile.TemporaryDirectory() as tmp:
         os.chmod(tmp, 0o700)
         cab = os.path.join(tmp, 'h.txt')
