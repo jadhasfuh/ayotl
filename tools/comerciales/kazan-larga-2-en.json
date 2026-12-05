@@ -1,0 +1,1246 @@
+{
+ "fuente": "pixel",
+ "voz": "en-US-Chirp3-HD-Achernar",
+ "idioma": "en-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#f2a03d",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "kazan/logo.png",
+  "logo_ancho": 684,
+  "lema": "Real-time strategy",
+  "sitio": "kazan.dailychallenge.click",
+  "pie": "Free in the browser, on Android and iPhone"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/kazan-larga-2-en.mp4",
+ "musica": {
+  "archivo": "kazan-larga-2/efectos.wav",
+  "desde": 0,
+  "volumen": 0.01605,
+  "agacha": 0.55
+ },
+ "marcador": "kazan-larga-2/marcador-en.json",
+ "escenas": [
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 7.026,
+   "cara": "feliz",
+   "voz": "Hi! I'm Leia. Today in Kazan: a swamp island, a volcano and eight nations, all played by the computer.",
+   "dice": "Hi! I'm LeIA. Today in Kazan: a swamp island, a volcano and eight nations, all played by the computer.",
+   "capitulo": "Eight nations"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 7.026,
+   "dur": 5.778,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Each one starts with a base and four workers. Only one can be left standing."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 12.804,
+   "dur": 6.354,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Check the sides of the screen: there are the eight nations, with their points, their troops and their buildings."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 19.158,
+   "dur": 1.986,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Now we're looking at Red's city."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 21.144,
+   "dur": 3.186,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "First shot of the match: it comes from Purple."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 24.33,
+   "dur": 1.34,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 25.67,
+   "dur": 4.194,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The first army is out: White sends eight troops against Cyan.",
+   "capitulo": "The first army"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 29.864,
+   "dur": 4.986,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Another army on the march: eight troops from Orange are heading for Red."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 34.85,
+   "dur": 2.994,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There's fighting next to Red's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 37.844,
+   "dur": 6.906,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There are four kinds of island: forest, snow, desert and swamp. This one is swamp."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 44.75,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 45.0,
+   "dur": 3.834,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Orange builds the first factory: tanks are coming."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 48.834,
+   "dur": 5.946,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The volcano erupts a quarter of the way into the match. Here, that is five minutes in."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 54.78,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 55.03,
+   "dur": 6.186,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Artillery wrecks buildings from far away, but it can't fire up close: it needs cover."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 61.216,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 61.466,
+   "dur": 6.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The drone flies over water, mountains and lava. Only towers and snipers can shoot it down."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 68.012,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 68.262,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Cyan rolls out the first tank of the match."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 71.088,
+   "dur": 2.778,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The radar sees fourteen tiles away."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 73.866,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 74.116,
+   "dur": 1.054,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 75.17,
+   "dur": 6.138,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The volcano erupts! From now on, the lava spreads and eats the island, tile by tile.",
+   "capitulo": "The eruption"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 81.308,
+   "dur": 5.994,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minute 5 of the game. Eight nations left; Yellow is in the lead, with 1485 points."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 87.302,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "The medic doesn't fight: it heals the nearest wounded unit, and walks over on its own."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 92.888,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 93.138,
+   "dur": 3.474,
+   "continua": true,
+   "cara": "normal",
+   "voz": "First artillery of the match: it belongs to Purple."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 96.612,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Blue sends eight troops against Purple."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 99.726,
+   "dur": 5.394,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The tower fires on its own at six tiles, and defends even when you're away."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 105.12,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 105.37,
+   "dur": 2.754,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There's fighting next to Purple's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 108.124,
+   "dur": 5.898,
+   "continua": true,
+   "cara": "guino",
+   "voz": "They say AIs don't feel anything. But when a base falls… I drop a bit."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 114.022,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 114.272,
+   "dur": 7.194,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The fort holds six soldiers or snipers, who fire from inside. Empty, it doesn't fire."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 121.466,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 121.716,
+   "dur": 5.946,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The market trades a hundred wood for twenty-five iron. It is the way out when the ore runs dry."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 127.662,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 127.912,
+   "dur": 5.658,
+   "continua": true,
+   "cara": "normal",
+   "voz": "You can't walk through the forest: you go around it or chop it down. It makes a cheap wall."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 133.57,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 133.82,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There's fighting next to Cyan's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 136.934,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "You can't build where the lava is about to arrive."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 139.76,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 140.01,
+   "dur": 2.034,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A wall costs ten wood."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 142.044,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 142.294,
+   "dur": 1.676,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.97,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Cyan's base is under attack: will it hold?"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 147.396,
+   "dur": 4.818,
+   "continua": true,
+   "cara": "guino",
+   "voz": "The volcano and I are alike: we both heat up when we work too hard."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 152.214,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 152.464,
+   "dur": 5.274,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A house makes room for six more population. The cap is two hundred."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 157.738,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 157.988,
+   "dur": 1.182,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 159.17,
+   "dur": 6.138,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Cyan falls! Yellow destroys its base and conquers it. Seven nations left.",
+   "capitulo": "Cyan falls"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 165.308,
+   "dur": 5.298,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "White is moving out: it finishes another base, away from the lava."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 170.606,
+   "dur": 7.026,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minute 9 of the game. Seven nations left; Yellow is in the lead, with 1838 points."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 177.632,
+   "dur": 2.754,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There's fighting next to Purple's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 180.386,
+   "dur": 4.626,
+   "continua": true,
+   "cara": "normal",
+   "voz": "By the end of the match, the lava covers eighty-five percent of the land."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 185.012,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 185.262,
+   "dur": 0.208,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 185.47,
+   "dur": 1.938,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "They're going for White's base!"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 187.408,
+   "dur": 6.498,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Here we can see the whole island, but when you play there is fog of war: you only see around your own units."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 193.906,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 194.156,
+   "dur": 2.874,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Red attacks White with eight troops."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 197.03,
+   "dur": 2.298,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A worker costs thirty food."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 199.328,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 199.578,
+   "dur": 1.092,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 200.67,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Yellow conquers White! That was its last base. Six nations left.",
+   "capitulo": "White falls"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 206.256,
+   "dur": 5.106,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Walls block the way… for your own troops too: you have to leave a gap."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.362,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.612,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.712,
+   "dur": 3.138,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The lava now covers a quarter of the island."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 214.85,
+   "dur": 4.698,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Orange now has a second base, in case the lava comes."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 219.548,
+   "dur": 6.498,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The scout doesn't fight, but it outruns everyone and sees far: it is how you find the others."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 226.046,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 226.296,
+   "dur": 2.226,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A farm costs forty wood."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 228.522,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 228.772,
+   "dur": 2.874,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The lava is closing in on Orange's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 231.646,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "A tank takes up three population slots."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.072,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.322,
+   "dur": 7.026,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The lava swallows Orange's base! But it hasn't fallen yet: it stays alive as long as it has people.",
+   "capitulo": "The lava swallows a base"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 242.348,
+   "dur": 3.546,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "A new base for Red, farther from the volcano."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 245.894,
+   "dur": 2.106,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A battle by Purple's city."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 248.0,
+   "dur": 5.514,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "This match is a simulation: with the same seed, it plays out exactly the same."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 253.514,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 253.764,
+   "dur": 2.106,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 255.87,
+   "dur": 2.994,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Purple's base is under fire."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 258.864,
+   "dur": 6.378,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minute 12 of the game. Six nations left; Yellow is in the lead, with 2025 points."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 265.242,
+   "dur": 4.746,
+   "continua": true,
+   "cara": "guino",
+   "voz": "If the lava reaches my server, let the record show I warned you."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 269.988,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 270.238,
+   "dur": 0.832,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 271.07,
+   "dur": 4.578,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Goodbye, Purple! Blue takes down its base. Five nations left.",
+   "capitulo": "Purple falls"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 275.648,
+   "dur": 3.354,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Blue sends fifteen troops against Red."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 279.002,
+   "dur": 6.138,
+   "continua": true,
+   "cara": "guino",
+   "voz": "What's the worst luck for a Kazan worker? Chopping down the whole forest… and the lava gets the wood."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 285.14,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 285.39,
+   "dur": 1.94,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 287.33,
+   "dur": 2.274,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Half the island is lava now!"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 289.604,
+   "dur": 6.258,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Kazan has no music: just chip sound effects. Every troop sounds different when it fires."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 295.862,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 296.112,
+   "dur": 1.418,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 297.53,
+   "dur": 8.706,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Red falls! Yellow destroys its base and conquers it. Blue had a hand in it too. Four nations left.",
+   "capitulo": "Red falls"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 306.236,
+   "dur": 2.226,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Shots fired near Pink's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 308.462,
+   "dur": 8.706,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The video is sped up: conquests at one and a half times, battles at triple, and everything else at six times the game's speed."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 317.168,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 317.418,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The bike is fast: it hunts workers and snipers. Against towers and tanks, not so much."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 324.084,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 324.334,
+   "dur": 5.466,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Blue is moving out: it finishes another base, away from the lava."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 329.8,
+   "dur": 7.074,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minute 15 of the game. Four nations left; Yellow is in the lead, with 2258 points."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 336.874,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Online there is the island challenge: up to twelve nations on the same island, with two rounds a week."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 343.54,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 343.79,
+   "dur": 1.04,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 344.83,
+   "dur": 0.3,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.13,
+   "dur": 0.64,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.77,
+   "dur": 5.058,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Three quarters of the island is lava! There's almost nowhere left to stand."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 350.828,
+   "dur": 3.834,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Watch out: the lava is right next to Blue's base."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 354.662,
+   "dur": 5.754,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "And the lava eats Blue's base! If it still has a worker, it can found another one far away."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 360.416,
+   "dur": 2.586,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Each tile is eight pixels wide."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.002,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.252,
+   "dur": 0.718,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.97,
+   "dur": 3.066,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Pink's base is under attack: will it hold?"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 367.036,
+   "dur": 8.706,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "You can play against the computer: from one to nine rivals, in matches of twenty, thirty, forty-five or sixty minutes."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 375.742,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 375.992,
+   "dur": 3.618,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "A new base for Yellow, farther from the volcano."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 379.61,
+   "dur": 5.754,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Yellow conquers Pink! That was its last base. Three nations left.",
+   "capitulo": "Pink falls"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 385.364,
+   "dur": 4.314,
+   "continua": true,
+   "cara": "normal",
+   "voz": "There are also rooms with a code, to play with your friends."
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.678,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.928,
+   "dur": 0.242,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 390.17,
+   "dur": 1.506,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Orange falls!"
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 391.676,
+   "dur": 0.494,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/en/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 392.17,
+   "dur": 8.778,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "And it's over: Yellow finishes off Blue's last people and takes the island! Yellow wins, with 2408 points."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "In 19 minutes of play, Yellow conquered four nations. Would your city survive the volcano?",
+   "capitulo": "Play free"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Kazan is free: play in your browser at kazan dot dailychallenge dot click, or on Android and iPhone.",
+   "dice": "Kazan is free: play in your browser at kazan.dailychallenge.click, or on Android and iPhone.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Are you subscribed yet? Follow us for more matches like this one.",
+   "continua": true
+  }
+ ]
+}

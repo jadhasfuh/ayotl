@@ -1,0 +1,1015 @@
+{
+ "fuente": "pixel-ja12",
+ "voz": "ja-JP-Chirp3-HD-Achernar",
+ "idioma": "ja-JP",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#f2a03d",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "kazan/logo.png",
+  "logo_ancho": 684,
+  "lema": "リアルタイムストラテジー",
+  "sitio": "kazan.dailychallenge.click",
+  "pie": "ブラウザ・Android・iPhoneで無料"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/kazan-larga-2-ja.mp4",
+ "musica": {
+  "archivo": "kazan-larga-2/efectos.wav",
+  "desde": 0,
+  "volumen": 0.01605,
+  "agacha": 0.55
+ },
+ "marcador": "kazan-larga-2/marcador-ja.json",
+ "escenas": [
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 10.266,
+   "cara": "feliz",
+   "voz": "こんにちは！レイアです。今日のカザンは、沼の島と火山、そして8か国。ぜんぶコンピューターが動かします。",
+   "dice": "こんにちは！LeIAです。今日のKazanは、沼の島と火山、そして8か国。ぜんぶコンピューターが動かします。",
+   "capitulo": "8か国"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 10.266,
+   "dur": 8.778,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "どの国も、本拠地ひとつと作業員4人からスタート。最後に残れるのは1か国だけです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 19.044,
+   "dur": 7.074,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "画面の左右を見てね。8か国のポイント、兵の数、建物の数が出ています。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 26.118,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "normal",
+   "voz": "最初の軍が出発！しろのくにが8人の兵をみずいろのくにに向かわせました。",
+   "dice": "最初の軍が出発！白の国が8人の兵を水色の国に向かわせました。",
+   "capitulo": "最初の軍"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 33.456,
+   "dur": 5.418,
+   "continua": true,
+   "cara": "normal",
+   "voz": "また軍が動きます。あおのくにの兵8人がむらさきのくにへ。",
+   "dice": "また軍が動きます。青の国の兵8人が紫の国へ。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 38.874,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "normal",
+   "voz": "島は4種類。森、雪、砂漠、沼。今回は沼の島です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 46.212,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 46.462,
+   "dur": 3.834,
+   "continua": true,
+   "cara": "normal",
+   "voz": "みずいろのくにの本拠地のそばで撃ち合い。",
+   "dice": "水色の国の本拠地のそばで撃ち合い。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 50.296,
+   "dur": 7.674,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "火山は試合の4分の1がすぎたころに噴火します。今回はゲーム時間で5分後です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 57.97,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 58.22,
+   "dur": 8.658,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "砲兵は遠くから建物をこわせます。でも近くの敵は撃てないので、守ってあげないといけません。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 66.878,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 67.128,
+   "dur": 4.938,
+   "continua": true,
+   "cara": "normal",
+   "voz": "みずいろのくにが、この試合で最初の戦車を出しました。",
+   "dice": "水色の国が、この試合で最初の戦車を出しました。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 72.066,
+   "dur": 2.298,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "ドキドキするね！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 74.364,
+   "dur": 0.806,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 75.17,
+   "dur": 7.098,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "火山が噴火！ここからは溶岩が流れ出して、島を1マスずつのみこんでいきます。",
+   "capitulo": "噴火"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 82.268,
+   "dur": 3.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "あおのくにの本拠地のそばで撃ち合い。",
+   "dice": "青の国の本拠地のそばで撃ち合い。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 85.814,
+   "dur": 8.394,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ドローンは水も山も溶岩も飛びこえます。落とせるのは塔とスナイパーだけ。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 94.208,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 94.458,
+   "dur": 4.386,
+   "continua": true,
+   "cara": "normal",
+   "voz": "この試合で最初の砲兵は、むらさきのくにです。",
+   "dice": "この試合で最初の砲兵は、紫の国です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 98.844,
+   "dur": 6.594,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "メディックは戦いません。いちばん近いけが人のところへ自分で行って、回復します。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 105.438,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 105.688,
+   "dur": 6.378,
+   "continua": true,
+   "cara": "normal",
+   "voz": "また軍が動きます。あかのくにの兵8人がオレンジのくにへ。",
+   "dice": "また軍が動きます。赤の国の兵8人がオレンジの国へ。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 112.066,
+   "dur": 6.618,
+   "continua": true,
+   "cara": "normal",
+   "voz": "塔は6マス先まで自動で撃ちます。あなたがいなくても守ってくれます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 118.684,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 118.934,
+   "dur": 9.354,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ゲーム開始から7分。残りは8か国。トップはきいろのくに、1677点です。",
+   "dice": "ゲーム開始から7分。残りは8か国。トップは黄の国、1677点です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 128.288,
+   "dur": 7.266,
+   "continua": true,
+   "cara": "guino",
+   "voz": "AIは何も感じないって言われます。でも本拠地が落ちると…ビットもひとつ落ちます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 135.554,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 135.804,
+   "dur": 4.194,
+   "continua": true,
+   "cara": "normal",
+   "voz": "みずいろのくにの本拠地の近くで戦いです。",
+   "dice": "水色の国の本拠地の近くで戦いです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 139.998,
+   "dur": 3.258,
+   "continua": true,
+   "cara": "normal",
+   "voz": "壁は、木10で建てられます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.256,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.506,
+   "dur": 0.464,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.97,
+   "dur": 4.626,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "みずいろのくにの本拠地が攻められています。たえられるか？",
+   "dice": "水色の国の本拠地が攻められています。たえられるか？"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 148.596,
+   "dur": 7.746,
+   "continua": true,
+   "cara": "normal",
+   "voz": "砦には兵士かスナイパーが6人まで入って、中から撃ちます。空っぽだと撃ちません。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 156.342,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 156.592,
+   "dur": 1.746,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "来るよ！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 158.338,
+   "dur": 0.832,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 159.17,
+   "dur": 8.586,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "みずいろのくにが陥落！きいろのくにが本拠地をこわして征服しました。残りは7か国。",
+   "dice": "水色の国が陥落！黄の国が本拠地をこわして征服しました。残りは7か国。",
+   "capitulo": "水色の国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 167.756,
+   "dur": 6.738,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "しろのくにが引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。",
+   "dice": "白の国が引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 174.494,
+   "dur": 8.778,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ゲーム開始から9分。残りは7か国。トップはきいろのくに、1854点です。",
+   "dice": "ゲーム開始から9分。残りは7か国。トップは黄の国、1854点です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 183.272,
+   "dur": 2.198,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 185.47,
+   "dur": 3.138,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "しろのくにの本拠地があぶない！",
+   "dice": "白の国の本拠地があぶない！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 188.608,
+   "dur": 6.978,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "市場では、木100を鉄25にかえられます。鉱石がなくなったときのたよりです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 195.586,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 195.836,
+   "dur": 4.866,
+   "continua": true,
+   "cara": "normal",
+   "voz": "あかのくにが8人でしろのくにを攻めます。",
+   "dice": "赤の国が8人で白の国を攻めます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 200.702,
+   "dur": 8.346,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "きいろのくにがしろのくにを征服！最後の本拠地が落ちました。残りは6か国。",
+   "dice": "黄の国が白の国を征服！最後の本拠地が落ちました。残りは6か国。",
+   "capitulo": "白の国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 209.048,
+   "dur": 2.274,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "おもしろくなってきた！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.322,
+   "dur": 0.178,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.5,
+   "dur": 0.17,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.67,
+   "dur": 4.098,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "溶岩が島の4分の1をおおいました。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 215.768,
+   "dur": 7.098,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "オレンジのくにに2つ目の本拠地ができました。溶岩が来たときのそなえです。",
+   "dice": "オレンジの国に2つ目の本拠地ができました。溶岩が来たときのそなえです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 222.866,
+   "dur": 4.698,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "溶岩がもうすぐ来る場所には、建物を建てられません。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 227.564,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 227.814,
+   "dur": 0.986,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 228.8,
+   "dur": 5.058,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "溶岩がオレンジのくにの本拠地にせまっています。",
+   "dice": "溶岩がオレンジの国の本拠地にせまっています。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 233.858,
+   "dur": 1.472,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.33,
+   "dur": 9.258,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "オレンジのくにの本拠地が溶岩にのまれた！でも、まだ陥落ではありません。人が残っているかぎり生きています。",
+   "dice": "オレンジの国の本拠地が溶岩にのまれた！でも、まだ陥落ではありません。人が残っているかぎり生きています。",
+   "capitulo": "溶岩が本拠地をのみこむ"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 244.588,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "あかのくにに新しい本拠地。火山からもっと遠い場所です。",
+   "dice": "赤の国に新しい本拠地。火山からもっと遠い場所です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 250.174,
+   "dur": 4.938,
+   "continua": true,
+   "cara": "normal",
+   "voz": "きいろのくにが13人であかのくにを攻めます。",
+   "dice": "黄の国が13人で赤の国を攻めます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 255.112,
+   "dur": 0.758,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 255.87,
+   "dur": 4.986,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "むらさきのくにの本拠地が集中砲火をあびています。",
+   "dice": "紫の国の本拠地が集中砲火をあびています。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 260.856,
+   "dur": 8.706,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ゲーム開始から12分。残りは6か国。トップはきいろのくに、2042点です。",
+   "dice": "ゲーム開始から12分。残りは6か国。トップは黄の国、2042点です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 269.562,
+   "dur": 1.508,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 271.07,
+   "dur": 7.554,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "さよなら、むらさきのくに！あおのくにが本拠地を落としました。残りは5か国。",
+   "dice": "さよなら、紫の国！青の国が本拠地を落としました。残りは5か国。",
+   "capitulo": "紫の国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 278.624,
+   "dur": 5.226,
+   "continua": true,
+   "cara": "normal",
+   "voz": "あおのくにが15人の兵をあかのくにに送りました。",
+   "dice": "青の国が15人の兵を赤の国に送りました。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 283.85,
+   "dur": 2.994,
+   "continua": true,
+   "cara": "normal",
+   "voz": "1マスは8ピクセルです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 286.844,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 287.094,
+   "dur": 0.236,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 287.33,
+   "dur": 3.666,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "島の半分がもう溶岩です！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 290.996,
+   "dur": 5.898,
+   "continua": true,
+   "cara": "guino",
+   "voz": "火山とわたしは似ています。がんばりすぎると、どっちも熱くなる。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 296.894,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 297.144,
+   "dur": 0.386,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 297.53,
+   "dur": 9.834,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "あかのくにが陥落！きいろのくにが本拠地をこわして征服しました。あおも攻めていました。残りは4か国。",
+   "dice": "赤の国が陥落！黄の国が本拠地をこわして征服しました。青も攻めていました。残りは4か国。",
+   "capitulo": "赤の国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 307.364,
+   "dur": 8.274,
+   "continua": true,
+   "cara": "normal",
+   "voz": "森は通りぬけられません。回りこむか、切るか。安上がりな壁にもなります。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 315.638,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 315.888,
+   "dur": 3.834,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ピンクのくにの都市の近くでバトル中。",
+   "dice": "ピンクの国の都市の近くでバトル中。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 319.722,
+   "dur": 8.178,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "ここでは島ぜんぶが見えますが、遊ぶときは「戦場の霧」があって、自分のまわりしか見えません。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 327.9,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 328.15,
+   "dur": 6.738,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "あおのくにが引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。",
+   "dice": "青の国が引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 334.888,
+   "dur": 7.986,
+   "continua": true,
+   "cara": "normal",
+   "voz": "スカウトは戦いませんが、だれよりも速く走って遠くまで見えます。ほかの国をさがす役です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 342.874,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 343.124,
+   "dur": 1.458,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "注目！"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 344.582,
+   "dur": 0.248,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 344.83,
+   "dur": 0.3,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.13,
+   "dur": 0.64,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.77,
+   "dur": 5.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "島の4分の3が溶岩に！もう立つ場所がほとんどありません。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 351.596,
+   "dur": 2.574,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 354.17,
+   "dur": 7.818,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "溶岩があおのくにの本拠地をのみこんだ！作業員が1人でも残っていれば、遠くに建て直せます。",
+   "dice": "溶岩が青の国の本拠地をのみこんだ！作業員が1人でも残っていれば、遠くに建て直せます。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 361.988,
+   "dur": 1.982,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.97,
+   "dur": 4.914,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "ピンクのくにの本拠地が攻められています。たえられるか？",
+   "dice": "ピンクの国の本拠地が攻められています。たえられるか？"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 368.884,
+   "dur": 9.474,
+   "continua": true,
+   "cara": "normal",
+   "voz": "この動画は早送りです。征服の場面は1.5倍、戦いは3倍、ほかは6倍の速さです。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 378.358,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 378.608,
+   "dur": 0.562,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 379.17,
+   "dur": 7.554,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "きいろのくにがピンクのくにを征服！最後の本拠地が落ちました。残りは3か国。",
+   "dice": "黄の国がピンクの国を征服！最後の本拠地が落ちました。残りは3か国。",
+   "capitulo": "ピンクの国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 386.724,
+   "dur": 2.874,
+   "continua": true,
+   "cara": "normal",
+   "voz": "砦のHPは600です。"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.598,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.848,
+   "dur": 0.322,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 390.17,
+   "dur": 2.706,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "オレンジのくにが陥落！",
+   "dice": "オレンジの国が陥落！",
+   "capitulo": "オレンジの国が陥落"
+  },
+  {
+   "video": "kazan-larga-2/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 392.876,
+   "dur": 11.778,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "試合終了！きいろのくにがあおのくにの最後の兵をたおして、島を手に入れました！勝ったのはきいろのくに、2408点です。",
+   "dice": "試合終了！黄の国が青の国の最後の兵をたおして、島を手に入れました！勝ったのは黄の国、2408点です。"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "ゲーム時間19分で、きいろのくには4か国を征服しました。あなたの都市は、火山にたえられる？",
+   "dice": "ゲーム時間19分で、黄の国は4か国を征服しました。あなたの都市は、火山にたえられる？",
+   "capitulo": "無料で遊ぶ"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "カザンは無料。ブラウザならカザン・ドット・デイリーチャレンジ・ドット・クリック、AndroidとiPhoneでも遊べます。",
+   "dice": "Kazanは無料。ブラウザならkazan.dailychallenge.click、AndroidとiPhoneでも遊べます。",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "チャンネル登録はもうした？こういう対戦をもっと見たいなら、フォローしてね！",
+   "continua": true
+  }
+ ]
+}

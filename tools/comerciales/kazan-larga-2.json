@@ -1,0 +1,1141 @@
+{
+ "fuente": "pixel",
+ "voz": "es-US-Chirp3-HD-Achernar",
+ "idioma": "es-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#000000",
+  "acento": "#f2a03d",
+  "texto": "#ffffff",
+  "tenue": "#9a9aa8",
+  "sobre_acento": "#000000",
+  "borde": "#3a3a48"
+ },
+ "marca": {
+  "logo": "kazan/logo.png",
+  "logo_ancho": 684,
+  "lema": "Estrategia en tiempo real",
+  "sitio": "kazan.dailychallenge.click",
+  "pie": "Gratis en el navegador, Android y iPhone"
+ },
+ "formato": "horizontal",
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/kazan-larga-2.mp4",
+ "musica": {
+  "archivo": "kazan-larga-2/efectos.wav",
+  "desde": 0,
+  "volumen": 0.01605,
+  "agacha": 0.55
+ },
+ "marcador": "kazan-larga-2/marcador-es.json",
+ "escenas": [
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 0.0,
+   "dur": 9.666,
+   "cara": "feliz",
+   "voz": "¡Hola! Soy Leia. Hoy, en Kazan: una isla de pantano, un volcán y ocho naciones, todas jugadas por la computadora.",
+   "dice": "¡Hola! Soy LeIA. Hoy, en Kazan: una isla de pantano, un volcán y ocho naciones, todas jugadas por la computadora.",
+   "capitulo": "Ocho naciones"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 9.666,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Cada una empieza con una base y cuatro obreros. Sólo puede quedar una."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 16.332,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Fíjate en los lados: ahí están las ocho naciones, con sus puntos, sus tropas y sus edificios."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 23.67,
+   "dur": 2.0,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 25.67,
+   "dur": 5.634,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Sale el primer ejército: la blanca manda ocho tropas contra la cian.",
+   "capitulo": "El primer ejército"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 31.304,
+   "dur": 3.858,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La roja ataca a la naranja con ocho tropas."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 35.162,
+   "dur": 3.738,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Hay combate junto a la base de la roja."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 38.9,
+   "dur": 8.058,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Hay cuatro tipos de isla: bosque, nieve, desierto y pantano. Esta es de pantano."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 46.958,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 47.208,
+   "dur": 7.698,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "El volcán hace erupción a la cuarta parte de la partida. Aquí, a los cinco minutos de juego."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 54.906,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 55.156,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La artillería destroza edificios desde lejos, pero de cerca no puede disparar: hay que cubrirla."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 62.494,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 62.744,
+   "dur": 8.058,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El dron vuela sobre el agua, las montañas y la lava. Sólo lo bajan las torres y los francotiradores."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 70.802,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 71.052,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El radar ve a catorce casillas."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 74.166,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 74.416,
+   "dur": 0.754,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 75.17,
+   "dur": 7.098,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡El volcán hace erupción! Desde ahora, la lava baja y se come la isla, casilla por casilla.",
+   "capitulo": "La erupción"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 82.268,
+   "dur": 3.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Disparos cerca de la base de la azul."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 85.814,
+   "dur": 5.634,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "El médico no pelea: cura al herido más cercano, y va solo hacia él."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 91.448,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 91.698,
+   "dur": 4.194,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Primera artillería de la partida: es de la morada."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 95.892,
+   "dur": 4.578,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La azul manda ocho tropas contra la morada."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 100.47,
+   "dur": 5.466,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La torre dispara sola a seis casillas, y defiende aunque no estés."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 105.936,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 106.186,
+   "dur": 8.538,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minuto 6 de juego. Quedan ocho naciones; va primero la amarilla, con 1648 puntos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 114.724,
+   "dur": 6.546,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Dicen que las IA no sentimos nada. Pero cuando cae una base… se me cae un bit."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 121.27,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 121.52,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Pelea junto a la ciudad de la cian."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 124.346,
+   "dur": 7.794,
+   "continua": true,
+   "cara": "normal",
+   "voz": "En el fortín caben seis soldados o francotiradores, que disparan desde dentro. Vacío, no dispara."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 132.14,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 132.39,
+   "dur": 4.338,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La amarilla manda 21 tropas contra la cian."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 136.728,
+   "dur": 6.906,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "El mercado cambia cien de madera por veinticinco de hierro. Es la salida cuando se acaba el mineral."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.634,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.884,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 143.984,
+   "dur": 5.658,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Atacan la base de la cian: ¿aguantará?"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 149.642,
+   "dur": 6.498,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El bosque no se cruza: hay que rodearlo o talarlo. Sirve de muralla barata."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 156.14,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 156.39,
+   "dur": 1.818,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Qué nervios!"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 158.208,
+   "dur": 0.962,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 159.17,
+   "dur": 6.978,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Cae la cian! La amarilla le destruye la base y la conquista. Quedan siete naciones.",
+   "capitulo": "Cae la cian"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 166.148,
+   "dur": 5.346,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La blanca se muda: termina otra base, lejos de la lava."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 171.494,
+   "dur": 8.874,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minuto 9 de juego. Quedan siete naciones; va primero la amarilla, con 1841 puntos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 180.368,
+   "dur": 3.474,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Hay combate junto a la base de la morada."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 183.842,
+   "dur": 1.628,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 185.47,
+   "dur": 2.874,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "¡Van por la base de la blanca!"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 188.344,
+   "dur": 4.794,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Donde la lava va a llegar pronto, no se puede construir."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 193.138,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 193.388,
+   "dur": 3.858,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La roja ataca a la blanca con ocho tropas."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 197.246,
+   "dur": 3.138,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Un muro cuesta diez de madera."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 200.384,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 200.634,
+   "dur": 6.378,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La amarilla conquista a la blanca! Le tumbó su última base. Quedan seis naciones.",
+   "capitulo": "Cae la blanca"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 207.012,
+   "dur": 3.378,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Un obrero cuesta treinta de comida."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 210.39,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 210.64,
+   "dur": 0.86,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.5,
+   "dur": 0.17,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 211.67,
+   "dur": 3.498,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La lava ya cubre la cuarta parte de la isla."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 215.168,
+   "dur": 5.274,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La naranja ya tiene una segunda base, por si llega la lava."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 220.442,
+   "dur": 5.946,
+   "continua": true,
+   "cara": "guino",
+   "voz": "El volcán y yo nos parecemos: los dos nos calentamos cuando trabajamos mucho."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 226.388,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 226.638,
+   "dur": 1.032,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 227.67,
+   "dur": 1.13,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 228.8,
+   "dur": 3.258,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La lava se acerca a la base de la naranja."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 232.058,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Una granja cuesta cuarenta de madera."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 234.884,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.134,
+   "dur": 0.196,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 235.33,
+   "dur": 7.698,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La lava se traga la base de la naranja! Pero no cae todavía: sigue viva mientras le quede gente.",
+   "capitulo": "La lava se traga una base"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 243.028,
+   "dur": 4.074,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Base nueva para la roja, más lejos del volcán."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 247.102,
+   "dur": 7.266,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Aquí vemos toda la isla, pero cuando juegas hay niebla de guerra: sólo ves alrededor de lo tuyo."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 254.368,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 254.618,
+   "dur": 1.252,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 255.87,
+   "dur": 3.354,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La base de la morada está bajo fuego."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 259.224,
+   "dur": 7.866,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Minuto 12 de juego. Quedan seis naciones; va primero la amarilla, con 2027 puntos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 267.09,
+   "dur": 3.186,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "El tanque ocupa tres lugares de población."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 270.276,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 270.526,
+   "dur": 0.544,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 271.07,
+   "dur": 6.618,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Adiós a la morada! La azul acaba con su base. Quedan cinco naciones.",
+   "capitulo": "Cae la morada"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 277.688,
+   "dur": 3.666,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La azul manda quince tropas contra la roja."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 281.354,
+   "dur": 5.154,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Los muros tapan el paso… también a tus tropas: hay que dejar un hueco."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 286.508,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 286.758,
+   "dur": 0.572,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 287.33,
+   "dur": 2.706,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Media isla ya es lava!"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 290.036,
+   "dur": 6.138,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La casa da lugar para seis más de población. El tope son doscientos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 296.174,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 296.424,
+   "dur": 1.106,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 297.53,
+   "dur": 8.658,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Cae la roja! La amarilla le destruye la base y la conquista. También le pegaba la azul. Quedan cuatro naciones.",
+   "capitulo": "Cae la roja"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 306.188,
+   "dur": 3.618,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Disparos cerca de la base de la rosa."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 309.806,
+   "dur": 7.866,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El explorador no pelea, pero corre más que nadie y ve lejos: sirve para encontrar a los demás."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 317.672,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 317.922,
+   "dur": 9.234,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El vídeo va acelerado: las conquistas, a una vez y media; los combates, al triple; y lo demás, a seis veces la velocidad del juego."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 327.156,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 327.406,
+   "dur": 5.226,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La azul se muda: termina otra base, lejos de la lava."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 332.632,
+   "dur": 5.994,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Esta partida es una simulación: con la misma semilla, sale exactamente igual."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 338.626,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 338.876,
+   "dur": 2.946,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Esta es la ciudad de la azul."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 341.822,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Cada casilla mide ocho píxeles."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.248,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.498,
+   "dur": 0.272,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 345.77,
+   "dur": 6.978,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Tres cuartas partes de la isla ya son lava! Casi no queda dónde pararse."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 352.748,
+   "dur": 1.422,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 354.17,
+   "dur": 6.066,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Y la lava se come la base de la azul! Si le queda un obrero, puede fundar otra lejos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 360.236,
+   "dur": 3.138,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El juego da diez pasos por segundo."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.374,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.624,
+   "dur": 0.346,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 363.97,
+   "dur": 3.738,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Atacan la base de la rosa: ¿aguantará?"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 367.708,
+   "dur": 6.546,
+   "continua": true,
+   "cara": "guino",
+   "voz": "¿Cuál es el colmo de un obrero de Kazan? Talar todo el bosque… y que la lava se quede con la madera."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 374.254,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 374.504,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El fortín tiene seiscientos de vida."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 377.618,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 377.868,
+   "dur": 1.302,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 379.17,
+   "dur": 6.498,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La amarilla conquista a la rosa! Le tumbó su última base. Quedan tres naciones.",
+   "capitulo": "Cae la rosa"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 385.668,
+   "dur": 3.738,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Armar un tanque tarda dieciocho segundos."
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.406,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 389.656,
+   "dur": 0.514,
+   "continua": true
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 390.17,
+   "dur": 2.034,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Cae la naranja!",
+   "capitulo": "Cae la naranja"
+  },
+  {
+   "video": "kazan-larga-2/es/largo.mp4",
+   "arriba": true,
+   "ancho": 1280,
+   "desde": 392.204,
+   "dur": 10.266,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Y se acabó: la amarilla acaba con la última gente de la azul y se queda con la isla! Gana la amarilla, con 2408 puntos."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "En 19 minutos de juego, la amarilla conquistó a cuatro naciones. ¿Tu ciudad aguantaría al volcán?",
+   "capitulo": "Juega gratis"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Kazan es gratis: juega en el navegador, en Kazan punto Daily Challenge punto click, o en Android y iPhone.",
+   "dice": "Kazan es gratis: juega en el navegador, en kazan.dailychallenge.click, o en Android y iPhone.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "¿Ya estás suscrito? Síguenos para más partidas como esta.",
+   "continua": true
+  }
+ ]
+}
