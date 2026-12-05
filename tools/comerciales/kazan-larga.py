@@ -8,19 +8,29 @@ debajo y, a los lados, un marcador de las naciones.
 
   PY="$HOME/Documents/code challenge/.venv/bin/python"
   "$PY" tools/comerciales/kazan-larga.py [--semilla 2 --bioma nieve --naciones 8 --minutos 20] [--idiomas es,en,ja]
-        [--seco] [--publicar 2026-11-17] [--solo-plan]
+        [--clave kazan-larga [--carpeta kazan-larga]] [--seco] [--publicar 2026-11-17] [--solo-plan]
 
 Para escoger la partida: KAZAN_BUSCAR_NACIONES=6,8 node tools/comerciales/kazan-cpu/grabar-cpu.mjs buscar 1-12 (tarda
 unos 10 min; cada fila dice cuándo cae cada nación y de qué). La del 15-nov, con el motor de la VERSION_SIM 21: nieve,
 semilla 2, 8 naciones, 20 min: siete conquistas, tres bases tragadas por la lava y una sola nación en pie a los 18:27.
+La del 4-dic (kazan-larga-2, para el 9-dic), escogida entre 72 (6 y 8 naciones, desierto, bosque y pantano, semillas
+1-12): pantano, semilla 6, 8 naciones, 20 min: la amarilla conquista a cuatro y remata a las dos que la lava dejó sin
+base, y gana sola a los 19:13 con 2408 puntos; siete bases fundadas lejos de la lava.
 
-1. La partida: kazan-cpu/grabar-cpu.mjs (KAZAN_LARGA=1, KAZAN_ESCALA=4) la graba en kazan-larga/<idioma>/ (largo.mp4 a
+Cada partida larga lleva su clave (--clave, por omisión kazan-larga: la del 17-nov) y su carpeta de grabación
+(--carpeta, por omisión la misma clave): de la clave salen los guiones (<clave>[-en|-ja].json), los vídeos, las
+miniaturas y los capítulos (salida/<clave>[-en|-ja].*) y las entradas de youtube.json, así que otra partida no pisa
+las anteriores. La segunda (9-dic-2026) es --clave kazan-larga-2. Para que LeIA no cuente lo mismo en el mismo orden en
+cada vídeo, los datos y chistes que ya salen en los guiones de las partidas anteriores (kazan-larga.json, …-2.json…)
+van al final de la cola (--sin-repetir; por omisión, para kazan-larga-N, todas las de antes).
+
+1. La partida: kazan-cpu/grabar-cpu.mjs (KAZAN_LARGA=1, KAZAN_ESCALA=4) la graba en <carpeta>/<idioma>/ (largo.mp4 a
    1280x720, sin sonido, y escaleta.json), una vez por idioma: los letreros del juego salen en el idioma del vídeo y
-   la partida es la misma cuadro por cuadro. Si ya está grabada, no se graba. La carpeta kazan-larga/ no entra a git.
-2. El sonido: Kazan no tiene música, sólo efectos. kazan-larga/efectos.wav los trae tocados por el propio
+   la partida es la misma cuadro por cuadro. Si ya está grabada, no se graba. Las carpetas kazan-larga*/ no entran a git.
+2. El sonido: Kazan no tiene música, sólo efectos. <carpeta>/efectos.wav los trae tocados por el propio
    www/sonido.js del juego (grabar-cpu.mjs sonido) en el cuadro en que pasa cada cosa; va de fondo y baja cuando habla
    LeIA. No se le pone música.
-3. El marcador de los lados (kazan-larga/marcador-<idioma>.json): cada nación con sus puntos, sus tropas y sus
+3. El marcador de los lados (<carpeta>/marcador-<idioma>.json): cada nación con sus puntos, sus tropas y sus
    edificios, SIN BASE si la lava se la tragó, y la que cayó, cuándo y por quién. Lo pinta comercial.py
    (marcador_naciones) en las escenas `arriba`.
 4. Lo que dice LeIA (Adrián, 1-nov: «que hable casi todo el tiempo»): en cuanto pasa, cada caída (quién conquistó a
@@ -28,7 +38,7 @@ semilla 2, 8 naciones, 20 min: siete conquistas, tres bases tragadas por la lava
    ejércitos que salen y lo que enfoca la cámara; cada minuto y pico, cómo va; y en los huecos, cómo se juega Kazan,
    datos del juego y chistes malos de IA, sin repetir. Al final, quién gana; en la tarjeta, dónde jugar gratis y que
    se suscriban.
-5. comercial.py arma salida/kazan-larga[-en|-ja].mp4 (con capítulos); la miniatura sale de miniaturas.juego() y la
+5. comercial.py arma salida/<clave>[-en|-ja].mp4 (con capítulos); la miniatura sale de miniaturas.juego() y la
    entrada de youtube.json, el día --publicar a las 18:00 (es), 18:20 (en) y 18:40 (ja). Lo sube subir-youtube.py.
 --seco escribe los guiones y dice cuánto habla LeIA (y el título y la descripción que llevaría), sin armar vídeos ni
 tocar youtube.json; sin --publicar arma los vídeos sin tocar youtube.json, y --solo-plan --publicar AAAA-MM-DD sólo
@@ -47,7 +57,7 @@ wz = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(wz)
 marcas, par, marcar, paginas = wz.marcas, wz.par, wz.marcar, wz.paginas
 PY, SUF, HORA, VOZ, NUM = wz.PY, wz.SUF, wz.HORA, wz.VOZ, wz.NUM
 
-CARPETA = 'kazan-larga'
+CARPETA = 'kazan-larga'   # la carpeta de la grabación y la clave de la partida: las cambian --carpeta y --clave
 CLAVE = 'kazan-larga'
 PAUSA = 0.25            # s de silencio extra después de un dato o un chiste (además de comercial.RESPIRO)
 CADA = 80               # s: cada cuánto dice cómo va la partida
@@ -108,6 +118,8 @@ TX = {
         'estado': 'Minuto {min} de juego. Quedan {k} naciones; va primero {x}, con {p} puntos.',
         'fin': '¡Y se acabó: {g} conquista a {v} y se queda con la isla! Gana {g}, con {p} puntos.',
         'fin_tiempo': '¡Se acabó el tiempo! Gana {g}, con {p} puntos.',
+        'fin_remata': '¡Y se acabó: {g} acaba con la última gente de {v} y se queda con la isla! Gana {g}, con {p} puntos.',
+        'fin_lava': '¡Y se acabó: la lava se lleva a {v}, y {g} se queda sola en la isla! Gana {g}, con {p} puntos.',
         'cierre_mvp': 'En {min} minutos de juego, {g} conquistó a {k} naciones.',
         'cierre': ['¿Tu ciudad aguantaría al volcán?', '{kz} es gratis: juega en el navegador, en {sitio}, o en Android y iPhone.', '¿Ya estás suscrito? Síguenos para más partidas como esta.'],
         'animo': ['¡Qué nervios!', '¡Ahí viene!', '¡Esto se pone bueno!', '¡Atención!', '¡Uy, uy, uy!', '¡Ojo aquí!', '¡A ver quién aguanta!', '¡Uf!', '¡Vamos!'],
@@ -155,6 +167,8 @@ TX = {
         'estado': 'Minute {min} of the game. {K} nations left; {x} is in the lead, with {p} points.',
         'fin': "And it's over: {g} conquers {v} and takes the island! {g} wins, with {p} points.",
         'fin_tiempo': "Time is up! {g} wins, with {p} points.",
+        'fin_remata': "And it's over: {g} finishes off {v}'s last people and takes the island! {g} wins, with {p} points.",
+        'fin_lava': "And it's over: the lava takes {v}, and {g} is alone on the island! {g} wins, with {p} points.",
         'cierre_mvp': 'In {min} minutes of play, {g} conquered {k} nations.',
         'cierre': ['Would your city survive the volcano?', '{kz} is free: play in your browser at {sitio}, or on Android and iPhone.', 'Are you subscribed yet? Follow us for more matches like this one.'],
         'animo': ['This is tense!', 'Here it comes!', "It's getting good!", 'Heads up!', 'Oh boy, oh boy!', 'Watch this!', "Let's see who holds out!", 'Uh-oh!', 'Come on!'],
@@ -188,7 +202,7 @@ TX = {
                      'また本拠地が溶岩の下に。今度は{V}！本拠地はなくても、まだ試合に残っています。'],
         'se_acerca': ['溶岩が{V}の本拠地にせまっています。', '注意。溶岩はもう{V}の本拠地のすぐそばです。'],
         'con_base': ['{V}に本拠地がもどった！作業員が、溶岩から遠い場所に建て直しました。', '{V}、助かりました！新しい本拠地が完成です。', '{V}にも、また本拠地ができました！'],
-        'base_nueva': ['{V}が引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。', '{V}に2つ目の本拠地ができました。溶岩が来ても安心です。', '{V}に新しい本拠地。火山からもっと遠い場所です。',
+        'base_nueva': ['{V}が引っこし。溶岩から遠い場所に、もうひとつ本拠地を建てました。', '{V}に2つ目の本拠地ができました。溶岩が来たときのそなえです。', '{V}に新しい本拠地。火山からもっと遠い場所です。',
                        '{V}が、もっと遠くに本拠地を建てました。'],
         'ejercito1': '最初の軍が出発！{J}が{m}人の兵を{C}に向かわせました。',
         'ejercito': ['{J}が{m}人の兵を{C}に送りました。', 'また軍が動きます。{J}の兵{m}人が{C}へ。', '{J}が{m}人で{C}を攻めます。'],
@@ -202,6 +216,8 @@ TX = {
         'estado': 'ゲーム開始から{min}分。残りは{k}か国。トップは{x}、{p}点です。',
         'fin': '試合終了！{g}が{v}を征服して、島を手に入れました！勝ったのは{g}、{p}点です。',
         'fin_tiempo': 'タイムアップ！勝ったのは{g}、{p}点です。',
+        'fin_remata': '試合終了！{g}が{v}の最後の兵をたおして、島を手に入れました！勝ったのは{g}、{p}点です。',
+        'fin_lava': '試合終了！溶岩が{v}をのみこんで、島に残ったのは{g}だけ！勝ったのは{g}、{p}点です。',
         'cierre_mvp': 'ゲーム時間{min}分で、{g}は{k}か国を征服しました。',
         'cierre': ['あなたの都市は、火山にたえられる？', '{kz}は無料。ブラウザなら{sitio}、AndroidとiPhoneでも遊べます。', 'チャンネル登録はもうした？こういう対戦をもっと見たいなら、フォローしてね！'],
         'animo': ['ドキドキするね！', '来るよ！', 'おもしろくなってきた！', '注目！', 'うわー、どうなる？', 'ここ、見てて！', 'だれが生き残る？', 'あぶない！', 'がんばれ！'],
@@ -339,6 +355,23 @@ DATOS = [
 
 def cargar(ruta):
     return json.load(open(ruta, encoding='utf-8'))
+
+
+YA_DICHOS = set()   # los DATOS que LeIA ya dijo en las partidas largas anteriores (--sin-repetir): van al final de la cola
+
+
+def ya_dichos(claves):
+    """Los DATOS que ya salen en los guiones en español de esas claves (<clave>.json): su primera página tal cual."""
+    vistos = set()
+    for c in claves:
+        ruta = os.path.join(AQUI, f'{c}.json')
+        if not os.path.exists(ruta):
+            sys.exit(f'--sin-repetir: no está {c}.json')
+        dicho = '\n'.join(e['voz'] for e in cargar(ruta)['escenas'] if e.get('voz'))
+        for k, d in enumerate(DATOS):
+            if marcas(paginas(marcar(d['es'], {'kz': TX['es']['kz']}), 'es')[0])[1] in dicho:
+                vistos.add(k)
+    return vistos
 
 
 # ---------------------------------------------------------------------------------------------------- la partida
@@ -516,11 +549,13 @@ def guion(p, lang, medir):
     def relleno(m, cara, fase=None):
         rellenos.append({'m': m, 'cara': cara, 'fase': fase})
     relleno(marcar(tx['bioma'][L['bioma']], base), 'normal')
-    for k, d in enumerate(DATOS):
-        if d.get('solo_minutos') and d['solo_minutos'] != L['minutos']:
-            continue
-        relleno(marcar(d[lang], base), d['cara'], d.get('fase'))
-        if k == 12 and {v['x'] for v in L['velocidad']} == {0, 1.5, 3, 6}:
+    # lo que ya dijo en las partidas largas anteriores (YA_DICHOS) va al final, para que cada vídeo cuente cosas nuevas
+    orden = [k for k in range(len(DATOS)) if k not in YA_DICHOS] + sorted(YA_DICHOS)
+    for i, k in enumerate(orden):
+        d = DATOS[k]
+        if not (d.get('solo_minutos') and d['solo_minutos'] != L['minutos']):
+            relleno(marcar(d[lang], base), d['cara'], d.get('fase'))
+        if i == 12 and {v['x'] for v in L['velocidad']} == {0, 1.5, 3, 6}:
             relleno(marcar(tx['velocidad'], base), 'normal')
 
     # --- el tiempo: lo que pasa en cuanto pasa; en los huecos, lo siguiente que quepa
@@ -577,7 +612,9 @@ def guion(p, lang, medir):
                 break
         if dicha:
             continue
-        hueco = min([x['t'] for x in ev if x['prio'] >= 4] + [fin_voz]) - t
+        # el hueco para un relleno llega hasta lo importante que viene, y también hasta el «¡van por la base de…!» de la
+        # cámara (4-dic-2026: un relleno de 10 s se comía el asalto final y nadie lo anunciaba)
+        hueco = min([x['t'] for x in ev if x['prio'] >= 4 or x['tipo'] == 'asedio'] + [fin_voz]) - t
         k = None
         if hueco >= 2.2:
             fase = 'antes' if t < p.erupcion - 6 else 'despues' if t > p.erupcion + 6 else 'erupcion'
@@ -599,8 +636,11 @@ def guion(p, lang, medir):
         tramo(fin_voz + 0.2 - t)
     # el final: la última caída y quién gana, y la partida hasta que se acaba (el cartel del juego con la tabla)
     g = nac(p.gana); val = {'g': g, 'p': (str(p.puntos_fin),) * 2}
-    if ultima:
-        m = marcar(tx['fin'] if ultima['por'] == 'enemigos' and ultima['quien'] == p.gana else tx['fin_tiempo'], {**val, 'v': nac(ultima['j'])})
+    if ultima:   # la última cae conquistada, rematada después de perder la base por la lava, o sólo por la lava
+        k = 'fin' if ultima['por'] == 'enemigos' and ultima['quien'] == p.gana else \
+            'fin_remata' if ultima['por'] != 'enemigos' and ultima.get('remata') == p.gana else \
+            'fin_lava' if ultima['por'] != 'enemigos' and ultima.get('remata') is None else 'fin_tiempo'
+        m = marcar(tx[k], {**val, 'v': nac(ultima['j'])})
     else:
         m = marcar(tx['fin_tiempo'], val)
     decir('feliz', m)
@@ -749,6 +789,7 @@ def grabar(a, lang, parte, dir_):
 
 
 def main():
+    global CARPETA, CLAVE
     ap = argparse.ArgumentParser()
     ap.add_argument('--semilla', type=int, default=2); ap.add_argument('--bioma', default='nieve')
     ap.add_argument('--naciones', type=int, default=8); ap.add_argument('--minutos', type=int, default=20)
@@ -756,16 +797,28 @@ def main():
     ap.add_argument('--idiomas', default='es,en,ja')
     ap.add_argument('--seco', action='store_true')
     ap.add_argument('--solo-plan', action='store_true', help='no arma los vídeos (ya están en salida/): sólo escribe youtube.json')
+    ap.add_argument('--clave', default=CLAVE, help='la de los guiones, los vídeos, las miniaturas y youtube.json (kazan-larga-2 para la segunda)')
+    ap.add_argument('--carpeta', help='dónde se graba la partida (por omisión, la clave)')
+    ap.add_argument('--sin-repetir', help='claves de partidas largas anteriores, con comas: lo que LeIA ya contó en ellas va al final '
+                    '(por omisión, para kazan-larga-N, las de antes: kazan-larga, kazan-larga-2…; "" para nada)')
     a = ap.parse_args()
+    CLAVE = a.clave; CARPETA = a.carpeta or a.clave
+    if a.sin_repetir is None:
+        n = int(CLAVE.rsplit('-', 1)[1]) if CLAVE.startswith('kazan-larga-') and CLAVE.rsplit('-', 1)[1].isdigit() else 1
+        a.sin_repetir = ','.join(['kazan-larga'] + [f'kazan-larga-{i}' for i in range(2, n)]) if n > 1 else ''
+    YA_DICHOS.update(ya_dichos([c for c in a.sin_repetir.split(',') if c]))
+    if YA_DICHOS:
+        print(f'sin repetir ({a.sin_repetir}): {len(YA_DICHOS)} de los {len(DATOS)} datos y chistes ya se dijeron; van al final')
     idiomas = a.idiomas.split(',')
     base = os.path.join(AQUI, CARPETA)
-    # para el guion (--seco) y para el plan (--solo-plan) basta la escaleta: las grabaciones se pueden borrar cuando los
-    # vídeos ya están armados (ocupan 130 MB por idioma y se rehacen solas, unos 13 min cada una)
+    # para el guion (--seco) y para el plan (--solo-plan) basta la escaleta, que sale sin Chrome en unos segundos
+    # (grabar-cpu.mjs medir la escribe igual que largo): las grabaciones se pueden borrar cuando los vídeos ya están
+    # armados (ocupan 130 MB por idioma y se rehacen solas, unos 13 min cada una)
     for lang in ['es'] + [l for l in idiomas if l != 'es']:   # la española siempre: de ahí salen los tiempos
         dir_ = os.path.join(base, lang)
         hace_falta = 'escaleta.json' if a.seco or a.solo_plan or lang not in idiomas else 'largo.mp4'
         if not os.path.exists(os.path.join(dir_, hace_falta)):
-            grabar(a, lang, 'largo', dir_)
+            grabar(a, lang, 'largo' if hace_falta == 'largo.mp4' else 'medir', dir_)
     if not (a.seco or a.solo_plan) and not os.path.exists(os.path.join(base, 'efectos.wav')):
         grabar(a, 'es', 'sonido', base)
     esc = cargar(os.path.join(base, 'es', 'escaleta.json'))

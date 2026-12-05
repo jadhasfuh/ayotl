@@ -483,6 +483,11 @@ async function abrirChrome() {
   await cdp('Page.navigate', { url: `http://127.0.0.1:${puerto}/?lang=${IDIOMA}` });
   for (let i = 0; i < 40 && !(await ev(`!!window.M`).catch(() => false)); i++) await dormir(250);
   await ev(`(${ayudante.toString()})(${T}, ${ESCALA}, ${IDIOMA === 'ja'}); 1`);
+  // (4-dic-2026) En inglés, la tabla del final decía «1234 PTS  CAYO» y «SIN BASE»: www/idioma.js no trae esas dos
+  // claves en inglés (en japonés sí). Sin tocar el juego, se traducen aquí, sólo en lo que se graba.
+  if (IDIOMA === 'en') await ev(`(async () => { const { Lienzo } = await import('/render.js'); const o = Lienzo.prototype.texto;
+    Lienzo.prototype.texto = function (s, ...r) { return o.call(this, typeof s === 'string' ? s.replace(/^(\\d+) PTS  (CAYO|SIN BASE)$/, (_, n, x) => n + ' PTS  ' + (x === 'CAYO' ? 'FELL' : 'NO BASE')) : s, ...r); };
+    return 1; })()`);
   return { ev, cerrar };
 }
 /** La partida en la página: nuevaLocal con 7 CPU, la IA para la nación 0, todas «CPU n», espectador, y el
