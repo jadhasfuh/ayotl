@@ -1,0 +1,53 @@
+[
+ {
+  "clave": "algoritmos-dijkstra",
+  "app": "algoritmos",
+  "web": "https://ayotl.dev/aprende/estructuras-de-datos/dijkstra",
+  "video": "salida/algoritmos-dijkstra.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-12T16:00:00-06:00",
+  "titulo": "ALGORITMOS: Dijkstra, el camino más corto, en 1 minuto #Shorts",
+  "descripcion": "Dijkstra en 1 minuto: el camino más corto cuando los tramos pesan distinto. De Sahuayo a Zamora hay un tramo directo de 60, pero por Jiquilpan son 8 + 45 = 53 (kilómetros inventados para el ejercicio): menos tramos no es menos kilómetros. Cada pueblo guarda su mejor distancia conocida y, con una cola de prioridad (un montículo), sale siempre el más cercano: Sahuayo a 0, Venustiano Carranza a 6, Jiquilpan a 8 (y por ahí Zamora baja de 60 a 53), Cotija a 50 y Zamora a 53. La pareja vieja [60, Zamora] sale al final y se tira. Cuesta O((V + E) log V), con una condición: nada de pesos negativos. Edsger Dijkstra lo pensó en 1956 en la terraza de un café de Ámsterdam, en unos veinte minutos, y lo publicó en 1959; hoy los routers de internet calculan sus rutas así, con OSPF. LeIA lo explica con el código en JavaScript línea por línea, y la lección con este mismo código se puede probar en el navegador.",
+  "cierre": "#Algoritmos #EstructurasDeDatos #Programacion #JavaScript #AprendeAProgramar #Shorts",
+  "etiquetas": [
+   "algoritmos",
+   "estructuras de datos",
+   "dijkstra",
+   "algoritmo de dijkstra",
+   "camino más corto",
+   "grafos",
+   "cola de prioridad",
+   "montículo",
+   "javascript",
+   "programación",
+   "aprende a programar",
+   "Ayotl"
+  ]
+ },
+ {
+  "clave": "algoritmos-dijkstra-en",
+  "app": "algorithms",
+  "idioma": "en",
+  "web": "https://ayotl.dev/en/learn/estructuras-de-datos/dijkstra",
+  "video": "salida/algoritmos-dijkstra-en.mp4",
+  "categoria": "27",
+  "publicar": "2026-12-12T16:20:00-06:00",
+  "titulo": "ALGORITHMS: Dijkstra's shortest path in 1 minute #Shorts",
+  "descripcion": "Dijkstra in 1 minute: the shortest path when roads have different lengths. From Sahuayo to Zamora there's a direct road of 60, but via Jiquilpan it's 8 + 45 = 53 (made-up kilometers, just for the exercise): fewer roads isn't fewer kilometers. Each town keeps its best known distance and, with a priority queue (a heap), the closest one always comes out first: Sahuayo at 0, Venustiano Carranza at 6, Jiquilpan at 8 (and through it Zamora drops from 60 to 53), Cotija at 50 and Zamora at 53. The stale pair [60, Zamora] comes out last and is tossed. It costs O((V + E) log V), with one condition: no negative weights. Edsger Dijkstra came up with it in 1956 on a café terrace in Amsterdam, in about twenty minutes, and published it in 1959; today internet routers work out their routes this way, with OSPF. LeIA walks through the JavaScript code line by line, and the lesson with this same code runs in your browser.",
+  "cierre": "#Algorithms #DataStructures #Coding #JavaScript #LearnToCode #Shorts",
+  "etiquetas": [
+   "algorithms",
+   "data structures",
+   "dijkstra",
+   "dijkstra's algorithm",
+   "shortest path",
+   "graphs",
+   "priority queue",
+   "heap",
+   "javascript",
+   "programming",
+   "learn to code",
+   "Ayotl"
+  ]
+ }
+]
