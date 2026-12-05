@@ -1,0 +1,243 @@
+{
+ "_nota": "Cuarta anécdota de TI, para el jueves 24-dic-2026: la «Play Station» de Sony para la Super Nintendo, presentada en el CES de 1991, y la vuelta de Nintendo al día siguiente. Hecha por un agente el 4-dic (Adrián, de viaje del 7 al 17-dic). Cada dato está en dos fuentes o más. No se dice cuántas se vendieron de prueba con cifra exacta (Wikipedia: 200 a 300; Heritage: unas 200): «unas 200». No se dice que fuera «la mayor traición» (así la llama la prensa, no es un dato) ni la cifra del martillo sin comisión (300 000): se dice el total, 360 000, que es el que dan casi todos (GameSpot dijo 380 000).",
+ "juego": "Nintendo, Sony y la Play Station de 1991",
+ "clave": "anecdota-nintendo-sony",
+ "app": "anecdotas",
+ "acento": "#b49cf0",
+ "hechos": [
+  "En junio de 1991, en el CES de verano de Chicago, Sony presentó la «Play Station», una consola compatible con la Super Nintendo que leía cartuchos y CD; se hacía con Nintendo, que en 1988 le había encargado a Sony el lector de CD (Wikipedia: Super NES CD-ROM y PlayStation; la búsqueda: techradar, Nintendo Wiki).",
+  "Al día siguiente, en la misma feria, Nintendo (Howard Lincoln) anunció que haría el lector de CD con Philips; fue una sorpresa para el público, y Sony no lo sabía (Wikipedia: Super NES CD-ROM, «unbeknownst to Sony»; PlayStation, «without telling Sony»; la búsqueda: «surprise announcement»).",
+  "El contrato de 1988 le daba a Sony el control de los juegos en CD y de sus licencias; a Hiroshi Yamauchi, presidente de Nintendo, no le gustó (Wikipedia: Super NES CD-ROM y PlayStation).",
+  "Ken Kutaragi, ingeniero de Sony, diseñó a escondidas el chip de sonido de la Super Nintendo y casi lo corren; Norio Ohga lo defendió (Wikipedia: Super NES CD-ROM, Ken Kutaragi y Super Nintendo; Giant Bomb).",
+  "Sony sacó su propia PlayStation en Japón el 3 de diciembre de 1994 (Wikipedia: PlayStation; Super NES CD-ROM, diciembre de 1994).",
+  "Philips obtuvo el derecho a usar personajes de Nintendo en unos juegos para su CD-i, que fueron muy mal recibidos (Wikipedia: Super NES CD-ROM; la búsqueda).",
+  "Se hicieron unas 200 Play Station de prueba (Wikipedia: «at least 200-300»; Heritage Auctions, según la búsqueda: unas 200).",
+  "Terry Diebold compró en 2009 una caja de cosas de oficina en la subasta por quiebra de Advanta en 75 dólares y dentro venía una (Notebookcheck, Dallas Observer, GameStar, Wikipedia).",
+  "En marzo de 2020 se subastó en Heritage Auctions por 360 000 dólares con la comisión (The Next Web, Notebookcheck, TechSpot, Wikipedia)."
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+  "https://en.wikipedia.org/wiki/PlayStation_(console)",
+  "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+  "https://www.giantbomb.com/ken-kutaragi/3040-48015/",
+  "https://techradar.com/news/gaming/the-nintendo-playstation-is-the-coolest-console-never-released-1327988",
+  "https://thenextweb.com/news/rare-nintendo-playstation-sells-at-auction-for-360k",
+  "https://www.notebookcheck.net/Nintendo-PlayStation-prototype-auctioned-for-360-000.456625.0.html",
+  "https://www.techspot.com/news/84317-last-nintendo-play-station-prototype-sells-360000-auction.html",
+  "https://www.dallasobserver.com/?p=40586860",
+  "https://www.gamestar.de/artikel/nintendo-playstation-seltener-prototyp-damals-75-dollar-wert-heute-mehrere-millionen,3352565.html"
+ ],
+ "escenas": [
+  {
+   "imagen": "1-ces.png",
+   "cara": "normal",
+   "es": {
+    "texto": "CHICAGO, JUNIO DE 1991",
+    "frases": [
+     {
+      "dice": "Junio de 1991, en la feria CES de Chicago: Sony presenta su Play Station.",
+      "voz": "Junio de mil novecientos noventa y uno, en una feria de electrónica en Chicago: Soni presenta su Pléi Stéishon."
+     },
+     {
+      "dice": "Una consola para cartuchos de Super Nintendo… y discos CD. La hacía junto con Nintendo.",
+      "voz": "Una consola para cartuchos de Super Nintendo… y discos sidí. La hacía junto con Nintendo."
+     }
+    ]
+   },
+   "en": {
+    "texto": "CHICAGO, JUNE 1991",
+    "frases": [
+     "June 1991, at CES in Chicago: Sony unveils its Play Station.",
+     "A console for Super Nintendo cartridges… and CDs. Sony was making it with Nintendo."
+    ]
+   }
+  },
+  {
+   "imagen": "2-sorpresa.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "AL DÍA SIGUIENTE",
+    "frases": [
+     {
+      "dice": "Pero al día siguiente, en la misma feria, Nintendo anuncia que su lector de CD lo hará… ¡con Philips!",
+      "voz": "Pero al día siguiente, en la misma feria, Nintendo anuncia que su lector de sidí lo hará… ¡con Fílips!"
+     },
+     {
+      "dice": "Fue una sorpresa para todos, empezando por Sony.",
+      "voz": "Fue una sorpresa para todos, empezando por Soni."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE NEXT DAY",
+    "frases": [
+     "But the very next day, at the same show, Nintendo announces its CD drive will be made… with Philips!",
+     "It took everyone by surprise, starting with Sony."
+    ]
+   }
+  },
+  {
+   "imagen": "3-contrato.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "¿POR QUÉ?",
+    "frases": [
+     {
+      "dice": "El contrato le daba a Sony el control de los juegos en CD.",
+      "voz": "El contrato le daba a Soni el control de los juegos en sidí."
+     },
+     {
+      "dice": "Y a Hiroshi Yamauchi, el jefe de Nintendo, eso no le gustó nada.",
+      "voz": "Y a Jiroshi Yamauchi, el jefe de Nintendo, eso no le gustó nada."
+     }
+    ]
+   },
+   "en": {
+    "texto": "BUT WHY?",
+    "frases": [
+     "The contract gave Sony control of the CD games.",
+     "And Nintendo's boss, Hiroshi Yamauchi, didn't like that one bit."
+    ]
+   }
+  },
+  {
+   "imagen": "4-chip.png",
+   "cara": "guino",
+   "es": {
+    "texto": "EL CHIP DEL SONIDO",
+    "frases": [
+     {
+      "dice": "Todo empezó con Ken Kutaragi, de Sony, que hizo a escondidas el chip de sonido de la Super Nintendo.",
+      "voz": "Todo empezó con Ken Kutaragui, de Soni, que hizo a escondidas el chip de sonido de la Super Nintendo."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE SOUND CHIP",
+    "frases": [
+     "It all started with Ken Kutaragi, from Sony, who secretly built the Super Nintendo's sound chip."
+    ]
+   }
+  },
+  {
+   "imagen": "5-1994.png",
+   "cara": "feliz",
+   "es": {
+    "texto": "SONY, POR SU CUENTA",
+    "frases": [
+     {
+      "dice": "Sony siguió sola, y en diciembre de 1994 sacó en Japón su propia consola: la PlayStation.",
+      "voz": "Soni siguió sola, y en diciembre de mil novecientos noventa y cuatro sacó en Japón su propia consola: la Pléi Stéishon."
+     },
+     {
+      "dice": "¿Y lo de Philips? Acabó en unos juegos de Nintendo para el CD-i… que casi a nadie le gustaron.",
+      "voz": "¿Y lo de Fílips? Acabó en unos juegos de Nintendo para el sidí ai… que casi a nadie le gustaron."
+     }
+    ]
+   },
+   "en": {
+    "texto": "SONY GOES SOLO",
+    "frases": [
+     "Sony went on alone, and in December 1994 it released its own console in Japan: the PlayStation.",
+     "And Philips? It ended up with a few Nintendo games for its CD-i… that almost nobody liked."
+    ]
+   }
+  },
+  {
+   "imagen": "6-subasta.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "LA QUE SOBREVIVIÓ",
+    "frases": [
+     {
+      "dice": "De aquella Play Station hicieron unas 200 de prueba.",
+      "voz": "De aquella Pléi Stéishon hicieron unas doscientas de prueba."
+     },
+     {
+      "dice": "Un señor pagó 75 dólares por una caja de cosas de oficina… ¡y ahí venía una!",
+      "voz": "Un señor pagó setenta y cinco dólares por una caja de cosas de oficina… ¡y ahí venía una!"
+     },
+     {
+      "dice": "En 2020 se subastó en 360 mil dólares.",
+      "voz": "En dos mil veinte se subastó en trescientos sesenta mil dólares."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE ONE THAT SURVIVED",
+    "frases": [
+     "About 200 test units were made.",
+     "A man paid 75 dollars for a box of office stuff… and one was inside!",
+     "In 2020 it sold at auction for 360,000 dollars."
+    ]
+   }
+  }
+ ],
+ "pregunta": {
+  "imagen": "7-pregunta.png",
+  "cara": "feliz",
+  "es": {
+   "texto": "¿Y TÚ?",
+   "frases": [
+    {
+     "dice": "¿Qué habría pasado si Nintendo y Sony seguían juntos? Cuéntame en los comentarios.",
+     "voz": "¿Qué habría pasado si Nintendo y Soni seguían juntos? Cuéntame en los comentarios."
+    }
+   ]
+  },
+  "en": {
+   "texto": "HOW ABOUT YOU?",
+   "frases": [
+    "What if Nintendo and Sony had stayed together? Tell me in the comments."
+   ]
+  }
+ },
+ "cierre": {
+  "es": {
+   "voz": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en Daily Challenge punto click.",
+   "dice": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en dailychallenge.click"
+  },
+  "en": {
+   "voz": "And if you like retro games, there's a different one every day, free, at Daily Challenge dot click.",
+   "dice": "And if you like retro games, there's a different one every day, free, at dailychallenge.click"
+  }
+ },
+ "youtube": {
+  "es": {
+   "titulo": "ANÉCDOTAS DE TI: Nintendo y Sony iban a hacer una consola juntos #shorts",
+   "descripcion": "En junio de 1991, en la feria CES de Chicago, Sony presentó la Play Station: una consola para cartuchos de Super Nintendo y discos CD, hecha con Nintendo. Al día siguiente, en la misma feria, Nintendo anunció que su lector de CD lo haría con Philips. Sony siguió sola y en diciembre de 1994 sacó su propia PlayStation. De aquella consola de 1991 se hicieron unas 200 de prueba; una apareció en una caja de 75 dólares y en 2020 se subastó en 360 mil. LeIA te cuenta la historia, con Ken Kutaragi y el chip de sonido de la Super Nintendo.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: The Next Web, Notebookcheck, TechSpot, Dallas Observer, GameStar, Giant Bomb y Wikipedia en inglés.",
+   "etiquetas": [
+    "Nintendo",
+    "Sony",
+    "PlayStation",
+    "Super Nintendo",
+    "Nintendo PlayStation",
+    "Ken Kutaragi",
+    "CES 1991",
+    "historia de los videojuegos",
+    "anécdotas",
+    "tecnología",
+    "LeIA"
+   ],
+   "cierre": "#Nintendo #PlayStation #HistoriaDeLosVideojuegos"
+  },
+  "en": {
+   "titulo": "TECH TALES: Nintendo and Sony were going to make a console together #shorts",
+   "descripcion": "In June 1991, at CES in Chicago, Sony unveiled the Play Station: a console for Super Nintendo cartridges and CDs, made with Nintendo. The next day, at the same show, Nintendo announced it would make its CD drive with Philips instead. Sony went on alone and released its own PlayStation in December 1994. About 200 test units of that 1991 console were made; one turned up in a 75-dollar box and sold at auction for 360,000 dollars in 2020. LeIA tells you the story, with Ken Kutaragi and the Super Nintendo's sound chip.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: The Next Web, Notebookcheck, TechSpot, Dallas Observer, GameStar, Giant Bomb and English Wikipedia.",
+   "etiquetas": [
+    "Nintendo",
+    "Sony",
+    "PlayStation",
+    "Super Nintendo",
+    "Nintendo PlayStation",
+    "Ken Kutaragi",
+    "CES 1991",
+    "video game history",
+    "tech stories",
+    "technology",
+    "LeIA"
+   ],
+   "cierre": "#Nintendo #PlayStation #VideoGameHistory"
+  }
+ }
+}
