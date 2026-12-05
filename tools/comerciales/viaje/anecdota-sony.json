@@ -1,0 +1,49 @@
+[
+ {
+  "clave": "anecdota-sony",
+  "app": "anecdotas",
+  "video": "salida/anecdota-sony.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-17T13:00:00-06:00",
+  "titulo": "ANÉCDOTAS DE TI: Lo primero que hizo Sony fue una olla de arroz que no servía #shorts",
+  "descripcion": "En 1945, en una tienda departamental de Tokio dañada por la guerra, Masaru Ibuka montó un taller para arreglar radios. Su primer invento fue una olla eléctrica para el arroz que lo dejaba crudo o quemado. Con Akio Morita fundó Tokyo Tsushin Kogyo el 7 de mayo de 1946, vendió cojines eléctricos con otro nombre para pagar las cuentas, sacó la primera grabadora de cinta de Japón y, en 1955, su primer radio de transistores, con una marca nueva: Sony. LeIA te cuenta de dónde salió el nombre.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: la historia oficial de Sony, Sony Pro Audio, Museum of Magnetic Sound Recording, Obsolete Sony y Wikipedia en inglés.",
+  "etiquetas": [
+   "Sony",
+   "historia de Sony",
+   "Masaru Ibuka",
+   "Akio Morita",
+   "Tokyo Tsushin Kogyo",
+   "olla arrocera",
+   "radio de transistores",
+   "historia de la tecnología",
+   "anécdotas",
+   "tecnología",
+   "LeIA"
+  ],
+  "cierre": "#Sony #HistoriaDeLaTecnología #Japón"
+ },
+ {
+  "clave": "anecdota-sony-en",
+  "app": "anecdotas",
+  "video": "salida/anecdota-sony-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-17T13:20:00-06:00",
+  "titulo": "TECH TALES: Sony's first product was a rice cooker that didn't work #shorts",
+  "descripcion": "In 1945, in a war-damaged department store in Tokyo, Masaru Ibuka set up a workshop to fix radios. His first invention was an electric rice cooker that left the rice raw or burnt. With Akio Morita he founded Tokyo Tsushin Kogyo on May 7, 1946, sold electric cushions under another name to pay the bills, released Japan's first tape recorder and, in 1955, its first transistor radio, with a new brand: Sony. LeIA tells you where the name came from.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: Sony's official history, Sony Pro Audio, Museum of Magnetic Sound Recording, Obsolete Sony and English Wikipedia.",
+  "etiquetas": [
+   "Sony",
+   "Sony history",
+   "Masaru Ibuka",
+   "Akio Morita",
+   "Tokyo Tsushin Kogyo",
+   "rice cooker",
+   "transistor radio",
+   "tech history",
+   "tech stories",
+   "technology",
+   "LeIA"
+  ],
+  "cierre": "#Sony #TechHistory #Japan",
+  "idioma": "en"
+ }
+]
