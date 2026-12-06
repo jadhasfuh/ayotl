@@ -157,6 +157,8 @@ export const APPS: App[] = [
     url: "https://dailychallenge.click",
     playTester: "https://play.google.com/apps/testing/click.dailychallenge.twa",
     paquetePlay: "click.dailychallenge.twa",
+    bundleIos: "click.dailychallenge.app",
+    appStoreId: "6842245429",   // https://apps.apple.com/app/id6842245429 («Daily Challenge: Arcade»), la 1.1.1 a la venta desde el 5-dic-2026
     acento: "caparazon",
     lema: {
       es: "Un reto arcade nuevo cada día, de píxel gordo y 128 colores.",
@@ -172,7 +174,7 @@ export const APPS: App[] = [
       { valor: "147", etiqueta: { es: "mapas", en: "maps" } },
       { valor: "1", etiqueta: { es: "partida/día", en: "run/day" } },
     ],
-    etiquetas: { es: ["Juegos", "Android", "Web"], en: ["Games", "Android", "Web"] },
+    etiquetas: { es: ["Juegos", "Android", "iOS", "Web"], en: ["Games", "Android", "iOS", "Web"] },
     pantallas: [
       { imagen: "dailychallenge-juego",
         titulo: { es: "El reto de hoy", en: "Today's challenge" },
