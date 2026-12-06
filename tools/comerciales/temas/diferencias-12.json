@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos son «después de»",
+   "linea2": "pero no son iguales",
+   "voz": "Las dos se traducen «después de», pero no son iguales."
+  },
+  "a": {
+   "forma": "〜てから",
+   "forma_voz": "てから。",
+   "regla": "El orden importa",
+   "nota": "con la forma て",
+   "ej": "手[て]を 洗[あら]っ{てから} 食[た]べます。",
+   "es": "Me lavo las manos y luego como.",
+   "explica": "subraya el orden: primero una cosa, y luego la otra.",
+   "pie": "〜てから subraya el orden: primero una cosa y luego la otra (con la forma て):"
+  },
+  "b": {
+   "forma": "〜たあとで",
+   "forma_voz": "あとで。",
+   "regla": "Después de…",
+   "nota": "con la forma た",
+   "ej": "映画[えいが]を 見[み]た{あとで} 寝[ね]ました。",
+   "es": "Después de ver la película, me dormí.",
+   "explica": "sólo dice que algo pasó después.",
+   "pie": "〜たあとで sólo dice que algo pasó después (con la forma た):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «después de», pero no son iguales."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "てをあらってからたべます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てから。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "subraya el orden: primero una cosa, y luego la otra."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "えいがをみたあとでねました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "あとで。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "sólo dice que algo pasó después."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Primero esto, luego aquello:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てから。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "simplemente después:",
+     "despues": 0.15
+    },
+    {
+     "texto": "あとで。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿〜てから o 〜たあとで? Las dos se traducen «después de», pero no son iguales.\n\n〜てから subraya el orden: primero una cosa y luego la otra (con la forma て):\n手(て)を洗(あら)ってから食(た)べます。 Me lavo las manos y luego como.\n\n〜たあとで sólo dice que algo pasó después (con la forma た):\n映画(えいが)を見(み)たあとで寝(ね)ました。 Después de ver la película, me dormí.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-12.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-18",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "jlptest, ficha 後で, contraste con てから («てから subraya el orden»)"
+}

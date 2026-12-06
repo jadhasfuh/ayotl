@@ -7,7 +7,6 @@
   "on": "モク・ボク",
   "significado": "árbol, madera",
   "dibujo": "arbol",
-  "pregunta": "¿Qué kanji salió de este dibujo?",
   "palabras": [
    {
     "id": 1052,
@@ -68,7 +67,8 @@
      "texto": "bosque."
     }
    ]
-  }
+  },
+  "pregunta": "¿Qué kanji salió de este dibujo?"
  },
  "marca": {
   "nombre": "jlptest",
@@ -87,14 +87,17 @@
     },
     {
      "texto": "arriba, las ramas,",
-     "despues": 0.15
+     "despues": 0.15,
+     "parte": "ramas"
     },
     {
      "texto": "y abajo, las raíces.",
-     "despues": 0.4
+     "despues": 0.4,
+     "parte": "raices"
     },
     {
-     "texto": "Con los siglos se simplificó, y quedó así."
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
     }
    ]
   },
@@ -159,6 +162,7 @@
    "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
   }
  ],
+ "pie": "Kanji con historia: 木 (き, モク), árbol.\n\nEmpezó como el dibujo de un árbol, con las ramas arriba y las raíces abajo. Las dos rayas de abajo del kanji son esas raíces.\n\n木(き): árbol\n木曜日(もくようび): jueves\n\nY con más árboles: 林(はやし), arboleda; 森(もり), bosque.\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: el Shuowen Jiezi (説文解字) y Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
  "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-01.mp4",
  "voz": "es-US-Chirp3-HD-Aoede",
  "idioma": "es-US",
@@ -174,7 +178,6 @@
  "fecha": "2026-12-07",
  "hora": "20:00",
  "nivel": "N5",
- "pie": "Kanji con historia: 木 (き, モク), árbol.\n\nEmpezó como el dibujo de un árbol, con las ramas arriba y las raíces abajo. Las dos rayas de abajo del kanji son esas raíces.\n\n木(き): árbol\n木曜日(もくようび): jueves\n\nY con más árboles: 林(はやし), arboleda; 森(もり), bosque.\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: el Shuowen Jiezi (説文解字) y Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
  "fuentes": [
   "Shuowen Jiezi (説文解字), entrada 木: «从屮，下象其根» (arriba, el tronco y las ramas; abajo, sus raíces), citado en ja.wiktionary.org/wiki/木 (字源)",
   "en.wiktionary.org/wiki/木, Glyph origin: «Pictogram (象形) – a tree: branches on top, roots on the bottom»",

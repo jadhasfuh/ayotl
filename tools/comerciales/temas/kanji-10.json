@@ -1,0 +1,103 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "本",
+  "nivel": "N5",
+  "kun": "もと",
+  "on": "ホン",
+  "significado": "origen, libro",
+  "dibujo": "raiz",
+  "palabras": [
+   {
+    "id": 4292,
+    "jp": "本[ほん]",
+    "es": "libro"
+   },
+   {
+    "id": 3564,
+    "jp": "日本[にほん]",
+    "es": "Japón"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un árbol,",
+     "despues": 0.2
+    },
+    {
+     "texto": "con una marca en la raíz.",
+     "despues": 0.15,
+     "parte": "marca"
+    },
+    {
+     "texto": "Por eso significa origen, la base de algo.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Con los siglos quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Hoy también significa libro, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y Japón se escribe sol más origen:",
+     "despues": 0.25
+    },
+    {
+     "texto": "にほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 本 (もと, ホン), origen, libro.\n\nEs un árbol, 木, con una marca en la raíz: por eso significa origen, la base de algo. Hoy también es «libro».\n\n本(ほん): libro\n日本(にほん): Japón, «el origen del sol»\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-10.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-16",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/本 (字源): 「指事。「木」の根の部分に印を加えたもの」"
+ ]
+}

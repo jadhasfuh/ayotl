@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "東",
+  "nivel": "N5",
+  "kun": "ひがし",
+  "on": "トウ",
+  "significado": "este",
+  "dibujo": "saco",
+  "palabras": [
+   {
+    "id": 3879,
+    "jp": "東[ひがし]",
+    "es": "este"
+   },
+   {
+    "id": 3305,
+    "jp": "東洋[とうよう]",
+    "es": "Oriente"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Se suele contar que es el sol saliendo detrás de un árbol.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero el dibujo antiguo es un saco,",
+     "despues": 0.15,
+     "parte": "saco"
+    },
+    {
+     "texto": "atado por los dos lados.",
+     "despues": 0.4,
+     "parte": "nudos"
+    },
+    {
+     "texto": "Se usó para decir este porque sonaba parecido, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa este, el punto cardinal, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ひがし。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee tou, como en Oriente:",
+     "despues": 0.25
+    },
+    {
+     "texto": "とうよう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 東 (ひがし, トウ), este.\n\nSe suele contar que es el sol saliendo detrás de un árbol. Pero el dibujo antiguo es un saco atado por los dos lados; se usó para decir «este» porque sonaba parecido.\n\n東(ひがし): este\n東洋(とうよう): Oriente\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-18.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-24",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/東 (字源): 「象形。両端を縛った袋の形を象る」, luego «仮借して「ひがし」»",
+  "en.wiktionary.org/wiki/東, Glyph origin: el Shuowen lo lee como el sol tras un árbol; «most likely a folk etymology»"
+ ]
+}

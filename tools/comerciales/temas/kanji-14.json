@@ -1,0 +1,103 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "田",
+  "nivel": "N4",
+  "kun": "た",
+  "on": "デン",
+  "significado": "arrozal",
+  "dibujo": "campo",
+  "palabras": [
+   {
+    "id": 2710,
+    "jp": "田[た]",
+    "es": "arrozal"
+   },
+   {
+    "id": 294,
+    "jp": "田舎[いなか]",
+    "es": "el campo"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un campo,",
+     "despues": 0.2
+    },
+    {
+     "texto": "visto desde arriba,",
+     "despues": 0.15
+    },
+    {
+     "texto": "con caminitos que se cruzan.",
+     "despues": 0.4,
+     "parte": "caminos"
+    },
+    {
+     "texto": "Con los siglos se hizo más recto, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "En japonés es el campo de arroz, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "た。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y el campo, lejos de la ciudad, se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "いなか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 田 (た, デン), arrozal.\n\nEs un campo visto desde arriba, con caminitos que se cruzan entre las parcelas. La cruz del kanji son esos caminos.\n\n田(た): arrozal\n田舎(いなか): el campo, el pueblo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-14.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-20",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/田 (字源): 「象形。あぜ道の交差する畑を象る」"
+ ]
+}

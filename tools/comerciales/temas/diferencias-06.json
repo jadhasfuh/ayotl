@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Verbos",
+  "gancho": {
+   "linea1": "Las dos son «hay»",
+   "linea2": "pero no son lo mismo",
+   "voz": "Las dos se traducen «hay», pero no son lo mismo."
+  },
+  "a": {
+   "forma": "いる",
+   "forma_voz": "いる。",
+   "regla": "Seres que se mueven",
+   "nota": "personas y animales",
+   "ej": "公園[こうえん]に 犬[いぬ]が {います}。",
+   "es": "Hay un perro en el parque.",
+   "explica": "es para lo que está vivo y se mueve: personas y animales.",
+   "pie": "いる es para lo que está vivo y se mueve (personas y animales):"
+  },
+  "b": {
+   "forma": "ある",
+   "forma_voz": "ある。",
+   "regla": "Cosas y plantas",
+   "nota": "y también eventos",
+   "ej": "公園[こうえん]に 木[き]が {あります}。",
+   "es": "Hay un árbol en el parque.",
+   "explica": "es para cosas y plantas, y también para eventos.",
+   "pie": "ある es para cosas, plantas y eventos:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «hay», pero no son lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "こうえんにいぬがいます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "いる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es para lo que está vivo y se mueve: personas y animales."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "こうえんにきがあります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ある。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es para cosas y plantas, y también para eventos."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Si se mueve solo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "いる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "si no:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ある。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿いる o ある? Las dos se traducen «hay», pero no son lo mismo.\n\nいる es para lo que está vivo y se mueve (personas y animales):\n公園(こうえん)に犬(いぬ)がいます。 Hay un perro en el parque.\n\nある es para cosas, plantas y eventos:\n公園(こうえん)に木(き)があります。 Hay un árbol en el parque.\n\nGuárdalo para repasar. La ficha completa, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-06.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-12",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, ficha がいます / があります («no confundir con»)"
+}

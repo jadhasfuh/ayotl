@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "目",
+  "nivel": "N4",
+  "kun": "め",
+  "on": "モク・ボク",
+  "significado": "ojo",
+  "dibujo": "ojo",
+  "palabras": [
+   {
+    "id": 4516,
+    "jp": "目[め]",
+    "es": "ojo"
+   },
+   {
+    "id": 4579,
+    "jp": "目的[もくてき]",
+    "es": "objetivo"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un ojo,",
+     "despues": 0.2
+    },
+    {
+     "texto": "con su pupila en medio.",
+     "despues": 0.4,
+     "parte": "pupila"
+    },
+    {
+     "texto": "Con los siglos, el ojo se puso de pie,",
+     "despues": 0.15,
+     "simplifica": true
+    },
+    {
+     "texto": "y quedó así."
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa ojo, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "め。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee moku, como en objetivo:",
+     "despues": 0.25
+    },
+    {
+     "texto": "もくてき。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 目 (め, モク), ojo.\n\nEs el dibujo de un ojo. En las formas antiguas estaba acostado, como lo vemos; con el tiempo se escribió de pie, girado 90 grados.\n\n目(め): ojo\n目的(もくてき): objetivo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-06.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-12",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "en.wiktionary.org/wiki/目, Glyph origin: «Pictogram (象形) – human eye, now rotated 90 degrees»",
+  "ja.wiktionary.org/wiki/目 (字源): 「象形。人の目を象る」"
+ ]
+}

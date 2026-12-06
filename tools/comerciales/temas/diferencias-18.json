@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos son «querer»",
+   "linea2": "pero ¿quién lo hace?",
+   "voz": "Las dos son querer, pero cambia quién lo hace."
+  },
+  "a": {
+   "forma": "〜たい",
+   "forma_voz": "たい。",
+   "regla": "Quiero hacerlo yo",
+   "nota": "con la raíz del verbo",
+   "ej": "日本語[にほんご]を 勉強[べんきょう]し{たい}です。",
+   "es": "Quiero estudiar japonés.",
+   "explica": "es querer hacer algo tú.",
+   "pie": "〜たい es querer hacer algo uno mismo:"
+  },
+  "b": {
+   "forma": "〜てほしい",
+   "forma_voz": "てほしい。",
+   "regla": "Que lo haga otro",
+   "nota": "a quién: に",
+   "ej": "母[はは]に 来[き]て{ほしい}です。",
+   "es": "Quiero que venga mi mamá.",
+   "explica": "es querer que otra persona lo haga.",
+   "pie": "〜てほしい es querer que lo haga otra persona (a quién, con に):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos son querer, pero cambia quién lo hace."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "にほんごをべんきょうしたいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "たい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es querer hacer algo tú."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ははにきてほしいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てほしい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es querer que otra persona lo haga."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Lo hago yo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "たい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "que lo haga otro:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てほしい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿〜たい o 〜てほしい? Las dos son «querer», pero cambia quién lo hace.\n\n〜たい es querer hacer algo uno mismo:\n日本語(にほんご)を勉強(べんきょう)したいです。 Quiero estudiar japonés.\n\n〜てほしい es querer que lo haga otra persona (a quién, con に):\n母(はは)に来(き)てほしいです。 Quiero que venga mi mamá.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-18.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-24",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "jlptest, ficha てほしい, contraste con たい («querer hacerlo uno / que lo haga otro»)"
+}

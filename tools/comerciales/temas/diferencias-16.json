@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos: «está abierta»",
+   "linea2": "pero no cuentan lo mismo",
+   "voz": "Las dos se traducen «está abierta», pero no cuentan lo mismo."
+  },
+  "a": {
+   "forma": "〜ている",
+   "forma_voz": "ている。",
+   "regla": "Cómo está algo",
+   "nota": "verbo sin objeto",
+   "ej": "窓[まど]が 開[あ]い{て います}。",
+   "es": "La ventana está abierta.",
+   "explica": "describe cómo está algo, sin más.",
+   "pie": "〜ている (con verbo sin objeto) describe cómo está algo:"
+  },
+  "b": {
+   "forma": "〜てある",
+   "forma_voz": "てある。",
+   "regla": "Alguien lo dejó así",
+   "nota": "verbo con objeto",
+   "ej": "窓[まど]が 開[あ]け{て あります}。",
+   "es": "Alguien dejó la ventana abierta.",
+   "explica": "añade que alguien lo dejó así, a propósito.",
+   "pie": "〜てある (con verbo con objeto) añade que alguien lo dejó así:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «está abierta», pero no cuentan lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "まどがあいています。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ている。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "describe cómo está algo, sin más."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "まどがあけてあります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てある。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "añade que alguien lo dejó así, a propósito."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Sólo cómo está:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ている。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "alguien lo dejó así:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てある。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿〜ている o 〜てある? Las dos se traducen «está abierta», pero no cuentan lo mismo.\n\n〜ている (con verbo sin objeto) describe cómo está algo:\n窓(まど)が開(あ)いています。 La ventana está abierta.\n\n〜てある (con verbo con objeto) añade que alguien lo dejó así:\n窓(まど)が開(あ)けてあります。 Alguien dejó la ventana abierta.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-16.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-22",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "jlptest, fichas n5-te-aru y n5-te-iru («まどがあいています / まどが開けてある»)"
+}

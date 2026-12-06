@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Saber y entender",
+   "linea2": "son dos verbos distintos",
+   "voz": "Saber y entender: en japonés son dos verbos distintos."
+  },
+  "a": {
+   "forma": "知る",
+   "forma_voz": "しる。",
+   "regla": "Saber, conocer",
+   "nota": "un dato, una persona",
+   "ej": "田中[たなか]さんを {知[し]って}いますか。",
+   "es": "¿Conoces a Tanaka?",
+   "explica": "es saber o conocer: un dato, una persona.",
+   "pie": "知る es saber o conocer (un dato, una persona):"
+  },
+  "b": {
+   "forma": "分かる",
+   "forma_voz": "わかる。",
+   "regla": "Entender",
+   "nota": "algo que te queda claro: が",
+   "ej": "この 問題[もんだい]が {分[わ]かりません}。",
+   "es": "No entiendo este problema.",
+   "explica": "es entender: cuando algo te queda claro.",
+   "pie": "分かる es entender, cuando algo te queda claro (va con が):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Saber y entender: en japonés son dos verbos distintos."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "たなかさんをしっていますか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "しる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es saber o conocer: un dato, una persona."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "このもんだいがわかりません。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "わかる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es entender: cuando algo te queda claro."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Saber o conocer:",
+     "despues": 0.15
+    },
+    {
+     "texto": "しる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "entender:",
+     "despues": 0.15
+    },
+    {
+     "texto": "わかる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿知る o 分かる? Saber y entender son dos verbos distintos.\n\n知る es saber o conocer (un dato, una persona):\n田中(たなか)さんを知(し)っていますか。 ¿Conoces a Tanaka?\n\n分かる es entender, cuando algo te queda claro (va con が):\nこの問題(もんだい)が分(わ)かりません。 No entiendo este problema.\n\nGuárdalo para repasar. Más vocabulario del N5, con ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-05.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-11",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 知る (2278) y 分かる (4924), los dos N5"
+}

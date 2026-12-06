@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Los dos son «ponerse»",
+   "linea2": "depende de dónde",
+   "voz": "Los dos se traducen «ponerse», pero depende de dónde va la ropa."
+  },
+  "a": {
+   "forma": "着る",
+   "forma_voz": "着る。",
+   "regla": "De la cintura para arriba",
+   "nota": "camisa, suéter, abrigo",
+   "ej": "コートを {着[き]ます}。",
+   "es": "Me pongo el abrigo.",
+   "explica": "es ponerte ropa de la cintura para arriba.",
+   "pie": "着る es para la ropa de la cintura para arriba (camisa, suéter, abrigo):"
+  },
+  "b": {
+   "forma": "履く",
+   "forma_voz": "はく。",
+   "regla": "De la cintura para abajo",
+   "nota": "pantalón, falda, zapatos",
+   "ej": "靴[くつ]を {履[は]きます}。",
+   "es": "Me pongo los zapatos.",
+   "explica": "es de la cintura para abajo, y también los zapatos.",
+   "pie": "履く es para la cintura para abajo, zapatos incluidos:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Los dos se traducen «ponerse», pero depende de dónde va la ropa."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "コートをきます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "着る。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es ponerte ropa de la cintura para arriba."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "くつをはきます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "はく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es de la cintura para abajo, y también los zapatos."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Arriba:",
+     "despues": 0.15
+    },
+    {
+     "texto": "着る。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "abajo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿着る o 履く? Los dos se traducen «ponerse», pero depende de dónde va la ropa.\n\n着る es para la ropa de la cintura para arriba (camisa, suéter, abrigo):\nコートを着(き)ます。 Me pongo el abrigo.\n\n履く es para la cintura para abajo, zapatos incluidos:\n靴(くつ)を履(は)きます。 Me pongo los zapatos.\n\nGuárdalo para repasar. Y el sombrero, otro verbo: 帽子をかぶる. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-07.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-13",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 着る (102678) y 履く (3713), los dos N5"
+}

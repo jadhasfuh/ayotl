@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Los dos son «ver»",
+   "linea2": "pero no es lo mismo",
+   "voz": "Los dos se traducen «ver», pero no es lo mismo."
+  },
+  "a": {
+   "forma": "見る",
+   "forma_voz": "みる。",
+   "regla": "Mirar a propósito",
+   "nota": "tú decides ver: を",
+   "ej": "毎晩[まいばん] テレビを {見[み]ます}。",
+   "es": "Veo la tele todas las noches.",
+   "explica": "es mirar a propósito: tú decides ver algo.",
+   "pie": "見る es mirar a propósito, porque tú quieres (va con を):"
+  },
+  "b": {
+   "forma": "見える",
+   "forma_voz": "みえる。",
+   "regla": "Verse, estar a la vista",
+   "nota": "llega solo a tus ojos: が",
+   "ej": "窓[まど]から 富士山[ふじさん]が {見[み]えます}。",
+   "es": "Desde la ventana se ve el monte Fuji.",
+   "explica": "es que algo se ve solo, sin buscarlo. Por eso va con ga.",
+   "pie": "見える es que algo se ve solo, sin buscarlo (va con が):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Los dos se traducen «ver», pero no es lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "まいばんテレビをみます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "みる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es mirar a propósito: tú decides ver algo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "まどからふじさんがみえます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "みえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es que algo se ve solo, sin buscarlo. Por eso va con ga."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Si tú decides mirar:",
+     "despues": 0.15
+    },
+    {
+     "texto": "みる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "si se ve solo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "みえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿見る o 見える? Los dos se traducen «ver», pero no es lo mismo.\n\n見る es mirar a propósito, porque tú quieres (va con を):\n毎晩(まいばん)テレビを見(み)ます。 Veo la tele todas las noches.\n\n見える es que algo se ve solo, sin buscarlo (va con が):\n窓(まど)から富士山(ふじさん)が見(み)えます。 Desde la ventana se ve el monte Fuji.\n\nGuárdalo para repasar. Lo mismo pasa con 聞く y 聞こえる. Más vocabulario, con ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-02.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-08",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "banco de jlptest: 見る (4475, N5) y 見える (4415, N4)"
+}

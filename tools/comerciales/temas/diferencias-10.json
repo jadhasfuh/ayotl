@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Los dos son «oír»",
+   "linea2": "pero no es lo mismo",
+   "voz": "Los dos se traducen «oír», pero no es lo mismo."
+  },
+  "a": {
+   "forma": "聞く",
+   "forma_voz": "きく。",
+   "regla": "Escuchar a propósito",
+   "nota": "tú decides oír: を",
+   "ej": "毎朝[まいあさ] 音楽[おんがく]を {聞[き]きます}。",
+   "es": "Escucho música cada mañana.",
+   "explica": "es escuchar a propósito: tú decides oír algo.",
+   "pie": "聞く es escuchar a propósito (va con を):"
+  },
+  "b": {
+   "forma": "聞こえる",
+   "forma_voz": "きこえる。",
+   "regla": "Oírse, llegar al oído",
+   "nota": "sin buscarlo: が",
+   "ej": "外[そと]から 鳥[とり]の 声[こえ]が {聞[き]こえます}。",
+   "es": "Desde afuera se oye cantar a los pájaros.",
+   "explica": "es que un sonido te llega solo, sin buscarlo.",
+   "pie": "聞こえる es que un sonido te llega solo (va con が):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Los dos se traducen «oír», pero no es lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "まいあさおんがくをききます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "きく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es escuchar a propósito: tú decides oír algo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "そとからとりのこえがきこえます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "きこえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es que un sonido te llega solo, sin buscarlo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Si tú decides escuchar:",
+     "despues": 0.15
+    },
+    {
+     "texto": "きく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "si te llega solo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "きこえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿聞く o 聞こえる? Los dos se traducen «oír», pero no es lo mismo.\n\n聞く es escuchar a propósito (va con を):\n毎朝(まいあさ)音楽(おんがく)を聞(き)きます。 Escucho música cada mañana.\n\n聞こえる es que un sonido te llega solo (va con が):\n外(そと)から鳥(とり)の声(こえ)が聞(き)こえます。 Desde afuera se oye cantar a los pájaros.\n\nGuárdalo para repasar. Ojo: 聞く también es «preguntar». Más vocabulario en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-10.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-16",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "banco de jlptest: 聞く (1075, N5) y 聞こえる (1083, N4)"
+}

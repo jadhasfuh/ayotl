@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Partículas",
+  "gancho": {
+   "linea1": "La pareja más famosa",
+   "linea2": "del japonés",
+   "voz": "Es la pareja más famosa del japonés. Vamos con lo básico."
+  },
+  "a": {
+   "forma": "は",
+   "forma_voz": "わ。",
+   "regla": "El tema: de qué hablas",
+   "nota": "lo importante va después",
+   "ej": "私[わたし]{は<わ>} 学生[がくせい]です。",
+   "es": "Yo soy estudiante.",
+   "explica": "presenta el tema, de qué hablas. Lo importante viene después.",
+   "pie": "は presenta el tema, algo ya conocido; lo importante va después:"
+  },
+  "b": {
+   "forma": "が",
+   "forma_voz": "が。",
+   "regla": "Quién o qué: lo nuevo",
+   "nota": "だれ y なに de sujeto: が",
+   "ej": "だれ{が} 来[き]ましたか。",
+   "es": "¿Quién vino?",
+   "explica": "señala quién o qué: la información nueva. Por eso, con dare, quién, se usa ga.",
+   "pie": "が señala quién o qué, la información nueva; por eso だれ y なに de sujeto llevan が:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Es la pareja más famosa del japonés. Vamos con lo básico."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "わたしわがくせいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "わ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "presenta el tema, de qué hablas. Lo importante viene después."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "だれがきましたか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "が。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "señala quién o qué: la información nueva. Por eso, con dare, quién, se usa ga."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "El tema:",
+     "despues": 0.15
+    },
+    {
+     "texto": "わ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "lo nuevo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "が。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿は o が? La pareja más famosa del japonés, en lo básico.\n\nは presenta el tema, algo ya conocido; lo importante va después:\n私(わたし)は学生(がくせい)です。 Yo soy estudiante.\n\nが señala quién o qué, la información nueva; por eso だれ y なに de sujeto llevan が:\nだれが来(き)ましたか。 ¿Quién vino?\n\nGuárdalo para repasar. Las fichas de は y が, con más usos y ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-03.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-09",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, ficha n5-ga, contraste con は («だれが来ましたか»)"
+}

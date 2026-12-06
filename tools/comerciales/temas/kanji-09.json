@@ -1,0 +1,103 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "口",
+  "nivel": "N4",
+  "kun": "くち",
+  "on": "コウ・ク",
+  "significado": "boca",
+  "dibujo": "boca",
+  "palabras": [
+   {
+    "id": 1276,
+    "jp": "口[くち]",
+    "es": "boca"
+   },
+   {
+    "id": 3188,
+    "jp": "出口[でぐち]",
+    "es": "salida"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una boca,",
+     "despues": 0.2
+    },
+    {
+     "texto": "con sus dos labios.",
+     "despues": 0.4,
+     "parte": "labios"
+    },
+    {
+     "texto": "Es de los kanji más sencillos:",
+     "despues": 0.15
+    },
+    {
+     "texto": "con los siglos se hizo cuadrado, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa boca, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "くち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y en salida suena guchi:",
+     "despues": 0.25
+    },
+    {
+     "texto": "でぐち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 口 (くち, コウ), boca.\n\nEs el dibujo de una boca. Con los siglos se hizo cuadrado, y hoy aparece dentro de muchos otros kanji.\n\n口(くち): boca\n出口(でぐち): salida\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-09.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-15",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/口 (字源): 「象形。人の口を象る」"
+ ]
+}

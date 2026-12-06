@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Sólo cambia una sílaba",
+   "linea2": "pero cambia todo",
+   "voz": "Sólo cambia una sílaba, pero cambia todo."
+  },
+  "a": {
+   "forma": "まで",
+   "forma_voz": "まで。",
+   "regla": "Hasta",
+   "nota": "la acción dura hasta ahí",
+   "ej": "五時[ごじ]{まで} 待[ま]ちます。",
+   "es": "Espero hasta las cinco.",
+   "explica": "es hasta: la acción sigue todo ese tiempo.",
+   "pie": "まで es «hasta»: la acción sigue todo ese tiempo:"
+  },
+  "b": {
+   "forma": "までに",
+   "forma_voz": "までに。",
+   "regla": "Antes de",
+   "nota": "una vez, como límite",
+   "ej": "五時[ごじ]{までに} 帰[かえ]ります。",
+   "es": "Vuelvo antes de las cinco.",
+   "explica": "es antes de: pasa una vez, como fecha límite.",
+   "pie": "までに es «antes de»: pasa una vez, como fecha límite:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Sólo cambia una sílaba, pero cambia todo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "ごじまでまちます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "まで。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es hasta: la acción sigue todo ese tiempo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ごじまでにかえります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "までに。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es antes de: pasa una vez, como fecha límite."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Sigue hasta ahí:",
+     "despues": 0.15
+    },
+    {
+     "texto": "まで。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "antes de esa hora:",
+     "despues": 0.15
+    },
+    {
+     "texto": "までに。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿まで o までに? Sólo cambia una sílaba, pero cambia todo.\n\nまで es «hasta»: la acción sigue todo ese tiempo:\n五時(ごじ)まで待(ま)ちます。 Espero hasta las cinco.\n\nまでに es «antes de»: pasa una vez, como fecha límite:\n五時(ごじ)までに帰(かえ)ります。 Vuelvo antes de las cinco.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-14.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-20",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "jlptest, ficha までに, contraste con まで («五時まで待つ / 五時までに帰る»)"
+}

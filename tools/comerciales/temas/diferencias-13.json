@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos son «porque»",
+   "linea2": "pero no suenan igual",
+   "voz": "Las dos se traducen «porque», pero no suenan igual."
+  },
+  "a": {
+   "forma": "から",
+   "forma_voz": "から。",
+   "regla": "Porque, directo",
+   "nota": "más personal",
+   "ej": "暑[あつ]い{から}、 窓[まど]を 開[あ]けて。",
+   "es": "Hace calor, abre la ventana.",
+   "explica": "da la razón de forma directa, más personal.",
+   "pie": "から da la razón de forma directa, más personal:"
+  },
+  "b": {
+   "forma": "ので",
+   "forma_voz": "ので。",
+   "regla": "Porque, con suavidad",
+   "nota": "más cortés",
+   "ej": "頭[あたま]が 痛[いた]い{ので}、 早[はや]く 帰[かえ]ります。",
+   "es": "Como me duele la cabeza, me voy temprano.",
+   "explica": "da la razón con suavidad: es más cortés.",
+   "pie": "ので da la razón con suavidad; es más cortés:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «porque», pero no suenan igual."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "あついから、まどをあけて。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "から。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "da la razón de forma directa, más personal."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "あたまがいたいので、はやくかえります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ので。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "da la razón con suavidad: es más cortés."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Directo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "から。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "suave y cortés:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ので。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿から o ので? Las dos se traducen «porque», pero no suenan igual.\n\nから da la razón de forma directa, más personal:\n暑(あつ)いから、窓(まど)を開(あ)けて。 Hace calor, abre la ventana.\n\nので da la razón con suavidad; es más cortés:\n頭(あたま)が痛(いた)いので、早(はや)く帰(かえ)ります。 Como me duele la cabeza, me voy temprano.\n\nGuárdalo para repasar. Con sustantivo: 雨だから, pero 雨なので. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-13.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-19",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-kara y n5-node («から más directa; ので más suave y cortés»)"
+}

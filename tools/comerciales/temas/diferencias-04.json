@@ -1,0 +1,127 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Las dos se leen あつい",
+   "linea2": "pero no son lo mismo",
+   "voz": "Las dos se leen igual, pero no significan lo mismo."
+  },
+  "a": {
+   "forma": "暑い",
+   "forma_voz": "暑い。",
+   "regla": "Calor del aire",
+   "nota": "el clima, un cuarto",
+   "ej": "{暑[あつ]い} 日[ひ]ですね。",
+   "es": "Qué día tan caluroso.",
+   "explica": "es el calor del aire: el clima, un cuarto.",
+   "pie": "暑い es el calor del aire (el clima, un cuarto):"
+  },
+  "b": {
+   "forma": "熱い",
+   "forma_voz": "熱い。",
+   "regla": "Caliente al tocarlo",
+   "nota": "comida, agua, cosas",
+   "ej": "この お茶[ちゃ]、 {熱[あつ]い}ですよ。",
+   "es": "Ojo, este té está caliente.",
+   "explica": "es algo caliente al tocarlo: la comida, el agua.",
+   "pie": "熱い es algo caliente al tocarlo (comida, agua, cosas):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se leen igual, pero no significan lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "あついひですね。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "暑い。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es el calor del aire: el clima, un cuarto."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "このおちゃ、あついですよ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "熱い。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es algo caliente al tocarlo: la comida, el agua."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Las dos suenan",
+     "despues": 0.15
+    },
+    {
+     "texto": "あつい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "pero el kanji cambia. Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿暑い o 熱い? Las dos se leen あつい, pero no son lo mismo.\n\n暑い es el calor del aire (el clima, un cuarto):\n暑(あつ)い日(ひ)ですね。 Qué día tan caluroso.\n\n熱い es algo caliente al tocarlo (comida, agua, cosas):\nこのお茶(ちゃ)、熱(あつ)いですよ。 Ojo, este té está caliente.\n\nGuárdalo para repasar. Pasa igual con 寒い y 冷たい. Más vocabulario, con ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-04.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-10",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 暑い (85) y 熱い (86), los dos N5"
+}

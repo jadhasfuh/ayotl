@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Adverbios",
+  "gancho": {
+   "linea1": "«Ya» y «todavía»",
+   "linea2": "se confunden mucho",
+   "voz": "Ya y todavía: dos palabras cortas que se confunden mucho."
+  },
+  "a": {
+   "forma": "もう",
+   "forma_voz": "もう。",
+   "regla": "Ya",
+   "nota": "algo que ya pasó",
+   "ej": "{もう} 宿題[しゅくだい]を しました。",
+   "es": "Ya hice la tarea.",
+   "explica": "es ya: algo que ya pasó.",
+   "pie": "もう es «ya», algo que ya pasó:"
+  },
+  "b": {
+   "forma": "まだ",
+   "forma_voz": "まだ。",
+   "regla": "Todavía (no)",
+   "nota": "con 〜ていません",
+   "ej": "{まだ} 宿題[しゅくだい]を して いません。",
+   "es": "Todavía no he hecho la tarea.",
+   "explica": "es todavía; y con negativo, todavía no.",
+   "pie": "まだ es «todavía»; con negativo, «todavía no» (con 〜ていません):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Ya y todavía: dos palabras cortas que se confunden mucho."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "もうしゅくだいをしました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "もう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es ya: algo que ya pasó."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "まだしゅくだいをしていません。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "まだ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es todavía; y con negativo, todavía no."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Ya pasó:",
+     "despues": 0.15
+    },
+    {
+     "texto": "もう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "aún no:",
+     "despues": 0.15
+    },
+    {
+     "texto": "まだ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿もう o まだ? «Ya» y «todavía», dos palabras cortas que se confunden mucho.\n\nもう es «ya», algo que ya pasó:\nもう宿題(しゅくだい)をしました。 Ya hice la tarea.\n\nまだ es «todavía»; con negativo, «todavía no» (con 〜ていません):\nまだ宿題(しゅくだい)をしていません。 Todavía no he hecho la tarea.\n\nGuárdalo para repasar. Truco: a 「もう〜ましたか」 se contesta 「はい、もう〜ました」 o 「いいえ、まだです」. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-08.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-14",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-mou y n5-mada (opuestos; まだ＋ていません)"
+}

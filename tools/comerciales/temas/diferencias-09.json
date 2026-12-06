@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Verbos",
+  "gancho": {
+   "linea1": "Los dos son «dar»",
+   "linea2": "depende de hacia dónde",
+   "voz": "Los dos se traducen «dar», pero depende de hacia dónde va el regalo."
+  },
+  "a": {
+   "forma": "あげる",
+   "forma_voz": "あげる。",
+   "regla": "Yo le doy a otro",
+   "nota": "de mí hacia afuera",
+   "ej": "私[わたし]は<わ> 妹[いもうと]に 本[ほん]を {あげました}。",
+   "es": "Le di un libro a mi hermana.",
+   "explica": "es dar cuando yo le doy algo a otra persona.",
+   "pie": "あげる es dar de mí hacia otra persona:"
+  },
+  "b": {
+   "forma": "くれる",
+   "forma_voz": "くれる。",
+   "regla": "Otro me da a mí",
+   "nota": "de afuera hacia mí",
+   "ej": "妹[いもうと]が 私[わたし]に 本[ほん]を {くれました}。",
+   "es": "Mi hermana me dio un libro.",
+   "explica": "es dar cuando otra persona me da algo a mí.",
+   "pie": "くれる es cuando otra persona me da algo a mí:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Los dos se traducen «dar», pero depende de hacia dónde va el regalo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "わたしわいもうとにほんをあげました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "あげる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es dar cuando yo le doy algo a otra persona."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "いもうとがわたしにほんをくれました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "くれる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es dar cuando otra persona me da algo a mí."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Hacia afuera:",
+     "despues": 0.15
+    },
+    {
+     "texto": "あげる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "hacia mí:",
+     "despues": 0.15
+    },
+    {
+     "texto": "くれる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿あげる o くれる? Los dos se traducen «dar», pero depende de hacia dónde va el regalo.\n\nあげる es dar de mí hacia otra persona:\n私(わたし)は妹(いもうと)に本(ほん)をあげました。 Le di un libro a mi hermana.\n\nくれる es cuando otra persona me da algo a mí:\n妹(いもうと)が私(わたし)に本(ほん)をくれました。 Mi hermana me dio un libro.\n\nGuárdalo para repasar. Lo mismo con los favores: てあげる y てくれる. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-09.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-15",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, ficha てあげる / てくれる («cambia quién recibe el favor») y banco"
+}

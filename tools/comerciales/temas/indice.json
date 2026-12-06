@@ -1,18 +1,362 @@
 [
  {
   "archivo": "diferencias-01.mp4",
-  "serie": "diferencias",
+  "orden": 1,
+  "item_id": "diferencias-01",
   "nivel": "N5",
+  "tipo": "diferencias",
   "fecha": "2026-12-07",
   "hora": "14:00",
   "pie": "¿に o で? Las dos se traducen «en», pero no son lo mismo.\n\nに dice dónde está algo (va con いる y ある):\n猫(ねこ)が部屋(へや)にいます。 El gato está en el cuarto.\n\nで dice dónde pasa una acción:\n猫(ねこ)が部屋(へや)で寝(ね)ています。 El gato está durmiendo en el cuarto.\n\nGuárdalo para repasar. Las fichas de に y で, con sus otros usos y más ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
  },
  {
-  "archivo": "kanji-01.mp4",
-  "serie": "kanji",
+  "archivo": "diferencias-02.mp4",
+  "orden": 2,
+  "item_id": "diferencias-02",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-08",
+  "hora": "14:00",
+  "pie": "¿見る o 見える? Los dos se traducen «ver», pero no es lo mismo.\n\n見る es mirar a propósito, porque tú quieres (va con を):\n毎晩(まいばん)テレビを見(み)ます。 Veo la tele todas las noches.\n\n見える es que algo se ve solo, sin buscarlo (va con が):\n窓(まど)から富士山(ふじさん)が見(み)えます。 Desde la ventana se ve el monte Fuji.\n\nGuárdalo para repasar. Lo mismo pasa con 聞く y 聞こえる. Más vocabulario, con ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-03.mp4",
+  "orden": 3,
+  "item_id": "diferencias-03",
   "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-09",
+  "hora": "14:00",
+  "pie": "¿は o が? La pareja más famosa del japonés, en lo básico.\n\nは presenta el tema, algo ya conocido; lo importante va después:\n私(わたし)は学生(がくせい)です。 Yo soy estudiante.\n\nが señala quién o qué, la información nueva; por eso だれ y なに de sujeto llevan が:\nだれが来(き)ましたか。 ¿Quién vino?\n\nGuárdalo para repasar. Las fichas de は y が, con más usos y ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-04.mp4",
+  "orden": 4,
+  "item_id": "diferencias-04",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-10",
+  "hora": "14:00",
+  "pie": "¿暑い o 熱い? Las dos se leen あつい, pero no son lo mismo.\n\n暑い es el calor del aire (el clima, un cuarto):\n暑(あつ)い日(ひ)ですね。 Qué día tan caluroso.\n\n熱い es algo caliente al tocarlo (comida, agua, cosas):\nこのお茶(ちゃ)、熱(あつ)いですよ。 Ojo, este té está caliente.\n\nGuárdalo para repasar. Pasa igual con 寒い y 冷たい. Más vocabulario, con ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-05.mp4",
+  "orden": 5,
+  "item_id": "diferencias-05",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-11",
+  "hora": "14:00",
+  "pie": "¿知る o 分かる? Saber y entender son dos verbos distintos.\n\n知る es saber o conocer (un dato, una persona):\n田中(たなか)さんを知(し)っていますか。 ¿Conoces a Tanaka?\n\n分かる es entender, cuando algo te queda claro (va con が):\nこの問題(もんだい)が分(わ)かりません。 No entiendo este problema.\n\nGuárdalo para repasar. Más vocabulario del N5, con ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-06.mp4",
+  "orden": 6,
+  "item_id": "diferencias-06",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-12",
+  "hora": "14:00",
+  "pie": "¿いる o ある? Las dos se traducen «hay», pero no son lo mismo.\n\nいる es para lo que está vivo y se mueve (personas y animales):\n公園(こうえん)に犬(いぬ)がいます。 Hay un perro en el parque.\n\nある es para cosas, plantas y eventos:\n公園(こうえん)に木(き)があります。 Hay un árbol en el parque.\n\nGuárdalo para repasar. La ficha completa, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-07.mp4",
+  "orden": 7,
+  "item_id": "diferencias-07",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-13",
+  "hora": "14:00",
+  "pie": "¿着る o 履く? Los dos se traducen «ponerse», pero depende de dónde va la ropa.\n\n着る es para la ropa de la cintura para arriba (camisa, suéter, abrigo):\nコートを着(き)ます。 Me pongo el abrigo.\n\n履く es para la cintura para abajo, zapatos incluidos:\n靴(くつ)を履(は)きます。 Me pongo los zapatos.\n\nGuárdalo para repasar. Y el sombrero, otro verbo: 帽子をかぶる. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-08.mp4",
+  "orden": 8,
+  "item_id": "diferencias-08",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-14",
+  "hora": "14:00",
+  "pie": "¿もう o まだ? «Ya» y «todavía», dos palabras cortas que se confunden mucho.\n\nもう es «ya», algo que ya pasó:\nもう宿題(しゅくだい)をしました。 Ya hice la tarea.\n\nまだ es «todavía»; con negativo, «todavía no» (con 〜ていません):\nまだ宿題(しゅくだい)をしていません。 Todavía no he hecho la tarea.\n\nGuárdalo para repasar. Truco: a 「もう〜ましたか」 se contesta 「はい、もう〜ました」 o 「いいえ、まだです」. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-09.mp4",
+  "orden": 9,
+  "item_id": "diferencias-09",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-15",
+  "hora": "14:00",
+  "pie": "¿あげる o くれる? Los dos se traducen «dar», pero depende de hacia dónde va el regalo.\n\nあげる es dar de mí hacia otra persona:\n私(わたし)は妹(いもうと)に本(ほん)をあげました。 Le di un libro a mi hermana.\n\nくれる es cuando otra persona me da algo a mí:\n妹(いもうと)が私(わたし)に本(ほん)をくれました。 Mi hermana me dio un libro.\n\nGuárdalo para repasar. Lo mismo con los favores: てあげる y てくれる. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-10.mp4",
+  "orden": 10,
+  "item_id": "diferencias-10",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-16",
+  "hora": "14:00",
+  "pie": "¿聞く o 聞こえる? Los dos se traducen «oír», pero no es lo mismo.\n\n聞く es escuchar a propósito (va con を):\n毎朝(まいあさ)音楽(おんがく)を聞(き)きます。 Escucho música cada mañana.\n\n聞こえる es que un sonido te llega solo (va con が):\n外(そと)から鳥(とり)の声(こえ)が聞(き)こえます。 Desde afuera se oye cantar a los pájaros.\n\nGuárdalo para repasar. Ojo: 聞く también es «preguntar». Más vocabulario en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-11.mp4",
+  "orden": 11,
+  "item_id": "diferencias-11",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-17",
+  "hora": "14:00",
+  "pie": "¿開く o 開ける? Los dos se traducen «abrir», pero no son lo mismo.\n\n開く (あく) dice que algo se abre, sin decir quién (va con が):\nドアが開(あ)きました。 La puerta se abrió.\n\n開ける dice que alguien lo abre (va con を):\nドアを開(あ)けました。 Abrí la puerta.\n\nGuárdalo para repasar. Igual con 閉まる y 閉める (cerrar). Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-12.mp4",
+  "orden": 12,
+  "item_id": "diferencias-12",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-18",
+  "hora": "14:00",
+  "pie": "¿〜てから o 〜たあとで? Las dos se traducen «después de», pero no son iguales.\n\n〜てから subraya el orden: primero una cosa y luego la otra (con la forma て):\n手(て)を洗(あら)ってから食(た)べます。 Me lavo las manos y luego como.\n\n〜たあとで sólo dice que algo pasó después (con la forma た):\n映画(えいが)を見(み)たあとで寝(ね)ました。 Después de ver la película, me dormí.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-13.mp4",
+  "orden": 13,
+  "item_id": "diferencias-13",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-19",
+  "hora": "14:00",
+  "pie": "¿から o ので? Las dos se traducen «porque», pero no suenan igual.\n\nから da la razón de forma directa, más personal:\n暑(あつ)いから、窓(まど)を開(あ)けて。 Hace calor, abre la ventana.\n\nので da la razón con suavidad; es más cortés:\n頭(あたま)が痛(いた)いので、早(はや)く帰(かえ)ります。 Como me duele la cabeza, me voy temprano.\n\nGuárdalo para repasar. Con sustantivo: 雨だから, pero 雨なので. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-14.mp4",
+  "orden": 14,
+  "item_id": "diferencias-14",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-20",
+  "hora": "14:00",
+  "pie": "¿まで o までに? Sólo cambia una sílaba, pero cambia todo.\n\nまで es «hasta»: la acción sigue todo ese tiempo:\n五時(ごじ)まで待(ま)ちます。 Espero hasta las cinco.\n\nまでに es «antes de»: pasa una vez, como fecha límite:\n五時(ごじ)までに帰(かえ)ります。 Vuelvo antes de las cinco.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-15.mp4",
+  "orden": 15,
+  "item_id": "diferencias-15",
+  "nivel": "N5",
+  "tipo": "diferencias",
+  "fecha": "2026-12-21",
+  "hora": "14:00",
+  "pie": "¿寒い o 冷たい? Las dos se traducen «frío», pero no son lo mismo.\n\n寒い es el frío del aire (el clima, un cuarto):\n今朝(けさ)は寒(さむ)いですね。 Qué frío hace esta mañana.\n\n冷たい es algo frío al tocarlo (agua, bebidas, manos):\n冷(つめ)たい水(みず)をください。 Agua fría, por favor.\n\nGuárdalo para repasar. Es la misma idea que 暑い y 熱い. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest"
+ },
+ {
+  "archivo": "diferencias-16.mp4",
+  "orden": 16,
+  "item_id": "diferencias-16",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-22",
+  "hora": "14:00",
+  "pie": "¿〜ている o 〜てある? Las dos se traducen «está abierta», pero no cuentan lo mismo.\n\n〜ている (con verbo sin objeto) describe cómo está algo:\n窓(まど)が開(あ)いています。 La ventana está abierta.\n\n〜てある (con verbo con objeto) añade que alguien lo dejó así:\n窓(まど)が開(あ)けてあります。 Alguien dejó la ventana abierta.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-17.mp4",
+  "orden": 17,
+  "item_id": "diferencias-17",
+  "nivel": "N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-23",
+  "hora": "14:00",
+  "pie": "¿ことにする o ことになる? Las dos hablan de una decisión. La pregunta es quién decide.\n\nことにする es cuando lo decides tú:\n日本(にほん)へ行(い)くことにしました。 Decidí ir a Japón.\n\nことになる es cuando lo deciden otros, o así salieron las cosas; suena más modesto:\n日本(にほん)へ行(い)くことになりました。 Resulta que voy a ir a Japón.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N4 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "diferencias-18.mp4",
+  "orden": 18,
+  "item_id": "diferencias-18",
+  "nivel": "N5·N4",
+  "tipo": "diferencias",
+  "fecha": "2026-12-24",
+  "hora": "14:00",
+  "pie": "¿〜たい o 〜てほしい? Las dos son «querer», pero cambia quién lo hace.\n\n〜たい es querer hacer algo uno mismo:\n日本語(にほんご)を勉強(べんきょう)したいです。 Quiero estudiar japonés.\n\n〜てほしい es querer que lo haga otra persona (a quién, con に):\n母(はは)に来(き)てほしいです。 Quiero que venga mi mamá.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest"
+ },
+ {
+  "archivo": "kanji-01.mp4",
+  "orden": 1,
+  "item_id": "kanji-01",
+  "nivel": "N5",
+  "tipo": "kanji",
   "fecha": "2026-12-07",
   "hora": "20:00",
   "pie": "Kanji con historia: 木 (き, モク), árbol.\n\nEmpezó como el dibujo de un árbol, con las ramas arriba y las raíces abajo. Las dos rayas de abajo del kanji son esas raíces.\n\n木(き): árbol\n木曜日(もくようび): jueves\n\nY con más árboles: 林(はやし), arboleda; 森(もり), bosque.\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: el Shuowen Jiezi (説文解字) y Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-02.mp4",
+  "orden": 2,
+  "item_id": "kanji-02",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-08",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 山 (やま, サン), montaña.\n\nEs el dibujo de tres montañas, la del centro más alta. Con los siglos, los picos se volvieron rayas.\n\n山(やま): montaña\n登山(とざん): alpinismo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-03.mp4",
+  "orden": 3,
+  "item_id": "kanji-03",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-09",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 人 (ひと, ジン), persona.\n\nSe suele decir que son dos personas que se apoyan, pero el dibujo antiguo es una sola persona, de pie y vista de lado. Lo de las dos personas es una forma de recordarlo, no su origen.\n\n人(ひと): persona\n日本人(にほんじん): japonés, japonesa\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-04.mp4",
+  "orden": 4,
+  "item_id": "kanji-04",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-10",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 日 (ひ, ニチ), sol, día.\n\nEs el dibujo del sol. El punto de en medio no es una mancha: se puso para distinguirlo de otros signos. Con los siglos, el círculo se hizo rectángulo.\n\n日(ひ): sol, día\n毎日(まいにち): todos los días\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-05.mp4",
+  "orden": 5,
+  "item_id": "kanji-05",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-11",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 月 (つき, ゲツ), luna, mes.\n\nEs el dibujo de la luna, pero no llena: una luna creciente. Con los siglos se enderezó y se simplificó.\n\n月(つき): luna, mes\n月曜日(げつようび): lunes\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-06.mp4",
+  "orden": 6,
+  "item_id": "kanji-06",
+  "nivel": "N4",
+  "tipo": "kanji",
+  "fecha": "2026-12-12",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 目 (め, モク), ojo.\n\nEs el dibujo de un ojo. En las formas antiguas estaba acostado, como lo vemos; con el tiempo se escribió de pie, girado 90 grados.\n\n目(め): ojo\n目的(もくてき): objetivo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-07.mp4",
+  "orden": 7,
+  "item_id": "kanji-07",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-13",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 川 (かわ, セン), río.\n\nEs el dibujo de un río: a los lados, las orillas, y en medio, el agua que corre. Con los siglos las líneas se enderezaron.\n\n川(かわ): río\n天の川(あまのがわ): la Vía Láctea, «el río del cielo»\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-08.mp4",
+  "orden": 8,
+  "item_id": "kanji-08",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-14",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 雨 (あめ, ウ), lluvia.\n\nEs el dibujo de la lluvia: arriba, el cielo, y abajo, las gotas que caen. Los cuatro puntos del kanji son esas gotas.\n\n雨(あめ): lluvia\n大雨(おおあめ): aguacero\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-09.mp4",
+  "orden": 9,
+  "item_id": "kanji-09",
+  "nivel": "N4",
+  "tipo": "kanji",
+  "fecha": "2026-12-15",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 口 (くち, コウ), boca.\n\nEs el dibujo de una boca. Con los siglos se hizo cuadrado, y hoy aparece dentro de muchos otros kanji.\n\n口(くち): boca\n出口(でぐち): salida\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-10.mp4",
+  "orden": 10,
+  "item_id": "kanji-10",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-16",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 本 (もと, ホン), origen, libro.\n\nEs un árbol, 木, con una marca en la raíz: por eso significa origen, la base de algo. Hoy también es «libro».\n\n本(ほん): libro\n日本(にほん): Japón, «el origen del sol»\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-11.mp4",
+  "orden": 11,
+  "item_id": "kanji-11",
+  "nivel": "N4",
+  "tipo": "kanji",
+  "fecha": "2026-12-17",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 火 (ひ, カ), fuego.\n\nEs el dibujo del fuego: una llama grande en medio y dos más chicas a los lados.\n\n火(ひ): fuego\n火曜日(かようび): martes\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-12.mp4",
+  "orden": 12,
+  "item_id": "kanji-12",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-18",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 女 (おんな, ジョ), mujer.\n\nEs el dibujo de una mujer arrodillada, con las manos juntas al frente.\n\n女(おんな): mujer\n女性(じょせい): mujer (formal)\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-13.mp4",
+  "orden": 13,
+  "item_id": "kanji-13",
+  "nivel": "N4",
+  "tipo": "kanji",
+  "fecha": "2026-12-19",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 子 (こ, シ), niño.\n\nEs el dibujo de un bebé, con la cabeza grande y los brazos abiertos.\n\n子供(こども): niño, niña\n帽子(ぼうし): sombrero\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-14.mp4",
+  "orden": 14,
+  "item_id": "kanji-14",
+  "nivel": "N4",
+  "tipo": "kanji",
+  "fecha": "2026-12-20",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 田 (た, デン), arrozal.\n\nEs un campo visto desde arriba, con caminitos que se cruzan entre las parcelas. La cruz del kanji son esos caminos.\n\n田(た): arrozal\n田舎(いなか): el campo, el pueblo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-15.mp4",
+  "orden": 15,
+  "item_id": "kanji-15",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-21",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 男 (おとこ, ダン), hombre.\n\nSe suele contar que es arrozal (田) más fuerza (力). Pero lo de abajo no era fuerza: era una herramienta para labrar. El dibujo antiguo es un campo que se trabaja con ella.\n\n男(おとこ): hombre\n男性(だんせい): hombre (formal)\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-16.mp4",
+  "orden": 16,
+  "item_id": "kanji-16",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-22",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 休 (やすむ, キュウ), descansar.\n\nSe suele contar que es alguien descansando junto a un árbol. Pero en los textos más antiguos significaba «proteger»: un árbol que cubre a una persona. Hoy significa descansar.\n\n休み(やすみ): descanso, vacaciones\n休日(きゅうじつ): día de descanso\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-17.mp4",
+  "orden": 17,
+  "item_id": "kanji-17",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-23",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 車 (くるま, シャ), coche, rueda.\n\nEs un carro visto desde arriba: una rueda a cada lado y la caja en medio.\n\n車(くるま): coche\n電車(でんしゃ): tren\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
+ },
+ {
+  "archivo": "kanji-18.mp4",
+  "orden": 18,
+  "item_id": "kanji-18",
+  "nivel": "N5",
+  "tipo": "kanji",
+  "fecha": "2026-12-24",
+  "hora": "20:00",
+  "pie": "Kanji con historia: 東 (ひがし, トウ), este.\n\nSe suele contar que es el sol saliendo detrás de un árbol. Pero el dibujo antiguo es un saco atado por los dos lados; se usó para decir «este» porque sonaba parecido.\n\n東(ひがし): este\n東洋(とうよう): Oriente\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest"
  }
 ]

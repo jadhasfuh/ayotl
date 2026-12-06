@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos son «decidir»",
+   "linea2": "¿pero quién decide?",
+   "voz": "Las dos hablan de una decisión. La pregunta es: ¿quién decide?"
+  },
+  "a": {
+   "forma": "ことにする",
+   "forma_voz": "ことにする。",
+   "regla": "Lo decido yo",
+   "nota": "decisión propia",
+   "ej": "日本[にほん]へ<え> 行[い]く{ことに しました}。",
+   "es": "Decidí ir a Japón.",
+   "explica": "es cuando lo decides tú.",
+   "pie": "ことにする es cuando lo decides tú:"
+  },
+  "b": {
+   "forma": "ことになる",
+   "forma_voz": "ことになる。",
+   "regla": "Se decidió así",
+   "nota": "lo deciden otros",
+   "ej": "日本[にほん]へ<え> 行[い]く{ことに なりました}。",
+   "es": "Resulta que voy a ir a Japón.",
+   "explica": "es cuando lo deciden otros, o así salieron las cosas.",
+   "pie": "ことになる es cuando lo deciden otros, o así salieron las cosas; suena más modesto:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos hablan de una decisión. La pregunta es: ¿quién decide?"
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "にほんえいくことにしました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ことにする。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es cuando lo decides tú."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "にほんえいくことになりました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ことになる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es cuando lo deciden otros, o así salieron las cosas."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Lo decido yo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ことにする。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "se decidió así:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ことになる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿ことにする o ことになる? Las dos hablan de una decisión. La pregunta es quién decide.\n\nことにする es cuando lo decides tú:\n日本(にほん)へ行(い)くことにしました。 Decidí ir a Japón.\n\nことになる es cuando lo deciden otros, o así salieron las cosas; suena más modesto:\n日本(にほん)へ行(い)くことになりました。 Resulta que voy a ir a Japón.\n\nGuárdalo para repasar. Las fichas de las dos, con más ejemplos, en jlptest.org\n\n#JLPT #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-17.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-23",
+ "hora": "14:00",
+ "nivel": "N4",
+ "fuente_contenido": "jlptest, ficha ことになる, contraste con ことにする («decido yo / lo deciden otros»)"
+}

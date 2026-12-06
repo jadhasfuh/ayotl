@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "男",
+  "nivel": "N5",
+  "kun": "おとこ",
+  "on": "ダン・ナン",
+  "significado": "hombre",
+  "dibujo": "labrar",
+  "palabras": [
+   {
+    "id": 599,
+    "jp": "男[おとこ]",
+    "es": "hombre"
+   },
+   {
+    "id": 2909,
+    "jp": "男性[だんせい]",
+    "es": "hombre (formal)"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Se suele contar que es arrozal más fuerza.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero lo de abajo no era fuerza:",
+     "despues": 0.15,
+     "parte": "herramienta"
+    },
+    {
+     "texto": "era una herramienta para labrar la tierra.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Con los siglos quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa hombre, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "おとこ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee dan, como en la palabra formal:",
+     "despues": 0.25
+    },
+    {
+     "texto": "だんせい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 男 (おとこ, ダン), hombre.\n\nSe suele contar que es arrozal (田) más fuerza (力). Pero lo de abajo no era fuerza: era una herramienta para labrar. El dibujo antiguo es un campo que se trabaja con ella.\n\n男(おとこ): hombre\n男性(だんせい): hombre (formal)\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-15.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-21",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/男 (字源): 「象形。田を鍬で耕すさまを象る」; descarta el análisis 会意形声 («根拠のない憶測»)",
+  "ja.wiktionary.org/wiki/力 (字源): 「象形。土を掘る農具を象る」; descarta que sea un brazo"
+ ]
+}

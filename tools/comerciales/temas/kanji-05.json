@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "月",
+  "nivel": "N5",
+  "kun": "つき",
+  "on": "ゲツ・ガツ",
+  "significado": "luna, mes",
+  "dibujo": "luna",
+  "palabras": [
+   {
+    "id": 3064,
+    "jp": "月[つき]",
+    "es": "luna, mes"
+   },
+   {
+    "id": 102681,
+    "jp": "月曜日[げつようび]",
+    "es": "lunes"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es la luna,",
+     "despues": 0.2
+    },
+    {
+     "texto": "pero no la luna llena:",
+     "despues": 0.15
+    },
+    {
+     "texto": "una luna creciente.",
+     "despues": 0.4,
+     "parte": "luna"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa luna, o mes, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "つき。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee getsu, como en lunes:",
+     "despues": 0.25
+    },
+    {
+     "texto": "げつようび。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 月 (つき, ゲツ), luna, mes.\n\nEs el dibujo de la luna, pero no llena: una luna creciente. Con los siglos se enderezó y se simplificó.\n\n月(つき): luna, mes\n月曜日(げつようび): lunes\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-05.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-11",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/月 (字源): 「象形。「夕」と同様、三日月を象る」",
+  "ja.wikipedia.org/wiki/六書: 日 y 月 como ejemplos de 象形"
+ ]
+}

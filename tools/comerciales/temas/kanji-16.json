@@ -1,0 +1,103 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "休",
+  "nivel": "N5",
+  "kun": "やす(む)",
+  "on": "キュウ",
+  "significado": "descansar",
+  "dibujo": "sombra",
+  "palabras": [
+   {
+    "id": 4663,
+    "jp": "休[やす]み",
+    "es": "descanso"
+   },
+   {
+    "id": 910207,
+    "jp": "休日[きゅうじつ]",
+    "es": "día de descanso"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Se suele contar que es alguien descansando junto a un árbol.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero en los textos más antiguos significaba proteger:",
+     "despues": 0.15
+    },
+    {
+     "texto": "un árbol que cubre a una persona.",
+     "despues": 0.4,
+     "parte": "arbol"
+    },
+    {
+     "texto": "Hoy significa descansar, y se escribe así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Descanso, o vacaciones, se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "やすみ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee kyuu, como en día de descanso:",
+     "despues": 0.25
+    },
+    {
+     "texto": "きゅうじつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 休 (やすむ, キュウ), descansar.\n\nSe suele contar que es alguien descansando junto a un árbol. Pero en los textos más antiguos significaba «proteger»: un árbol que cubre a una persona. Hoy significa descansar.\n\n休み(やすみ): descanso, vacaciones\n休日(きゅうじつ): día de descanso\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-16.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-22",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/休 (字源): 「人を覆う樹木を象る」; la lectura de «una persona que descansa a la sombra de un árbol», antes la más común, hoy se da por equivocada: en el bronce no se usa como «descansar» y en el Shijing casi siempre es «proteger» (かばう)"
+ ]
+}

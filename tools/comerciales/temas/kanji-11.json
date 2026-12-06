@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "火",
+  "nivel": "N4",
+  "kun": "ひ",
+  "on": "カ",
+  "significado": "fuego",
+  "dibujo": "fuego",
+  "palabras": [
+   {
+    "id": 3866,
+    "jp": "火[ひ]",
+    "es": "fuego"
+   },
+   {
+    "id": 102673,
+    "jp": "火曜日[かようび]",
+    "es": "martes"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es fuego:",
+     "despues": 0.2
+    },
+    {
+     "texto": "una llama grande en medio,",
+     "despues": 0.15,
+     "parte": "llama"
+    },
+    {
+     "texto": "y dos más chicas a los lados.",
+     "despues": 0.4,
+     "parte": "lados"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa fuego, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ひ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee ka, como en martes:",
+     "despues": 0.25
+    },
+    {
+     "texto": "かようび。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 火 (ひ, カ), fuego.\n\nEs el dibujo del fuego: una llama grande en medio y dos más chicas a los lados.\n\n火(ひ): fuego\n火曜日(かようび): martes\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-11.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-17",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/火 (字源): 「象形。火の形を象る」"
+ ]
+}

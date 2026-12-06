@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "山",
+  "nivel": "N5",
+  "kun": "やま",
+  "on": "サン",
+  "significado": "montaña",
+  "dibujo": "montanas",
+  "palabras": [
+   {
+    "id": 4682,
+    "jp": "山[やま]",
+    "es": "montaña"
+   },
+   {
+    "id": 3357,
+    "jp": "登山[とざん]",
+    "es": "alpinismo"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo son tres montañas:",
+     "despues": 0.2
+    },
+    {
+     "texto": "la del centro, más alta,",
+     "despues": 0.15,
+     "parte": "centro"
+    },
+    {
+     "texto": "y una a cada lado.",
+     "despues": 0.4,
+     "parte": "lados"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa montaña, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "やま。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee san, o zan, como en alpinismo:",
+     "despues": 0.25
+    },
+    {
+     "texto": "とざん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 山 (やま, サン), montaña.\n\nEs el dibujo de tres montañas, la del centro más alta. Con los siglos, los picos se volvieron rayas.\n\n山(やま): montaña\n登山(とざん): alpinismo\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-02.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-08",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/山 (字源): 「象形。山岳の形を象る」"
+ ]
+}

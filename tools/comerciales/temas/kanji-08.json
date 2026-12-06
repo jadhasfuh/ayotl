@@ -1,0 +1,104 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "雨",
+  "nivel": "N5",
+  "kun": "あめ",
+  "on": "ウ",
+  "significado": "lluvia",
+  "dibujo": "lluvia",
+  "palabras": [
+   {
+    "id": 123,
+    "jp": "雨[あめ]",
+    "es": "lluvia"
+   },
+   {
+    "id": 910336,
+    "jp": "大雨[おおあめ]",
+    "es": "aguacero"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es la lluvia:",
+     "despues": 0.2
+    },
+    {
+     "texto": "arriba, el cielo,",
+     "despues": 0.15,
+     "parte": "cielo"
+    },
+    {
+     "texto": "y abajo, las gotas que caen.",
+     "despues": 0.4,
+     "parte": "gotas"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa lluvia, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "あめ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y con grande delante, aguacero:",
+     "despues": 0.25
+    },
+    {
+     "texto": "おおあめ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 雨 (あめ, ウ), lluvia.\n\nEs el dibujo de la lluvia: arriba, el cielo, y abajo, las gotas que caen. Los cuatro puntos del kanji son esas gotas.\n\n雨(あめ): lluvia\n大雨(おおあめ): aguacero\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-08.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-14",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/雨 (字源): 「象形。空から雨の降る形」"
+ ]
+}

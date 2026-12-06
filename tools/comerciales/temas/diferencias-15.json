@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Las dos son «frío»",
+   "linea2": "pero no son lo mismo",
+   "voz": "Las dos se traducen «frío», pero no son lo mismo."
+  },
+  "a": {
+   "forma": "寒い",
+   "forma_voz": "さむい。",
+   "regla": "Frío del aire",
+   "nota": "el clima, un cuarto",
+   "ej": "今朝[けさ]は<わ> {寒[さむ]い}ですね。",
+   "es": "Qué frío hace esta mañana.",
+   "explica": "es el frío del aire: el clima, un cuarto.",
+   "pie": "寒い es el frío del aire (el clima, un cuarto):"
+  },
+  "b": {
+   "forma": "冷たい",
+   "forma_voz": "つめたい。",
+   "regla": "Frío al tocarlo",
+   "nota": "agua, bebidas, manos",
+   "ej": "{冷[つめ]たい} 水[みず]を ください。",
+   "es": "Agua fría, por favor.",
+   "explica": "es algo frío al tocarlo: el agua, una bebida.",
+   "pie": "冷たい es algo frío al tocarlo (agua, bebidas, manos):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «frío», pero no son lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "けさわさむいですね。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "さむい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es el frío del aire: el clima, un cuarto."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "つめたいみずをください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "つめたい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es algo frío al tocarlo: el agua, una bebida."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "El aire:",
+     "despues": 0.15
+    },
+    {
+     "texto": "さむい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "lo que tocas:",
+     "despues": 0.15
+    },
+    {
+     "texto": "つめたい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿寒い o 冷たい? Las dos se traducen «frío», pero no son lo mismo.\n\n寒い es el frío del aire (el clima, un cuarto):\n今朝(けさ)は寒(さむ)いですね。 Qué frío hace esta mañana.\n\n冷たい es algo frío al tocarlo (agua, bebidas, manos):\n冷(つめ)たい水(みず)をください。 Agua fría, por favor.\n\nGuárdalo para repasar. Es la misma idea que 暑い y 熱い. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-15.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-21",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 寒い (1817) y 冷たい (3123), los dos N5"
+}
