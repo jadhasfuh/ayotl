@@ -1,0 +1,260 @@
+{
+ "_nota": "Quinta anécdota de TI, para el jueves 31-dic-2026: Kodak y la cámara digital de 1975 (Steven Sasson). Hecha por un agente el 6-dic (Adrián, de viaje del 7 al 17-dic). Cada dato está en dos fuentes o más. No se dice el año exacto del encargo (IEEE Spectrum da a entender 1974; Digital Camera World, principios de 1975) ni el día de la primera foto (9 o 12 de diciembre): sólo «diciembre de 1975». El peso se dice redondo («casi cuatro kilos», «about eight pounds»: 3.6 kg u 8 libras en casi todas; TechRadar, 8.5). No se dice cuánto tardaba en verse en la tele (NBC: otros 23 s; Business Insider: 30). Lo de Joy Marshall va sin comillas (needs work / it needs work / you need work, según la fuente). La reacción de la dirección tampoco va entre comillas: «that's cute — but don't tell anyone about it» es lo que Sasson recordó en The New York Times en 2008 (lo repite Business Insider en 2015), así que se cuenta como recuerdo suyo, «según Sasson… algo así». No se dice que Kodak ganara miles de millones con la patente (sólo Business Insider) ni cuándo venció (Business Insider dice 2007; Google Patents, 1997). No se dice el año de la medalla de Obama (clase 2009, entregada en noviembre de 2010).",
+ "juego": "Kodak y la cámara digital de 1975",
+ "clave": "anecdota-kodak",
+ "app": "anecdotas",
+ "acento": "#5ec8b0",
+ "hechos": [
+  "Steven Sasson, ingeniero joven de Kodak (24 o 25 años según la fuente: se dice «joven»), recibió de su jefe, Gareth Lloyd, un sensor CCD nuevo de Fairchild para ver qué se podía hacer con él (IEEE Spectrum, «His boss suggested that he try using the 100-by-100-pixel CCD»; Digital Camera World, «asked to see what he could do with it»; Wikipedia de Sasson y de Kodak; NBC News).",
+  "Armó la cámara con piezas de otros aparatos; la lente y el mecanismo de exposición salieron de una cámara de cine de Kodak (IEEE Spectrum: de una Kodak XL55; Business Insider: «a Super-8 movie camera»; NBC: el convertidor analógico-digital, de piezas de Motorola).",
+  "Era del tamaño de una tostadora, pesaba 3.6 kg (8 libras) y funcionaba con 16 pilas AA (IEEE Spectrum, dos artículos; Digital Camera World; Wikipedia de Sasson; NBC News: «8-pound, toaster-size»; Sasson en The New York Times, 2008: «big as a toaster»).",
+  "Las fotos eran en blanco y negro, de 100 por 100 píxeles (0.01 megapíxeles) (Wikipedia de Sasson y de Kodak, IEEE Spectrum, Digital Camera World, NBC News).",
+  "Cada foto se grababa en un casete y tardaba 23 segundos; para verla, otro aparato la leía y la mandaba a una tele (IEEE Spectrum: «23 seconds to record it to the tape», «displayed on a TV screen»; NBC News: «23 seconds to record onto the cassette… onto a television»; Digital Camera World; Wikipedia de Sasson; Business Insider).",
+  "En diciembre de 1975 le tomó la primera foto de una persona a Joy Marshall, técnica del laboratorio: se veía su pelo, pero la cara salía como estática; ella dijo que le faltaba trabajo (IEEE Spectrum, «Needs work»; Digital Camera World, «It needs work»; NBC News, «You need work»).",
+  "A la dirección no le entusiasmó: no le veían mercado y no creían que alguien quisiera ver sus fotos en una tele (Wikipedia de Kodak, «unenthused»; IEEE Spectrum, «didn't see a market for it»; Digital Camera World, «less than impressed»; Business Insider y ETHW: ver fotos en la tele).",
+  "Era fotografía sin película en una empresa que vivía de vender película (Sasson en The New York Times, 2008: «it was filmless photography»; Digital Camera World: su presentación se llamaba «Filmless Photography»; Business Insider: el mercadeo temía comerse las ventas de película).",
+  "Sasson recuerda la reacción como «that's cute — but don't tell anyone about it» (The New York Times, 2 de mayo de 2008, Claudia H. Deutsch, reimpreso en The Bend Bulletin; Business Insider, 2015, citándolo). Es un recuerdo suyo, no una cita textual de la dirección: va sin comillas y con «según Sasson… algo así».",
+  "Kodak obtuvo la patente US 4,131,919, «Electronic still camera», de Lloyd y Sasson, el 26 de diciembre de 1978 (Google Patents; IEEE Spectrum; Wikipedia de Sasson); nunca se fabricó para vender (IEEE Spectrum: «never put into production»; Business Insider: «never saw the light of day»).",
+  "Kodak sí vendió cámaras digitales después (Wikipedia de Kodak: EasyShare; AP, 9-feb-2012: deja de hacerlas).",
+  "El 19 de enero de 2012 Kodak se acogió al capítulo 11 de la ley de quiebras de los Estados Unidos (Wikipedia de Kodak, Bloomberg, AP).",
+  "El 9 de febrero de 2012 anunció que dejaba de hacer cámaras digitales, cámaras de vídeo de bolsillo y marcos digitales (AP en ABC7; Wikipedia de Kodak).",
+  "El 19 de diciembre de 2012 vendió unas 1 100 patentes de imagen digital por unos 525 millones de dólares a Intellectual Ventures y a un grupo de licenciatarios, entre ellos Apple, Google, Samsung, Microsoft y Facebook (TechCrunch, con la lista del juzgado; IEEE Spectrum; MacRumors)."
+ ],
+ "fuentes": [
+  "https://spectrum.ieee.org/first-digital-camera-history",
+  "https://spectrum.ieee.org/how-the-digital-camera-transformed-our-concept-of-history",
+  "https://www.nbcnews.com/id/wbna9261340",
+  "https://www.digitalcameraworld.com/cameras/digital-cameras/kodak-didnt-want-you-to-see-this-and-kept-this-revolutionary-camera-secret-for-25-years",
+  "https://en.wikipedia.org/wiki/Steven_Sasson",
+  "https://en.wikipedia.org/wiki/Kodak",
+  "https://bendbulletin.com/2008/05/04/at-kodak-some-old-things-are-new-again",
+  "https://finance.yahoo.com/news/man-invented-digital-camera-1975-210632789.html",
+  "https://ethw.org/The_Kodak_Camera",
+  "https://patents.google.com/patent/US4131919A/en",
+  "https://abc7news.com/archive/8537277/",
+  "https://www.bloomberg.com/news/2012-01-19/kodak-photography-pioneer-files-for-bankruptcy-protection-1-.html",
+  "https://techcrunch.com/2012/12/19/kodak-to-sell-digital-imaging-patent-portfolio-for-525m/",
+  "https://spectrum.ieee.org/kodaks-digital-imaging-patents-sold-for-525-million"
+ ],
+ "escenas": [
+  {
+   "imagen": "1-encargo.png",
+   "cara": "normal",
+   "es": {
+    "texto": "KODAK, 1975",
+    "frases": [
+     {
+      "dice": "1975: Kodak es el gigante de la película. Un ingeniero joven, Steven Sasson, recibe un encargo.",
+      "voz": "Mil novecientos setenta y cinco: Kódak es el gigante de la película. Un ingeniero joven, Stíven Sásson, recibe un encargo."
+     },
+     {
+      "dice": "Su jefe le da un sensor nuevo, un CCD de Fairchild, a ver qué hace con él.",
+      "voz": "Su jefe le da un sensor nuevo, un ce ce de, de Férchaild, a ver qué hace con él."
+     }
+    ]
+   },
+   "en": {
+    "texto": "KODAK, 1975",
+    "frases": [
+     "1975: Kodak is the giant of photographic film. A young engineer, Steven Sasson, gets an assignment.",
+     "His boss hands him a new sensor, a Fairchild CCD, to see what he can do with it."
+    ]
+   }
+  },
+  {
+   "imagen": "2-tostadora.png",
+   "cara": "sorpresa",
+   "es": {
+    "texto": "TAMAÑO TOSTADORA",
+    "frases": [
+     {
+      "dice": "Con piezas sueltas arma una cámara del tamaño de una tostadora: casi cuatro kilos y 16 pilas AA.",
+      "voz": "Con piezas sueltas arma una cámara del tamaño de una tostadora: casi cuatro kilos y dieciséis pilas doble A."
+     }
+    ]
+   },
+   "en": {
+    "texto": "TOASTER-SIZED",
+    "frases": [
+     "Out of spare parts, he builds a camera the size of a toaster: about eight pounds, with 16 AA batteries."
+    ]
+   }
+  },
+  {
+   "imagen": "3-pixeles.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "100 X 100",
+    "frases": [
+     {
+      "dice": "¿Y la foto? En blanco y negro y de 100 por 100 píxeles: un centésimo de megapíxel.",
+      "voz": "¿Y la foto? En blanco y negro y de cien por cien píxeles: un centésimo de megapíxel."
+     },
+     {
+      "dice": "Grabarla en un casete tardaba 23 segundos, y para verla había que pasarla a una tele.",
+      "voz": "Grabarla en un casete tardaba veintitrés segundos, y para verla había que pasarla a una tele."
+     }
+    ]
+   },
+   "en": {
+    "texto": "100 X 100",
+    "frases": [
+     "The photo? Black and white, 100 by 100 pixels: one hundredth of a megapixel.",
+     "Recording it on a cassette took 23 seconds, and to see it you had to play it on a TV."
+    ]
+   }
+  },
+  {
+   "imagen": "4-primera.png",
+   "cara": "guino",
+   "es": {
+    "texto": "DICIEMBRE DE 1975",
+    "frases": [
+     {
+      "dice": "En diciembre de ese año toma la primera foto de una persona: Joy Marshall, técnica del laboratorio.",
+      "voz": "En diciembre de ese año toma la primera foto de una persona: Yói Márshal, técnica del laboratorio."
+     },
+     "En la tele sale su pelo… y la cara, pura estática. Ella dice que a esa foto le falta trabajo."
+    ]
+   },
+   "en": {
+    "texto": "DECEMBER 1975",
+    "frases": [
+     "In December 1975, he takes the first photo of a person: Joy Marshall, a lab technician.",
+     "On the TV you can see her hair… but her face is pure static. She tells him it needs work."
+    ]
+   }
+  },
+  {
+   "imagen": "5-jefes.png",
+   "cara": "pensando",
+   "es": {
+    "texto": "¿Y LOS JEFES?",
+    "frases": [
+     {
+      "dice": "A los jefes no les entusiasmó: ¿quién querría ver sus fotos en una tele? Y Kodak vivía de la película.",
+      "voz": "A los jefes no les entusiasmó: ¿quién querría ver sus fotos en una tele? Y Kódak vivía de la película."
+     },
+     {
+      "dice": "Según Sasson, la reacción fue algo así: qué bonita, pero no se lo cuentes a nadie.",
+      "voz": "Según Sásson, la reacción fue algo así: qué bonita, pero no se lo cuentes a nadie."
+     }
+    ]
+   },
+   "en": {
+    "texto": "AND THE BOSSES?",
+    "frases": [
+     "The bosses weren't excited. Who would want to look at their photos on a TV? And Kodak lived off film.",
+     "Sasson recalls the reaction as something like: that's cute, but don't tell anyone about it."
+    ]
+   }
+  },
+  {
+   "imagen": "6-patente.png",
+   "cara": "normal",
+   "es": {
+    "texto": "LA PATENTE",
+    "frases": [
+     {
+      "dice": "Kodak patentó la cámara en 1978… pero nunca la puso a la venta.",
+      "voz": "Kódak patentó la cámara en mil novecientos setenta y ocho… pero nunca la puso a la venta."
+     }
+    ]
+   },
+   "en": {
+    "texto": "THE PATENT",
+    "frases": [
+     "Kodak patented the camera in 1978… but never put it on sale."
+    ]
+   }
+  },
+  {
+   "imagen": "7-quiebra.png",
+   "cara": "triste",
+   "es": {
+    "texto": "ENERO DE 2012",
+    "frases": [
+     {
+      "dice": "Luego sí hizo cámaras digitales, pero la película se hundió y, en enero de 2012, se declaró en quiebra.",
+      "voz": "Luego sí hizo cámaras digitales, pero la película se hundió y, en enero de dos mil doce, se declaró en quiebra."
+     },
+     {
+      "dice": "Y ese año vendió sus patentes de imagen digital a un grupo con Apple, Google y Samsung.",
+      "voz": "Y ese año vendió sus patentes de imagen digital a un grupo con Ápol, Gúgol y Sámsung."
+     }
+    ]
+   },
+   "en": {
+    "texto": "JANUARY 2012",
+    "frases": [
+     "It did sell digital cameras later, but film sales collapsed, and in January 2012 it filed for bankruptcy.",
+     "And that year it sold its digital imaging patents to a group that included Apple, Google and Samsung."
+    ]
+   }
+  }
+ ],
+ "pregunta": {
+  "imagen": "8-pregunta.png",
+  "cara": "feliz",
+  "es": {
+   "texto": "¿Y TÚ?",
+   "frases": [
+    "¿Cuál fue tu primera cámara digital? Cuéntame en los comentarios."
+   ]
+  },
+  "en": {
+   "texto": "HOW ABOUT YOU?",
+   "frases": [
+    "What was your first digital camera? Tell me in the comments."
+   ]
+  }
+ },
+ "cierre": {
+  "es": {
+   "voz": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en Daily Challenge punto click.",
+   "dice": "Y si te gustan los juegos retro, hay uno distinto cada día, gratis, en dailychallenge.click"
+  },
+  "en": {
+   "voz": "And if you like retro games, there's a different one every day, free, at Daily Challenge dot click.",
+   "dice": "And if you like retro games, there's a different one every day, free, at dailychallenge.click"
+  }
+ },
+ "youtube": {
+  "es": {
+   "titulo": "ANÉCDOTAS DE TI: Kodak inventó la cámara digital en 1975… y la guardó #shorts",
+   "descripcion": "En 1975, Steven Sasson, un ingeniero joven de Kodak, armó con un sensor CCD de Fairchild una cámara del tamaño de una tostadora: fotos en blanco y negro de 100 por 100 píxeles, 23 segundos para grabar cada una en un casete y una tele para verlas. A los jefes no les entusiasmó: era fotografía sin película, y Kodak vivía de vender película. La patentó en 1978, nunca la puso a la venta y, en enero de 2012, Kodak se declaró en quiebra. LeIA te cuenta cómo pasó.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: IEEE Spectrum, NBC News, Digital Camera World, The New York Times, Business Insider, la patente US 4,131,919, AP, TechCrunch y Wikipedia en inglés.",
+   "etiquetas": [
+    "Kodak",
+    "historia de Kodak",
+    "Steven Sasson",
+    "primera cámara digital",
+    "cámara digital",
+    "CCD",
+    "fotografía",
+    "historia de la tecnología",
+    "anécdotas",
+    "tecnología",
+    "LeIA"
+   ],
+   "cierre": "#Kodak #HistoriaDeLaTecnología #Fotografía"
+  },
+  "en": {
+   "titulo": "TECH TALES: Kodak invented the digital camera in 1975… and shelved it #shorts",
+   "descripcion": "In 1975, Steven Sasson, a young Kodak engineer, used a Fairchild CCD sensor to build a camera the size of a toaster: black-and-white photos of 100 by 100 pixels, 23 seconds to record each one on a cassette, and a TV to look at them. The bosses weren't excited: it was photography without film, and Kodak lived off selling film. Kodak patented it in 1978, never put it on sale and, in January 2012, filed for bankruptcy. LeIA tells you how it happened.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: IEEE Spectrum, NBC News, Digital Camera World, The New York Times, Business Insider, US patent 4,131,919, AP, TechCrunch and English Wikipedia.",
+   "etiquetas": [
+    "Kodak",
+    "Kodak history",
+    "Steven Sasson",
+    "first digital camera",
+    "digital camera",
+    "CCD",
+    "photography",
+    "tech history",
+    "tech stories",
+    "technology",
+    "LeIA"
+   ],
+   "cierre": "#Kodak #TechHistory #Photography"
+  }
+ }
+}
