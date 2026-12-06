@@ -4863,5 +4863,54 @@
   "idioma": "ja",
   "id": "kfIOwT7G3ew",
   "en_tiktok": "2026-12-08T19:40:00-06:00"
+ },
+ {
+  "clave": "anecdota-kodak",
+  "app": "anecdotas",
+  "video": "salida/anecdota-kodak.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-31T13:00:00-06:00",
+  "titulo": "ANÉCDOTAS DE TI: Kodak inventó la cámara digital en 1975… y la guardó #shorts",
+  "descripcion": "En 1975, Steven Sasson, un ingeniero joven de Kodak, armó con un sensor CCD de Fairchild una cámara del tamaño de una tostadora: fotos en blanco y negro de 100 por 100 píxeles, 23 segundos para grabar cada una en un casete y una tele para verlas. A los jefes no les entusiasmó: era fotografía sin película, y Kodak vivía de vender película. La patentó en 1978, nunca la puso a la venta y, en enero de 2012, Kodak se declaró en quiebra. LeIA te cuenta cómo pasó.\n\nLos dibujos son nuestros.\n\nAnécdotas de TI: historias reales de empresas viejas de tecnología, contadas por LeIA, la presentadora de los juegos de Ayotl.\n\nFuentes: IEEE Spectrum, NBC News, Digital Camera World, The New York Times, Business Insider, la patente US 4,131,919, AP, TechCrunch y Wikipedia en inglés.",
+  "etiquetas": [
+   "Kodak",
+   "historia de Kodak",
+   "Steven Sasson",
+   "primera cámara digital",
+   "cámara digital",
+   "CCD",
+   "fotografía",
+   "historia de la tecnología",
+   "anécdotas",
+   "tecnología",
+   "LeIA"
+  ],
+  "cierre": "#Kodak #HistoriaDeLaTecnología #Fotografía",
+  "id": "SIXdYQj9S9c"
+ },
+ {
+  "clave": "anecdota-kodak-en",
+  "app": "anecdotas",
+  "video": "salida/anecdota-kodak-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-31T13:20:00-06:00",
+  "titulo": "TECH TALES: Kodak invented the digital camera in 1975… and shelved it #shorts",
+  "descripcion": "In 1975, Steven Sasson, a young Kodak engineer, used a Fairchild CCD sensor to build a camera the size of a toaster: black-and-white photos of 100 by 100 pixels, 23 seconds to record each one on a cassette, and a TV to look at them. The bosses weren't excited: it was photography without film, and Kodak lived off selling film. Kodak patented it in 1978, never put it on sale and, in January 2012, filed for bankruptcy. LeIA tells you how it happened.\n\nThe drawings are ours.\n\nTech tales: true stories about old tech companies, told by LeIA, the host of Ayotl's games.\n\nSources: IEEE Spectrum, NBC News, Digital Camera World, The New York Times, Business Insider, US patent 4,131,919, AP, TechCrunch and English Wikipedia.",
+  "etiquetas": [
+   "Kodak",
+   "Kodak history",
+   "Steven Sasson",
+   "first digital camera",
+   "digital camera",
+   "CCD",
+   "photography",
+   "tech history",
+   "tech stories",
+   "technology",
+   "LeIA"
+  ],
+  "cierre": "#Kodak #TechHistory #Photography",
+  "idioma": "en",
+  "id": "U7VgcsZ6ZBw"
  }
 ]
