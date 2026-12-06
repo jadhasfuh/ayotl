@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.expanduser('~/Documents/code challenge'))
 PLAN = os.path.join(AQUI, 'youtube.json')
 
 APPS = {
-    'dc': {'nombre': 'Daily Challenge', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': None},
+    'dc': {'nombre': 'Daily Challenge', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': 'click.dailychallenge.app'},   # iOS a la venta desde el 5-dic-2026
     'warzone': {'nombre': 'War Zone', 'web': 'https://dailychallenge.click/warzone', 'juega': 'juega', 'play': 'dev.ayotl.warzone', 'ios': 'dev.ayotl.warzone'},
     'kazan': {'nombre': 'Kazan', 'web': 'https://kazan.dailychallenge.click', 'juega': 'juega', 'play': 'dev.ayotl.kazan', 'ios': 'dev.ayotl.kazan'},
     'zanei': {'nombre': 'ZANEI', 'web': 'https://dailychallenge.click/zanei', 'juega': 'juega', 'play': 'dev.ayotl.zanei', 'ios': 'dev.ayotl.zanei'},
@@ -45,10 +45,10 @@ APPS = {
                'prefijos': ['CODING ']},
     # «¿Lo conoces?» (16-nov-2026): la trama de un juego retro poco conocido, contada por LeIA; una sola lista, y los
     # enlaces de Daily Challenge (es a quien le gustan los juegos retro). `prefijos`: cómo empieza el título en en/ja
-    'loconoces': {'nombre': '¿Lo conoces?', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': None,
+    'loconoces': {'nombre': '¿Lo conoces?', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': 'click.dailychallenge.app',
                   'prefijos': ['¿LO CONOCES?:', 'DO YOU KNOW IT?:', '知ってる？:']},
     # «Anécdotas de TI» (24-nov-2026): historias reales de empresas viejas de tecnología, los jueves; es y en, una sola lista
-    'anecdotas': {'nombre': 'Anécdotas de TI', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': None,
+    'anecdotas': {'nombre': 'Anécdotas de TI', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': 'click.dailychallenge.app',
                   'prefijos': ['ANÉCDOTAS DE TI:', 'TECH TALES:']},
 }
 # los textos fijos de la descripción por idioma del vídeo (`idioma` en la entrada; sin él, español)
