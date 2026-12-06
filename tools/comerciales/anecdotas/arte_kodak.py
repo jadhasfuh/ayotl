@@ -8,7 +8,7 @@ dibujos son años, «100x100» y «23 s», para que sirvan en los dos idiomas.
 
   "/Users/jadhasfuh/Documents/code challenge/.venv/bin/python" tools/comerciales/anecdotas/arte_kodak.py
 """
-import os, random, sys
+import math, os, random, sys
 from PIL import Image, ImageDraw
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -158,12 +158,10 @@ def cronometro(d, cx, cy, r=13):
     d.line([(cx + r - 3, cy - r + 1), (cx + r, cy - r - 2)], fill=PLATA, width=2)
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=PLATA); d.ellipse([cx - r + 2, cy - r + 2, cx + r - 2, cy + r - 2], fill=CREMA)
     for a in range(12):
-        import math
         t = a * math.pi / 6
         d.point((round(cx + (r - 4) * math.sin(t)), round(cy - (r - 4) * math.cos(t))), fill=GRIS)
-    # 23 s de 60: la manecilla un poco antes de las ocho del reloj (138°) y la tajada recorrida
+    # 23 s de 60: la manecilla a 138° (entre el 4 y el 5 de un reloj) y la tajada recorrida
     d.pieslice([cx - r + 3, cy - r + 3, cx + r - 3, cy + r - 3], -90, -90 + 138, fill=(240, 190, 120))
-    import math
     t = math.radians(138)
     d.line([(cx, cy), (round(cx + (r - 3) * math.sin(t)), round(cy - (r - 3) * math.cos(t)))], fill=ROJO, width=1)
     d.point((cx, cy), fill=NEGRO)
@@ -193,7 +191,7 @@ def escena_encargo():
     d.rectangle([106, 96, 146, 99], fill=(150, 150, 160)); d.rectangle([108, 99, 110, 128], fill=(110, 110, 120)); d.rectangle([142, 99, 144, 128], fill=(110, 110, 120))
     d.rectangle([110, 70, 144, 96], fill=(180, 176, 160), outline=(120, 116, 104))
     d.rectangle([113, 73, 133, 92], fill=VERDE_OSC)
-    pts = [(113 + i, 82 + round(5 * __import__('math').sin(i / 2.2))) for i in range(21)]
+    pts = [(113 + i, 82 + round(5 * math.sin(i / 2.2))) for i in range(21)]
     d.line(pts, fill=VERDE)
     for i in range(3):
         d.ellipse([136, 74 + 7 * i, 141, 79 + 7 * i], fill=(60, 60, 66))
