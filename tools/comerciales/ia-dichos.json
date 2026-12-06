@@ -50,7 +50,10 @@
   "Yo también crezco con cada bocado, pero lo mío es comer datos.",
   "En {juego}, la luciérnaga sí que se luce.",
   "¿Por qué la luciérnaga de {juego} saca puros dieces? Porque es muy brillante.",
-  "Yo, como las luciérnagas, también tengo mis momentos de lucidez."
+  "Yo, como las luciérnagas, también tengo mis momentos de lucidez.",
+  "¿Por qué las burbujas de {juego} son tan buenas en matemáticas? Porque siempre se dividen.",
+  "¿Qué toma una IA en las mañanas? Té-rabytes.",
+  "Yo también me parto en dos, como esas burbujas: una mitad cuenta chistes y la otra se ríe de ellos."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -103,7 +106,10 @@
   "What did the snake in {juego} say to its tail? Quit following me!",
   "Firefly jokes? I glow for it.",
   "Why did the firefly in {juego} get good grades? It was very bright.",
-  "Why did the AI explore the cave? It wanted to get deeper into deep learning."
+  "Why did the AI explore the cave? It wanted to get deeper into deep learning.",
+  "Why are the bubbles in {juego} so good at math? They're always splitting up.",
+  "Bubble jokes? I'm just popping in.",
+  "Why did the AI start blowing bubbles? It wanted to try a new pop-up window."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -153,6 +159,9 @@
   "わたしのバイトは、データをかじることです！",
   "洞窟で、どうくつろぐ？",
   "{juego}のホタルを見ると、ほっとします！ホタルだけに！",
-  "人工知能のわたしも、ホタルに負けず、ピカッとひらめきます！"
+  "人工知能のわたしも、ホタルに負けず、ピカッとひらめきます！",
+  "{juego}の泡が割れて、あわてました！",
+  "風船を割ったら、ふうっとひと息です！",
+  "パソコンのマウスは、まうすぐ動きます！"
  ]
 }
