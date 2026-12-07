@@ -4915,5 +4915,60 @@
   "cierre": "#Kodak #TechHistory #Photography",
   "idioma": "en",
   "id": "U7VgcsZ6ZBw"
+ },
+ {
+  "clave": "mejor-2026-12-06",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-06.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-08T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 6 de diciembre: 300 puntos en RANITA 🕹️ #shorts",
+  "descripcion": "El mejor del 6 de diciembre en Daily Challenge fue ADRIAN, con 300 puntos en RANITA. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "RANITA"
+  ],
+  "id": "zp7VRrH0vDY"
+ },
+ {
+  "clave": "mejor-2026-12-06-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-06-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-08T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 6: 300 points in RANITA 🕹️ #shorts",
+  "descripcion": "The best run of December 6 on Daily Challenge was by ADRIAN, with 300 points in RANITA. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "RANITA"
+  ],
+  "idioma": "en",
+  "id": "sxDyE0_vNx4"
+ },
+ {
+  "clave": "mejor-2026-12-06-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-06-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-08T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月6日のベスト、RANITAで300点 🕹️ #shorts",
+  "descripcion": "12月6日のDaily Challengeでいちばんだったのは、RANITAで300点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "ラニータ"
+  ],
+  "idioma": "ja",
+  "id": "sCt0MYDNqDA"
  }
 ]
