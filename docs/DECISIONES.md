@@ -414,3 +414,18 @@ página». Va en `/aprende/<curso>/codigo/<parte>` (`/en/learn/…`), enlazado d
   El programa sólo lee el teclado; la cruceta de pantalla le manda esas teclas.
 - El vídeo aparece solo en la página a la hora en que deja de ser privado, como
   en las lecciones.
+
+## 2026-12-06 — Cuatro notas, del 23-nov al 6-dic
+
+Las notas llevaban desde el 16-nov sin entradas (Adrián: «veo notas en ayotl hasta el 16 de noviembre, agrega
+algunas»). Van cuatro, en `src/lib/notas-6-dic.ts`:
+
+- **La fuga que reinició la Mac** (23-nov, `ayotl`): los ffmpeg de comercial.py que nadie cerraba y la regla de «un
+  idioma a la vez» que tapaba la causa.
+- **La mudanza en la que casi sólo cambió una dirección** (2-dic, `ayotl`): la llave publicable conservada, la
+  `storageKey` fija, los crons que siguen al dominio, y War Zone como la excepción. Sin proveedor, IP, dinero,
+  seguridad ni cuentas de usuarios.
+- **El permiso de ubicación de una función escondida** (3-dic, `warzone`): el plugin del Bluetooth y
+  `tools:node="remove"`.
+- **Las palabras de las noticias que no enseñaban nada** (6-dic, `jlptest`): 660 sin ficha, 482 fichas nuevas, 28
+  variantes y la trampa de 反り/そり. No dice quién escribe las noticias ni las glosas.
