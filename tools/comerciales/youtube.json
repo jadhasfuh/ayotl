@@ -4975,5 +4975,63 @@
   "idioma": "ja",
   "id": "sCt0MYDNqDA",
   "en_tiktok": "2026-12-09T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-07",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-07.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-09T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 7 de diciembre: 4,128 puntos en CANICA 🕹️",
+  "descripcion": "El mejor del 7 de diciembre en Daily Challenge fue CROMO COBRA #2, con 4,128 puntos en CANICA. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "CANICA"
+  ],
+  "miniatura": "salida/mejor-2026-12-07.jpg",
+  "id": "qviGj5p2juY"
+ },
+ {
+  "clave": "mejor-2026-12-07-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-07-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-09T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 7: 4,128 points in CANICA 🕹️",
+  "descripcion": "The best run of December 7 on Daily Challenge was by CROMO COBRA #2, with 4,128 points in CANICA. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "CANICA"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-07-en.jpg",
+  "id": "fzH9xT7BV4k"
+ },
+ {
+  "clave": "mejor-2026-12-07-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-07-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-09T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月7日のベスト、CANICAで4,128点 🕹️",
+  "descripcion": "12月7日のDaily Challengeでいちばんだったのは、CANICAで4,128点のCROMO COBRA #2さん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "カニカ"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-07-ja.jpg",
+  "id": "sjIXVwiL4Vk"
  }
 ]
