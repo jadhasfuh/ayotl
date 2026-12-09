@@ -56,7 +56,10 @@
   "Yo también me parto en dos, como esas burbujas: una mitad cuenta chistes y la otra se ríe de ellos.",
   "¿Qué le dijo la canica de {juego} a los picos? Ustedes a mí ni me pinchan ni me cortan.",
   "Soy una IA redonda: siempre cierro mis ciclos.",
-  "¿Por qué la canica de {juego} nunca se pone triste? Porque siempre le ve el lado bajo a las cosas... digo, el lado bueno."
+  "¿Por qué la canica de {juego} nunca se pone triste? Porque siempre le ve el lado bajo a las cosas... digo, el lado bueno.",
+  "¿Por qué los plomeros abren todas las puertas? Porque siempre traen la llave.",
+  "Mis chistes son como las tuberías: a veces se atascan.",
+  "¿Qué le dijo un codo de tubería a otro? Nos vemos a la vuelta de la esquina."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -115,7 +118,10 @@
   "Why did the AI start blowing bubbles? It wanted to try a new pop-up window.",
   "Why did the marble in {juego} stay so calm? It refused to lose its marbles.",
   "I'm an AI. I don't roll, I scroll.",
-  "Why are the platforms in {juego} so cheerful? They always look on the up side."
+  "Why are the platforms in {juego} so cheerful? They always look on the up side.",
+  "Why did the plumber break up with the sink? It was a draining relationship.",
+  "Pipe jokes? I've got plenty in the pipeline.",
+  "What did one pipe elbow say to the other? Meet you around the bend."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -171,6 +177,9 @@
   "パソコンのマウスは、まうすぐ動きます！",
   "ビー玉が、びーっくりして落ちました！",
   "トゲさん、とげとげしくしないで！",
-  "台がどんどん上がって、だいぶ大変です！"
+  "台がどんどん上がって、だいぶ大変です！",
+  "管がつながって、かんどうです！",
+  "{juego}の水は、とってもみずみずしいです！",
+  "蛇口をひねったら、じゃーん！と水が出ました！"
  ]
 }

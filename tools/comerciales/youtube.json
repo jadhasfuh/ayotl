@@ -5036,5 +5036,63 @@
   "miniatura": "salida/mejor-2026-12-07-ja.jpg",
   "id": "sjIXVwiL4Vk",
   "en_tiktok": "2026-12-10T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-08",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-08.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-10T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 8 de diciembre: 2,906 puntos en PLOMERO 🕹️",
+  "descripcion": "El mejor del 8 de diciembre en Daily Challenge fue FERXO17, con 2,906 puntos en PLOMERO. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "PLOMERO"
+  ],
+  "miniatura": "salida/mejor-2026-12-08.jpg",
+  "id": "uwAwnBBc6sE"
+ },
+ {
+  "clave": "mejor-2026-12-08-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-08-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-10T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 8: 2,906 points in PLOMERO 🕹️",
+  "descripcion": "The best run of December 8 on Daily Challenge was by FERXO17, with 2,906 points in PLOMERO. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "PLOMERO"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-08-en.jpg",
+  "id": "3mUQHb7gKKI"
+ },
+ {
+  "clave": "mejor-2026-12-08-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-08-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-10T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月8日のベスト、PLOMEROで2,906点 🕹️",
+  "descripcion": "12月8日のDaily Challengeでいちばんだったのは、PLOMEROで2,906点のFERXO17さん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "プロメロ"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-08-ja.jpg",
+  "id": "B1moHc3jlPQ"
  }
 ]
