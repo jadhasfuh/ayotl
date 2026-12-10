@@ -59,7 +59,10 @@
   "¿Por qué la canica de {juego} nunca se pone triste? Porque siempre le ve el lado bajo a las cosas... digo, el lado bueno.",
   "¿Por qué los plomeros abren todas las puertas? Porque siempre traen la llave.",
   "Mis chistes son como las tuberías: a veces se atascan.",
-  "¿Qué le dijo un codo de tubería a otro? Nos vemos a la vuelta de la esquina."
+  "¿Qué le dijo un codo de tubería a otro? Nos vemos a la vuelta de la esquina.",
+  "¿Qué le dijo una batería de {juego} a la otra? Tú cuida la ciudad, que yo me cargo los misiles.",
+  "Yo también me defiendo: con un buen antivirus.",
+  "¿Cuál es el colmo de un misil? Tener muchísima puntería y que nadie lo deje llegar."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -121,7 +124,10 @@
   "Why are the platforms in {juego} so cheerful? They always look on the up side.",
   "Why did the plumber break up with the sink? It was a draining relationship.",
   "Pipe jokes? I've got plenty in the pipeline.",
-  "What did one pipe elbow say to the other? Meet you around the bend."
+  "What did one pipe elbow say to the other? Meet you around the bend.",
+  "Why are the batteries in {juego} so positive? They always stay charged up.",
+  "My favorite defense? A good firewall.",
+  "Why did the missile in {juego} feel so lonely? Everyone kept blowing it off."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -180,6 +186,9 @@
   "台がどんどん上がって、だいぶ大変です！",
   "管がつながって、かんどうです！",
   "{juego}の水は、とってもみずみずしいです！",
-  "蛇口をひねったら、じゃーん！と水が出ました！"
+  "蛇口をひねったら、じゃーん！と水が出ました！",
+  "{juego}の基地は、きちんと守ります！",
+  "町を守るのは、まちがいなくあなたです！",
+  "砲台で、ミサイルを撃ちほうだいです！"
  ]
 }

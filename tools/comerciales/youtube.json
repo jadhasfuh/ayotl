@@ -5097,5 +5097,60 @@
   "miniatura": "salida/mejor-2026-12-08-ja.jpg",
   "id": "B1moHc3jlPQ",
   "en_tiktok": "2026-12-11T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-09",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-09.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-11T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 9 de diciembre: 2,150 puntos en DEFENSA 🕹️ #shorts",
+  "descripcion": "El mejor del 9 de diciembre en Daily Challenge fue MAGNA NEBULA, con 2,150 puntos en DEFENSA. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "DEFENSA"
+  ],
+  "id": "cpfsEgNZsMg"
+ },
+ {
+  "clave": "mejor-2026-12-09-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-09-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-11T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 9: 2,150 points in DEFENSA 🕹️ #shorts",
+  "descripcion": "The best run of December 9 on Daily Challenge was by MAGNA NEBULA, with 2,150 points in DEFENSA. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "DEFENSA"
+  ],
+  "idioma": "en",
+  "id": "u_WxWibayAk"
+ },
+ {
+  "clave": "mejor-2026-12-09-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-09-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-11T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月9日のベスト、DEFENSAで2,150点 🕹️ #shorts",
+  "descripcion": "12月9日のDaily Challengeでいちばんだったのは、DEFENSAで2,150点のMAGNA NEBULAさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "デフェンサ"
+  ],
+  "idioma": "ja",
+  "id": "wmqFvQ27gKQ"
  }
 ]
