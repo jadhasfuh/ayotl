@@ -62,7 +62,10 @@
   "¿Qué le dijo un codo de tubería a otro? Nos vemos a la vuelta de la esquina.",
   "¿Qué le dijo una batería de {juego} a la otra? Tú cuida la ciudad, que yo me cargo los misiles.",
   "Yo también me defiendo: con un buen antivirus.",
-  "¿Cuál es el colmo de un misil? Tener muchísima puntería y que nadie lo deje llegar."
+  "¿Cuál es el colmo de un misil? Tener muchísima puntería y que nadie lo deje llegar.",
+  "¿Por qué las joyas de {juego} van al gimnasio? Para ponerse en línea.",
+  "Mis chistes no son joyas, pero brillan... de pena.",
+  "Yo también hago combos: cuento un chiste malo, luego otro, y luego otro."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -127,7 +130,10 @@
   "What did one pipe elbow say to the other? Meet you around the bend.",
   "Why are the batteries in {juego} so positive? They always stay charged up.",
   "My favorite defense? A good firewall.",
-  "Why did the missile in {juego} feel so lonely? Everyone kept blowing it off."
+  "Why did the missile in {juego} feel so lonely? Everyone kept blowing it off.",
+  "What did one jewel in {juego} say to the others? Let's line up and disappear. It'll be gem-tastic!",
+  "That game was a real gem.",
+  "Why would an AI love {juego}? It's great at pattern matching."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -189,6 +195,9 @@
   "蛇口をひねったら、じゃーん！と水が出ました！",
   "{juego}の基地は、きちんと守ります！",
   "町を守るのは、まちがいなくあなたです！",
-  "砲台で、ミサイルを撃ちほうだいです！"
+  "砲台で、ミサイルを撃ちほうだいです！",
+  "{juego}の宝石は、ほうっておけません！",
+  "三つ並べて、みっつけた！",
+  "ダイヤを並べたら、だいやっほーです！"
  ]
 }
