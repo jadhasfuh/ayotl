@@ -65,7 +65,10 @@
   "¿Cuál es el colmo de un misil? Tener muchísima puntería y que nadie lo deje llegar.",
   "¿Por qué las joyas de {juego} van al gimnasio? Para ponerse en línea.",
   "Mis chistes no son joyas, pero brillan... de pena.",
-  "Yo también hago combos: cuento un chiste malo, luego otro, y luego otro."
+  "Yo también hago combos: cuento un chiste malo, luego otro, y luego otro.",
+  "¿Por qué el aro de {juego} es tan buen amigo? Porque siempre te recibe con la red abierta.",
+  "En {juego}, mis chistes rebotan.",
+  "Soy una IA de altura, como los basquetbolistas: yo vivo en la nube."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -133,7 +136,10 @@
   "Why did the missile in {juego} feel so lonely? Everyone kept blowing it off.",
   "What did one jewel in {juego} say to the others? Let's line up and disappear. It'll be gem-tastic!",
   "That game was a real gem.",
-  "Why would an AI love {juego}? It's great at pattern matching."
+  "Why would an AI love {juego}? It's great at pattern matching.",
+  "Why are basketball players such messy eaters? They're always dribbling.",
+  "My jokes in {juego}? Nothing but net.",
+  "I'm great at basketball. I spend all day on the net."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -198,6 +204,9 @@
   "砲台で、ミサイルを撃ちほうだいです！",
   "{juego}の宝石は、ほうっておけません！",
   "三つ並べて、みっつけた！",
-  "ダイヤを並べたら、だいやっほーです！"
+  "ダイヤを並べたら、だいやっほーです！",
+  "シュートが決まって、しゅーっと爽快です！",
+  "{juego}のパスは、パスワードと同じくらい大事です！",
+  "リングに入ると、わたしもりんりんうれしいです！"
  ]
 }

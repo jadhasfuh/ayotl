@@ -22,3 +22,4 @@
 {"cuando": "2026-12-09T09:38:04-06:00", "para": "leia 2026-12-08", "modelo": "claude-opus-5-5", "entrada": 8845, "salida": 4170, "usd": 0.11878}
 {"cuando": "2026-12-10T09:37:43-06:00", "para": "leia 2026-12-09", "modelo": "claude-opus-5-5", "entrada": 9022, "salida": 3301, "usd": 0.10211}
 {"cuando": "2026-12-11T09:37:47-06:00", "para": "leia 2026-12-10", "modelo": "claude-opus-5-5", "entrada": 8930, "salida": 3016, "usd": 0.09604}
+{"cuando": "2026-12-12T09:37:35-06:00", "para": "leia 2026-12-11", "modelo": "claude-opus-5-5", "entrada": 9110, "salida": 1931, "usd": 0.07506}
