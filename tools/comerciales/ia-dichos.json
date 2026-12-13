@@ -68,7 +68,10 @@
   "Yo también hago combos: cuento un chiste malo, luego otro, y luego otro.",
   "¿Por qué el aro de {juego} es tan buen amigo? Porque siempre te recibe con la red abierta.",
   "En {juego}, mis chistes rebotan.",
-  "Soy una IA de altura, como los basquetbolistas: yo vivo en la nube."
+  "Soy una IA de altura, como los basquetbolistas: yo vivo en la nube.",
+  "¿Por qué los espantos de {juego} nunca dicen mentiras? Porque son muy transparentes.",
+  "Un fantasma con gripe dice: ¡bú... achú!",
+  "Yo también me la paso persiguiendo cosas por el laberinto: se llaman errores, y se esconden mejor que cualquier espanto."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -139,7 +142,10 @@
   "Why would an AI love {juego}? It's great at pattern matching.",
   "Why are basketball players such messy eaters? They're always dribbling.",
   "My jokes in {juego}? Nothing but net.",
-  "I'm great at basketball. I spend all day on the net."
+  "I'm great at basketball. I spend all day on the net.",
+  "Why don't the ghosts in {juego} ever win a fight? They don't have the guts.",
+  "What do ghosts eat? Boo-berries!",
+  "Why did the AI hire a ghost? It needed a ghostwriter."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -207,6 +213,9 @@
   "ダイヤを並べたら、だいやっほーです！",
   "シュートが決まって、しゅーっと爽快です！",
   "{juego}のパスは、パスワードと同じくらい大事です！",
-  "リングに入ると、わたしもりんりんうれしいです！"
+  "リングに入ると、わたしもりんりんうれしいです！",
+  "ドットを食べて、どっと笑顔です！",
+  "{juego}のおばけの好物は、お化けーキです！",
+  "わたしも迷路は得意です。データの迷路なら、まいにち走ってますから！"
  ]
 }
