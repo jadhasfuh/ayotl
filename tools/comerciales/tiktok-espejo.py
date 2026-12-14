@@ -9,7 +9,7 @@ YouTube, un botón para copiarlos juntos (TikTok sólo tiene descripción; sin e
 los ya programados.
 
   "/Users/jadhasfuh/Documents/code challenge/.venv/bin/python" tools/comerciales/tiktok-espejo.py [--desde AAAA-MM-DD]
-      [--retos-desde AAAA-MM-DD] [--reemplazar clave,clave] [--seco]
+      [--retos-desde AAAA-MM-DD] [--reemplazar clave,clave] [--sin-youtube] [--seco]
 
 --desde: la primera fecha (para no repetir lo de la tanda anterior); sin ella, dentro de 20 minutos.
 --retos-desde: la primera fecha sólo para los retos de ttcode, que se programan semanas antes y no se marcan
@@ -18,6 +18,10 @@ los ya programados.
 --reemplazar: sólo esas claves (cada una con sus versiones -en y -ja), ya programadas en TikTok, a la hora de su
   `en_tiktok`, para cambiar el vídeo por uno rehecho (2-nov-2026: los mejores del día del 31-oct y el 1-nov, con
   LeIA sin tiempos muertos). Sus casillas son otras, así que no salen marcadas como programadas, y no cambia marcas.
+--sin-youtube: sin la API de YouTube, para cuando el permiso venció (14-dic-2026, de viaje): el título y la
+  descripción salen de youtube.json con descripcion() de subir-youtube.py, como lo que aún no está subido (desde
+  que el 6-dic se actualizaron las descripciones subidas, es el mismo texto: lo comprobó la huella de Sony), sin
+  comparar la hora ni la duración con YouTube. Los retos de ttcode, que no están en youtube.json, se saltan.
 --seco: sólo la lista, sin copiar ni escribir la página.
 
 Qué entra: el Short de cada reto de ttcode (13:00; el horizontal es el mismo vídeo y en TikTok saldría repetido),
@@ -54,6 +58,7 @@ RETOS_DESDE = DESDE
 if '--retos-desde' in sys.argv:
     RETOS_DESDE = max(DESDE, dt.datetime.fromisoformat(sys.argv[sys.argv.index('--retos-desde') + 1] + 'T00:00:00-06:00'))
 SECO = '--seco' in sys.argv
+SIN_YT = '--sin-youtube' in sys.argv
 REEMPLAZAR = sys.argv[sys.argv.index('--reemplazar') + 1].split(',') if '--reemplazar' in sys.argv else []
 
 # Los Shorts en español de LeIA también los sirve DC para Instagram: copia por si salida/ ya se limpió.
@@ -107,21 +112,26 @@ for x in sorted(cola, key=lambda x: (x['yt_cuando'], x['clave'])):
             break
         dia += dt.timedelta(days=1)
 
-from google.auth.transport.requests import Request
-from google.oauth2.credentials import Credentials
-from googleapiclient.discovery import build
-cred = Credentials.from_authorized_user_file(f'{HOME}/.config/ttcode/youtube-token.json', ['https://www.googleapis.com/auth/youtube'])
-if cred.expired and cred.refresh_token:
-    try:
-        cred.refresh(Request())   # sin guardarlo: el archivo del token es de ttcode, que lo renueva él
-    except Exception as e:
-        sys.exit(f'el permiso de YouTube venció ({e}): «ttcode.py subir-pendientes» lo vuelve a pedir')
-yt = build('youtube', 'v3', credentials=cred)
-ids = [x['id'] for x in items if x['id']]
 datos = {}
-for i in range(0, len(ids), 50):
-    for v in yt.videos().list(part='snippet,status,contentDetails', id=','.join(ids[i:i + 50])).execute().get('items', []):
-        datos[v['id']] = v
+if SIN_YT:
+    for x in [x for x in items if 'plan' not in x]:
+        print(f"sin youtube.json, se salta: {x['clave']}")
+        items.remove(x)
+else:
+    from google.auth.transport.requests import Request
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    cred = Credentials.from_authorized_user_file(f'{HOME}/.config/ttcode/youtube-token.json', ['https://www.googleapis.com/auth/youtube'])
+    if cred.expired and cred.refresh_token:
+        try:
+            cred.refresh(Request())   # sin guardarlo: el archivo del token es de ttcode, que lo renueva él
+        except Exception as e:
+            sys.exit(f'el permiso de YouTube venció ({e}): «ttcode.py subir-pendientes» lo vuelve a pedir (o --sin-youtube)')
+    yt = build('youtube', 'v3', credentials=cred)
+    ids = [x['id'] for x in items if x['id']]
+    for i in range(0, len(ids), 50):
+        for v in yt.videos().list(part='snippet,status,contentDetails', id=','.join(ids[i:i + 50])).execute().get('items', []):
+            datos[v['id']] = v
 
 
 def segundos_iso(d):
@@ -146,7 +156,7 @@ sin_shorts = lambda s: re.sub(r'[ \t]{2,}', ' ', re.sub(r'(?i)\s*#shorts\b', '',
 avisos = []
 for x in items:
     v = datos.get(x['id']) if x['id'] else None
-    if x['id'] and not v:
+    if x['id'] and not v and not SIN_YT:
         avisos.append(f"{x['clave']}: YouTube no devolvió {x['id']}")
     if v:
         x['titulo'], x['descripcion'] = v['snippet']['title'], v['snippet']['description']
@@ -161,7 +171,7 @@ for x in items:
                     x['cuando'] = cuando
     else:
         x['titulo'], x['descripcion'] = x['plan']['titulo'], subir.descripcion(x['plan'])
-        x['yt_seg'], x['yt_estado'] = None, 'sin subir'
+        x['yt_seg'], x['yt_estado'] = None, 'sin consultar' if SIN_YT and x['id'] else 'sin subir'
     x['tiktok'] = sin_shorts(x['titulo']) + '\n\n' + sin_shorts(x['descripcion'])
     if len(x['tiktok']) > 4000:
         avisos.append(f"{x['clave']}: el texto para TikTok pasa de 4000 caracteres ({len(x['tiktok'])})")
