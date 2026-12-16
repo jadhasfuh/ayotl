@@ -5392,5 +5392,112 @@
   "idioma": "ja",
   "id": "JnHoPXAQam8",
   "en_tiktok": "2026-12-16T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-14",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-14.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-16T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 14 de diciembre: 251 puntos en PARCELAS 🕹️ #shorts",
+  "descripcion": "El mejor del 14 de diciembre en Daily Challenge fue ADRIAN, con 251 puntos en PARCELAS. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "PARCELAS"
+  ]
+ },
+ {
+  "clave": "mejor-2026-12-14-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-14-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-16T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 14: 251 points in PARCELAS 🕹️ #shorts",
+  "descripcion": "The best run of December 14 on Daily Challenge was by ADRIAN, with 251 points in PARCELAS. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "PARCELAS"
+  ],
+  "idioma": "en"
+ },
+ {
+  "clave": "mejor-2026-12-14-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-14-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-16T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月14日のベスト、PARCELASで251点 🕹️ #shorts",
+  "descripcion": "12月14日のDaily Challengeでいちばんだったのは、PARCELASで251点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "パルセラス"
+  ],
+  "idioma": "ja"
+ },
+ {
+  "clave": "mejor-2026-12-15",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-15.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-17T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 15 de diciembre: 9,089 puntos en BLOQUES 🕹️",
+  "descripcion": "El mejor del 15 de diciembre en Daily Challenge fue NITRO HIDRA, con 9,089 puntos en BLOQUES. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "BLOQUES"
+  ],
+  "miniatura": "salida/mejor-2026-12-15.jpg"
+ },
+ {
+  "clave": "mejor-2026-12-15-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-15-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-17T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 15: 9,089 points in BLOQUES 🕹️",
+  "descripcion": "The best run of December 15 on Daily Challenge was by NITRO HIDRA, with 9,089 points in BLOQUES. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "BLOQUES"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-15-en.jpg"
+ },
+ {
+  "clave": "mejor-2026-12-15-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-15-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-17T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月15日のベスト、BLOQUESで9,089点 🕹️",
+  "descripcion": "12月15日のDaily Challengeでいちばんだったのは、BLOQUESで9,089点のNITRO HIDRAさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "ブロケス"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-15-ja.jpg"
  }
 ]
