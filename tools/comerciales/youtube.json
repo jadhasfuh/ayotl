@@ -5461,7 +5461,8 @@
    "retro gaming",
    "BLOQUES"
   ],
-  "miniatura": "salida/mejor-2026-12-15.jpg"
+  "miniatura": "salida/mejor-2026-12-15.jpg",
+  "id": "-CssYiBmrc8"
  },
  {
   "clave": "mejor-2026-12-15-en",
@@ -5480,7 +5481,8 @@
    "BLOQUES"
   ],
   "idioma": "en",
-  "miniatura": "salida/mejor-2026-12-15-en.jpg"
+  "miniatura": "salida/mejor-2026-12-15-en.jpg",
+  "id": "tlLQmdU3k0I"
  },
  {
   "clave": "mejor-2026-12-15-ja",
@@ -5498,7 +5500,8 @@
    "ブロケス"
   ],
   "idioma": "ja",
-  "miniatura": "salida/mejor-2026-12-15-ja.jpg"
+  "miniatura": "salida/mejor-2026-12-15-ja.jpg",
+  "id": "qJRRPwQWVxE"
  },
  {
   "clave": "mejor-2026-12-16",
@@ -5515,7 +5518,8 @@
    "arcade",
    "retro gaming",
    "METEOROS"
-  ]
+  ],
+  "id": "MLHPyV44DTU"
  },
  {
   "clave": "mejor-2026-12-16-en",
@@ -5533,7 +5537,8 @@
    "retro gaming",
    "METEOROS"
   ],
-  "idioma": "en"
+  "idioma": "en",
+  "id": "EiUXPmwayTs"
  },
  {
   "clave": "mejor-2026-12-16-ja",
@@ -5550,6 +5555,7 @@
    "アーケード",
    "メテオロス"
   ],
-  "idioma": "ja"
+  "idioma": "ja",
+  "id": "OYm4bqRhHas"
  }
 ]
