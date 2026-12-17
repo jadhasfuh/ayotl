@@ -5499,5 +5499,57 @@
   ],
   "idioma": "ja",
   "miniatura": "salida/mejor-2026-12-15-ja.jpg"
+ },
+ {
+  "clave": "mejor-2026-12-16",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-16.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-18T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 16 de diciembre: 3,130 puntos en METEOROS 🕹️ #shorts",
+  "descripcion": "El mejor del 16 de diciembre en Daily Challenge fue ADRIAN, con 3,130 puntos en METEOROS. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "METEOROS"
+  ]
+ },
+ {
+  "clave": "mejor-2026-12-16-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-16-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-18T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 16: 3,130 points in METEOROS 🕹️ #shorts",
+  "descripcion": "The best run of December 16 on Daily Challenge was by ADRIAN, with 3,130 points in METEOROS. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "METEOROS"
+  ],
+  "idioma": "en"
+ },
+ {
+  "clave": "mejor-2026-12-16-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-16-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-18T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月16日のベスト、METEOROSで3,130点 🕹️ #shorts",
+  "descripcion": "12月16日のDaily Challengeでいちばんだったのは、METEOROSで3,130点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "メテオロス"
+  ],
+  "idioma": "ja"
  }
 ]
