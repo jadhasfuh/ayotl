@@ -1,0 +1,114 @@
+{
+ "serie": "onomatopeyas",
+ "p": {
+  "clave": "piloto-onomatopeyas",
+  "serie": "onomatopeyas",
+  "titulo": "Onomatopeyas",
+  "nivel": "N2",
+  "palabra": "ドキドキ",
+  "significado": "el corazón late fuerte",
+  "motivos": [
+   "por nervios",
+   "por emoción",
+   "cuando alguien te gusta"
+  ],
+  "ej": "試験[しけん]の 前[まえ]は<わ> いつも {ドキドキ} します。",
+  "es": "Antes de un examen, siempre me pongo nervioso.",
+  "otra": [
+   "ワクワク",
+   "la emoción de algo bueno que viene"
+  ]
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Vocabulario del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "ono-gancho",
+   "dur": 6.6,
+   "voces": [
+    {
+     "texto": "En japonés, el corazón no hace pum pum.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Hace:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ドキドキ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.6
+    }
+   ]
+  },
+  {
+   "lamina": "ono-significa",
+   "voces": [
+    {
+     "texto": "Es el corazón que late fuerte:",
+     "despues": 0.15
+    },
+    {
+     "texto": "por nervios,",
+     "despues": 0.1
+    },
+    {
+     "texto": "por emoción,",
+     "despues": 0.1
+    },
+    {
+     "texto": "o cuando ves a alguien que te gusta."
+    }
+   ]
+  },
+  {
+   "lamina": "ono-ejemplo",
+   "voces": [
+    {
+     "texto": "しけんの まえわ いつも ドキドキ します。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "Antes de un examen, siempre me pongo nervioso.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Y si es la emoción de algo bueno que viene:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ワクワク。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Onomatopeyas: ドキドキ\n\nEn japonés, el corazón no hace «pum pum»: hace ドキドキ. Es el corazón que late fuerte: por nervios, por emoción o cuando ves a alguien que te gusta.\n\n試験(しけん)の前(まえ)はいつもドキドキします。 Antes de un examen, siempre me pongo nervioso.\n\nY si es la emoción de algo bueno que viene: ワクワク.\n\nGuárdalo para repasar. Más vocabulario en jlptest.org\n\n#JLPT #N2 #japonés #日本語 #nihongo #vocabulario #onomatopeyas #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-onomatopeyas.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "nivel": "N2",
+ "fuente_contenido": "banco de jlptest: どきどき (3325, N2), «palpitar, latir (rápido)»; JMdict: どきどき «thump-thump; pit-a-pat; with a pounding heart», わくわく «excited; thrilled; with a fluttering heart»"
+}

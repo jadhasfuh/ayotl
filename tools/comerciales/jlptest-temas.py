@@ -1518,6 +1518,7 @@ def guiones():
     for serie in SERIES:
         fichas = [{k: x[k] for k in ('archivo', 'orden', 'item_id', 'nivel', 'tipo', 'fecha', 'pie')} for x in indice if x['tipo'] == serie]
         json.dump(fichas, open(os.path.join(SAL, f'indice-{serie}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    pilotos()   # los cuatro pilotos, aparte: no entran en los índices
     print(f'{len(indice)} guiones en {SAL}')
 
 
@@ -2949,6 +2950,582 @@ def lam_kanji_remate(e, g, f, dur, W, H):
     return im
 
 
+# -------------------------------------------------------- pilotos de cuatro series nuevas (17-dic-2026)
+# Adrián eligió cuatro ideas («del 1 al 4 por ahora»): «¿Cómo se lee?», «Falsos amigos», «Contadores» y
+# «Onomatopeyas». Un piloto de cada una, para que las vea antes de hacer tandas: mismo estilo que las otras dos, texto
+# escrito a mano y contenido del banco de jlptest y de JMdict. Sus guiones van a temas/piloto-<serie>.json, fuera de
+# los índices (no se publican), y no cambian nada de «diferencias» ni de «kanji».
+PILOTOS = [
+    {
+        'clave': 'piloto-lectura', 'serie': 'lectura', 'titulo': '¿Cómo se lee?', 'nivel': 'N5',
+        'fuente': 'banco de jlptest: 大人 (606, おとな, N5), 今日 (1172, きょう) y 果物 (1272, くだもの); los tres, lecturas de la '
+                  'palabra entera (熟字訓) del 付表 del 常用漢字表',
+        'palabra': '大人', 'lectura': 'おとな', 'significado': 'adulto', 'pistas': [['大', 'grande'], ['人', 'persona']],
+        'sueltas': [['大', 'おお・ダイ'], ['人', 'ひと・ジン']],
+        'ej': '{大人[おとな]}に なったら、 日本[にほん]に 住[す]みたいです。', 'es': 'Cuando sea adulto, quiero vivir en Japón.',
+        'otros': [['今日', 'きょう', 'hoy'], ['果物', 'くだもの', 'fruta']],
+        'escenas': [
+            {'lamina': 'lec-pregunta', 'dur': 7.6,
+             'voces': [{'texto': 'Ya conoces estos dos kanji: grande y persona.', 'despues': 0.3}, {'texto': '¿Cómo se lee la palabra?'}]},
+            {'lamina': 'lec-respuesta',
+             'voces': [{'texto': 'おとな。', **JA, 'despues': 0.35}, {'texto': 'Significa adulto.', 'despues': 0.3},
+                       {'texto': 'No va kanji por kanji: es la lectura de la palabra entera.'}]},
+            {'lamina': 'lec-ejemplo',
+             'voces': [{'texto': 'おとなに なったら、にほんに すみたいです。', **JA, 'despues': 0.4},
+                       {'texto': 'Pasa igual con hoy,', 'despues': 0.1}, {'texto': 'きょう。', **JA, 'despues': 0.3},
+                       {'texto': 'y con fruta,', 'despues': 0.1}, {'texto': 'くだもの。', **JA}]},
+            {'lamina': 'lec-comenta', 'voz': '¿Le atinaste? Dinos en los comentarios.'},
+        ],
+        'final': 'Más vocabulario en jota ele pe test punto org.',
+        'pie': ('¿Cómo se lee? 大人\n\n'
+                'Se lee おとな (otona), y significa «adulto». No se lee kanji por kanji: la palabra entera tiene su propia lectura.\n\n'
+                '大人(おとな)になったら、日本(にほん)に住(す)みたいです。 Cuando sea adulto, quiero vivir en Japón.\n\n'
+                'Pasa igual con 今日 (きょう), «hoy», y con 果物 (くだもの), «fruta».\n\n'
+                '¿Le atinaste? Dinos en los comentarios. Más vocabulario en jlptest.org\n\n'
+                '#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #kanji #jlptest'),
+    },
+    {
+        'clave': 'piloto-falsos', 'serie': 'falsos', 'titulo': 'Falsos amigos', 'nivel': 'N3',
+        'fuente': 'banco de jlptest: バイキング (900017, N3), «el bufé libre»; JMdict: バイキング «buffet; smorgasbord»; el origen, '
+                  'ja.wikipedia.org/wiki/食べ放題: en 1958 un hotel de Tokio abrió un bufé al estilo escandinavo (スモーガスボード) y, '
+                  'como ese nombre costaba, lo llamó «バイキング» («北欧と言えばバイキング»)',
+        'palabra': 'バイキング', 'parece': 'vikingo', 'es_jp': 'bufé libre', 'nota_es': 'pagas una vez y comes lo que quieras',
+        'ej': 'ホテルの 朝[あさ]ご飯[はん]は<わ> {バイキング}です。', 'es': 'El desayuno del hotel es bufé libre.',
+        'escenas': [
+            {'lamina': 'fal', 'modo': 'parece',
+             'voces': [{'texto': 'Esta palabra suena a algo que ya conoces:', 'despues': 0.2}, {'texto': 'バイキング。', **JA, 'despues': 0.3},
+                       {'texto': 'Parece vikingo, ¿verdad?'}]},
+            {'lamina': 'fal', 'modo': 'es',
+             'voces': [{'texto': 'Pues en Japón es el bufé libre:', 'despues': 0.2}, {'texto': 'pagas una vez, y comes todo lo que quieras.'}]},
+            {'lamina': 'fal-ejemplo',
+             'voces': [{'texto': 'ホテルの あさごはんは バイキングです。', **JA, 'despues': 0.3}, {'texto': 'El desayuno del hotel es bufé libre.'}]},
+            {'lamina': 'fal-origen',
+             'voces': [{'texto': '¿Y por qué vikingo?', 'despues': 0.25},
+                       {'texto': 'En mil novecientos cincuenta y ocho, un hotel de Tokio abrió un bufé escandinavo,', 'despues': 0.15},
+                       {'texto': 'y le puso un nombre fácil: el de los vikingos.'}]},
+        ],
+        'final': 'Guárdalo para tu viaje.',
+        'pie': ('Falsos amigos: バイキング\n\n'
+                'Parece «vikingo»… pero en Japón es el bufé libre: pagas una vez y comes todo lo que quieras.\n\n'
+                'ホテルの朝(あさ)ご飯(はん)はバイキングです。 El desayuno del hotel es bufé libre.\n\n'
+                '¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió un bufé al estilo escandinavo y, buscando un nombre fácil, '
+                'le puso el de los vikingos, los del norte de Europa.\n\n'
+                'Guárdalo para tu viaje. Más vocabulario en jlptest.org\n\n'
+                '#JLPT #N3 #japonés #日本語 #nihongo #vocabulario #jlptest'),
+    },
+    {
+        'clave': 'piloto-contadores', 'serie': 'contadores', 'titulo': 'Contadores', 'nivel': 'N5',
+        'fuente': 'banco de jlptest: 鉛筆 (482), 一本 (913363, いっぽん), 傘 (828); lecturas de 本 del 1 al 10 y 何本 (なんぼん) según JMdict',
+        'pregunta': '¿3 lápices?', 'respuesta': '鉛筆[えんぴつ]が {三本[さんぼん]}', 'traduccion': 'tres lápices',
+        'cuenta': [['1', 'いっぽん'], ['2', 'にほん'], ['3', 'さんぼん'], ['4', 'よんほん'], ['5', 'ごほん'],
+                   ['6', 'ろっぽん'], ['7', 'ななほん'], ['8', 'はっぽん'], ['9', 'きゅうほん'], ['10', 'じゅっぽん']],
+        'escenas': [
+            {'lamina': 'con-pregunta', 'dur': 6.6, 'voces': [{'texto': '¿Cómo cuentas tres lápices en japonés?'}]},
+            {'lamina': 'con-respuesta',
+             'voces': [{'texto': 'えんぴつが さんぼん。', **JA, 'despues': 0.35}, {'texto': 'Hon cuenta cosas largas y delgadas:', 'despues': 0.15},
+                       {'texto': 'lápices,', 'despues': 0.1}, {'texto': 'botellas,', 'despues': 0.1}, {'texto': 'paraguas.'}]},
+            {'lamina': 'con-tabla',
+             'voces': ([{'texto': 'Ojo, que el sonido cambia:', 'despues': 0.2}]
+                       + [{'texto': r + '。', **JA, 'despues': 0.05} for r in ('いっぽん', 'にほん', 'さんぼん', 'よんほん', 'ごほん',
+                                                                            'ろっぽん', 'ななほん', 'はっぽん', 'きゅうほん', 'じゅっぽん')]
+                       + [{'texto': '¿Cuántos?', 'despues': 0.1}, {'texto': 'なんぼん。', **JA}])},
+        ],
+        'final': 'Más vocabulario en jota ele pe test punto org.',
+        'pie': ('Contadores: 本 (ほん)\n\n'
+                '¿Cómo cuentas 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n'
+                '本 sirve para cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia:\n'
+                '1 いっぽん · 2 にほん · 3 さんぼん · 4 よんほん · 5 ごほん\n'
+                '6 ろっぽん · 7 ななほん · 8 はっぽん · 9 きゅうほん · 10 じゅっぽん\n'
+                '¿Cuántos? なんぼん\n\n'
+                'Guárdalo para repasar. Más vocabulario en jlptest.org\n\n'
+                '#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest'),
+    },
+    {
+        'clave': 'piloto-onomatopeyas', 'serie': 'onomatopeyas', 'titulo': 'Onomatopeyas', 'nivel': 'N2',
+        'fuente': 'banco de jlptest: どきどき (3325, N2), «palpitar, latir (rápido)»; JMdict: どきどき «thump-thump; pit-a-pat; with a '
+                  'pounding heart», わくわく «excited; thrilled; with a fluttering heart»',
+        'palabra': 'ドキドキ', 'significado': 'el corazón late fuerte', 'motivos': ['por nervios', 'por emoción', 'cuando alguien te gusta'],
+        'ej': '試験[しけん]の 前[まえ]は<わ> いつも {ドキドキ} します。', 'es': 'Antes de un examen, siempre me pongo nervioso.',
+        'otra': ['ワクワク', 'la emoción de algo bueno que viene'],
+        'escenas': [
+            {'lamina': 'ono-gancho', 'dur': 6.6,
+             'voces': [{'texto': 'En japonés, el corazón no hace pum pum.', 'despues': 0.25}, {'texto': 'Hace:', 'despues': 0.15},
+                       {'texto': 'ドキドキ。', **JA, 'despues': 0.6}]},
+            {'lamina': 'ono-significa',
+             'voces': [{'texto': 'Es el corazón que late fuerte:', 'despues': 0.15}, {'texto': 'por nervios,', 'despues': 0.1},
+                       {'texto': 'por emoción,', 'despues': 0.1}, {'texto': 'o cuando ves a alguien que te gusta.'}]},
+            {'lamina': 'ono-ejemplo',
+             'voces': [{'texto': 'しけんの まえわ いつも ドキドキ します。', **JA, 'despues': 0.3},
+                       {'texto': 'Antes de un examen, siempre me pongo nervioso.', 'despues': 0.4},
+                       {'texto': 'Y si es la emoción de algo bueno que viene:', 'despues': 0.15}, {'texto': 'ワクワク。', **JA}]},
+        ],
+        'final': 'Guárdalo para repasar. Hay más en jota ele pe test punto org.',
+        'pie': ('Onomatopeyas: ドキドキ\n\n'
+                'En japonés, el corazón no hace «pum pum»: hace ドキドキ. Es el corazón que late fuerte: por nervios, por emoción '
+                'o cuando ves a alguien que te gusta.\n\n'
+                '試験(しけん)の前(まえ)はいつもドキドキします。 Antes de un examen, siempre me pongo nervioso.\n\n'
+                'Y si es la emoción de algo bueno que viene: ワクワク.\n\n'
+                'Guárdalo para repasar. Más vocabulario en jlptest.org\n\n'
+                '#JLPT #N2 #japonés #日本語 #nihongo #vocabulario #onomatopeyas #jlptest'),
+    },
+]
+
+
+def guion_piloto(p):
+    datos = {k: v for k, v in p.items() if k not in ('escenas', 'pie', 'final', 'fuente')}
+    escenas = [dict(e) for e in p['escenas']] + [{'final': True, 'voz': p['final']}]
+    return {'serie': p['serie'], 'p': datos, 'marca': marca('Guárdalo para repasar', 'Vocabulario del N5 al N1, gratis'),
+            'escenas': escenas, 'pie': p['pie']}
+
+
+def pilotos():
+    for p in PILOTOS:
+        g = guion_piloto(p)
+        g.update({'salida': os.path.join(MP4, p['clave'] + '.mp4'), 'voz': 'es-US-Chirp3-HD-Aoede', 'idioma': 'es-US', 'bpm': 88,
+                  'colores': COLORES, 'laminas': os.path.abspath(__file__), 'recortar': True, 'nivel': p['nivel'],
+                  'fuente_contenido': p['fuente']})
+        json.dump(g, open(os.path.join(SAL, p['clave'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+
+def suave_capa(im, zona, dibuja, S3=3):
+    """Dibuja a 3x en una capa y la pega suavizada: dibuja(dc, T, S3), con T(x, y) en píxeles del cuadro."""
+    from PIL import Image, ImageDraw
+    x0, y0, x1, y1 = zona
+    capa = Image.new('RGBA', ((x1 - x0) * S3, (y1 - y0) * S3), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+    dibuja(dc, lambda x, y: ((x - x0) * S3, (y - y0) * S3), S3)
+    capa = capa.resize((x1 - x0, y1 - y0), Image.LANCZOS)
+    im.paste(capa, (x0, y0), capa)
+
+
+def apaga(c, a):
+    """Un color que entra desde el fondo (a: 0 → 1)."""
+    return mezcla(P['fondo'], c if not isinstance(c, str) else rgb(c), max(0.0, min(1.0, a)))
+
+
+def cuenta_atras(im, cx, cy, v, t0, r=105):
+    """3-2-1 dentro de un anillo que se vacía; empieza en t0 (segundos de la voz)."""
+    if v < t0:
+        return
+    k = min(v - t0, 2.999); n = 3 - int(k); resto = 1 - (k - int(k))
+    def dib(dc, T, S):
+        x, y = T(cx, cy)
+        dc.ellipse([x - r * S, y - r * S, x + r * S, y + r * S], outline=rgb(P['linea']), width=14 * S)
+        dc.arc([x - r * S, y - r * S, x + r * S, y + r * S], -90, -90 + 360 * resto, fill=rgb(P['acento']), width=14 * S)
+        dc.text((x, y + 4 * S), str(n), font=av('heavy', 120 * S), fill=rgb(P['tinta']), anchor='mm')
+    suave_capa(im, (int(cx - r - 20), int(cy - r - 20), int(cx + r + 20), int(cy + r + 20)), dib)
+
+
+def tarjeta_ejemplo(d, W, y0, ej, es, color, titulo='Ejemplo'):
+    """Una tarjeta con una frase con furigana (lo de {} resaltado) y su traducción; crece si hacen falta dos renglones.
+    Devuelve dónde acaba."""
+    x0, x1 = 60, W - 60
+    t = 80
+    while t > 60 and ancho_ruby(d, ej, t) > W - 200:
+        t -= 2
+    dos = ancho_ruby(d, ej, t) > W - 200
+    if dos:
+        t = 64
+    f = av('medium', 48); lineas = partir(d, es, f, W - 220)
+    base = y0 + (235 if not dos else 205)
+    abajo = base + (round(t * 1.75) if dos else 0) + 95 + 58 * (len(lineas) - 1) + 55
+    d.rounded_rectangle([x0, y0, x1, abajo], 36, fill=rgb(P['tarjeta']), outline=rgb(color), width=5)
+    d.text((x0 + 44, y0 + 78), titulo, font=av('bold', 46), fill=rgb(color), anchor='ls')
+    yb = frase_ruby(d, W / 2, base, ej, t, rgb(P['tinta']), rgb(color), ancho_max=W - 200)
+    y = yb + 95
+    for linea_ in lineas:
+        d.text((W / 2, y), linea_, font=f, fill=rgb(P['tinta2']), anchor='ms'); y += 58
+    return abajo
+
+
+def chip_txt(d, cx, y, txt, tam, fondo, color, a=1.0, pad=34, alto=None):
+    """Un rótulo en píldora, centrado en cx, con su base en y."""
+    w = ancho_mixto(d, txt, 'demi', tam) + 2 * pad; alto = alto or round(tam * 1.7)
+    d.rounded_rectangle([cx - w / 2, y - alto * 0.72, cx + w / 2, y + alto * 0.28], alto / 2, fill=apaga(fondo, a))
+    mixto(d, (cx, y), txt, 'demi', tam, apaga(color, a), 'm')
+
+
+# --- «¿Cómo se lee?»
+def lam_lec_pregunta(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    d.text((W / 2, 640), p['palabra'], font=_fuente(MINCHO, 340), fill=rgb(P['tinta']), anchor='mm')
+    a = entra(v, ts[0][0] + 1.2) if ts else 1   # las pistas, cuando la narradora dice «grande y persona»
+    for i, (kj, sig) in enumerate(p['pistas']):
+        chip_txt(d, W / 2 + (i - 0.5) * 360, 935, f'{kj} = {sig}', 46, P['tarjeta'], P['tinta2'], a)
+    d.text((W / 2, 1130), '¿Cómo se lee?', font=av('heavy', 96), fill=rgb(P['acento300']), anchor='ms')
+    fin = ts[-1][1] if ts else 0
+    cuenta_atras(im, W / 2, 1330, v, max(fin + 0.2, dur - 0.15 - 3.25))
+    return im
+
+
+def lam_lec_respuesta(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    frase_ruby(d, W / 2, 760, f"{p['palabra']}[{p['lectura']}]", 300, rgb(P['tinta']), rgb(P['tinta']), ancho_max=9999, fuente=MINCHO,
+               color_ruby=rgb(P['acento300']))
+    a = entra(v, ts[1][0]) if len(ts) > 1 else 1
+    d.text((W / 2, 880), p['significado'], font=av('demi', 72), fill=apaga(P['acento300'], a), anchor='ms')
+    a = entra(v, ts[2][0]) if len(ts) > 2 else 1
+    if a > 0:
+        x0, x1, y0, y1 = 60, W - 60, 960, 1390
+        d.rounded_rectangle([x0, y0, x1, y1], 36, fill=apaga(P['tarjeta'], a))
+        d.text((x0 + 44, y0 + 78), 'Cada kanji suele leerse:', font=av('medium', 44), fill=apaga(P['tinta3'], a), anchor='ls')
+        for i, (kj, lect) in enumerate(p['sueltas']):
+            y = y0 + 190 + i * 110
+            d.text((x0 + 70, y), kj, font=_fuente(GOTICA, 76), fill=apaga(P['tinta'], a), anchor='ls')
+            d.text((x0 + 170, y - 6), lect, font=_fuente(GOTICA, 54), fill=apaga(P['tinta3'], a), anchor='ls')
+        xm = 640
+        d.line([(xm - 40, y0 + 110), (xm - 40, y1 - 50)], fill=apaga(P['linea'], a), width=4)
+        d.text(((xm + x1) / 2, y0 + 150), 'la palabra entera:', font=av('medium', 44), fill=apaga(P['tinta3'], a), anchor='ms')
+        d.text(((xm + x1) / 2, y0 + 270), p['palabra'], font=_fuente(GOTICA, 96), fill=apaga(P['tinta'], a), anchor='ms')
+        d.text(((xm + x1) / 2, y0 + 370), p['lectura'], font=_fuente(GOTICA, 84), fill=apaga(P['acento300'], a), anchor='ms')
+    return im
+
+
+def lam_lec_ejemplo(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    abajo = tarjeta_ejemplo(d, W, 300, p['ej'], p['es'], COL_A)
+    # las voces: el ejemplo, «Pasa igual con hoy,», きょう, «y con fruta,», くだもの
+    a = entra(v, ts[1][0]) if len(ts) > 1 else 1
+    d.text((W / 2, abajo + 110), 'Pasa igual con:', font=av('demi', 60), fill=apaga(P['tinta2'], a), anchor='ms')
+    for i, (kj, lect, es) in enumerate(p['otros']):
+        a = entra(v, ts[2 + 2 * i][0] - 0.2) if len(ts) > 2 + 2 * i else 1
+        if a <= 0:
+            continue
+        y0 = abajo + 170 + i * 230
+        d.rounded_rectangle([60, y0, W - 60, y0 + 200], 32, fill=apaga(P['tarjeta'], a))
+        frase_ruby(d, 270, y0 + 150, f'{kj}[{lect}]', 92, apaga(P['tinta'], a), apaga(P['tinta'], a), ancho_max=9999)
+        d.text((560, y0 + 135), es, font=av('demi', 64), fill=apaga(P['acento300'], a), anchor='ls')
+    return im
+
+
+def lam_lec_comenta(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    frase_ruby(d, W / 2, 620, f"{p['palabra']}[{p['lectura']}]", 150, rgb(P['tinta']), rgb(P['tinta']), ancho_max=9999, fuente=MINCHO,
+               color_ruby=rgb(P['acento300']))
+    def globo(dc, T, S):
+        x0, y0 = T(150, 760); x1, y1 = T(930, 1150)
+        dc.rounded_rectangle([x0, y0, x1, y1], 70 * S, fill=rgb(P['acento']))
+        dc.polygon([T(300, 1140), T(260, 1250), T(400, 1140)], fill=rgb(P['acento']))
+    suave_capa(im, (120, 740, 960, 1270), globo)
+    d.text((W / 2, 990), '¿Le atinaste?', font=av('heavy', 104), fill=rgb('#ffffff'), anchor='ms')
+    d.text((W / 2, 1370), 'Dinos en los comentarios', font=av('demi', 66), fill=rgb(P['acento300']), anchor='ms')
+    return im
+
+
+# --- «Falsos amigos»
+def casco_vikingo(dc, T, S, cx, cy, k=1.0):
+    """Un casco con cuernos, centrado en (cx, cy) (la base del casco), de unos 600 px de ancho a k=1."""
+    for lado in (-1, 1):
+        ext = [(cx + lado * 120 * k, cy - 40 * k), (cx + lado * 220 * k, cy - 70 * k), (cx + lado * 285 * k, cy - 170 * k), (cx + lado * 270 * k, cy - 270 * k)]
+        int_ = [(cx + lado * 270 * k, cy - 270 * k), (cx + lado * 235 * k, cy - 190 * k), (cx + lado * 185 * k, cy - 130 * k), (cx + lado * 115 * k, cy - 105 * k)]
+        dc.polygon([T(*q) for q in catmull(ext, 8) + catmull(int_, 8)], fill=rgb('#efe3c2'))
+    x0, y0 = T(cx - 165 * k, cy - 165 * k); x1, y1 = T(cx + 165 * k, cy + 165 * k)
+    dc.pieslice([x0, y0, x1, y1], 180, 360, fill=rgb('#9aa2b6'))
+    dc.pieslice([*T(cx - 120 * k, cy - 135 * k), *T(cx + 40 * k, cy + 25 * k)], 200, 260, fill=rgb('#c9cbe0'))
+    dc.rounded_rectangle([*T(cx - 180 * k, cy - 18 * k), *T(cx + 180 * k, cy + 34 * k)], 18 * k * S, fill=rgb('#8a6040'))
+    dc.rectangle([*T(cx - 16 * k, cy - 150 * k), *T(cx + 16 * k, cy + 110 * k)], fill=rgb('#6b6f80'))
+    for i in range(-3, 4):
+        x, y = T(cx + i * 48 * k, cy + 8 * k); r = 7 * k * S
+        dc.ellipse([x - r, y - r, x + r, y + r], fill=rgb('#e0c48a'))
+
+
+def bufe(dc, T, S, cx, cy, k=1.0):
+    """Una mesa de bufé con tres fuentes llenas, vista un poco de frente; (cx, cy): el borde de la mesa."""
+    dc.rounded_rectangle([*T(cx - 300 * k, cy), *T(cx + 300 * k, cy + 40 * k)], 12 * k * S, fill=rgb('#8a6040'))
+    dc.rectangle([*T(cx - 270 * k, cy + 40 * k), *T(cx - 240 * k, cy + 170 * k)], fill=rgb('#6b4a2f'))
+    dc.rectangle([*T(cx + 240 * k, cy + 40 * k), *T(cx + 270 * k, cy + 170 * k)], fill=rgb('#6b4a2f'))
+    comidas = [(-190, ['#f2f2f6', '#e9e4d4', '#f2f2f6']), (0, ['#5fae6e', '#7cc489', '#e2445c', '#4c9a5c']), (190, ['#f2994a', '#f6cf67', '#e0a96d'])]
+    for dx, cols in comidas:
+        x = cx + dx * k
+        for j, c in enumerate(cols):   # la comida, un montoncito de bolitas
+            ang = j * 2.4; xx = x + math.cos(ang) * 38 * k; yy = cy - 46 * k - (j % 2) * 26 * k
+            px, py = T(xx, yy); r = 34 * k * S
+            dc.ellipse([px - r, py - r, px + r, py + r], fill=rgb(c))
+        dc.ellipse([*T(x - 95 * k, cy - 40 * k), *T(x + 95 * k, cy + 12 * k)], fill=rgb('#f2f2f6'))
+        dc.ellipse([*T(x - 70 * k, cy - 30 * k), *T(x + 70 * k, cy + 2 * k)], fill=rgb('#d8d8e0'))
+        for j, c in enumerate(cols[:3]):
+            px, py = T(x - 36 * k + j * 36 * k, cy - 26 * k); r = 26 * k * S
+            dc.ellipse([px - r, py - r, px + r, py + r], fill=rgb(c))
+
+
+def lam_fal(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur); modo = e.get('modo', 'parece')
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    d.text((W / 2, 500), p['palabra'], font=_fuente(GOTICA, 150), fill=rgb(P['tinta']), anchor='ms')
+    # la tarjeta de «Parece…»
+    a1 = 1 if modo == 'es' else (entra(v, ts[2][0]) if len(ts) > 2 else 1)
+    tacha = entra(v, ts[0][0], 0.4) if (modo == 'es' and ts) else 0
+    if a1 > 0:
+        y0, y1 = 570, 960
+        d.rounded_rectangle([60, y0, W - 60, y1], 36, fill=apaga(P['tarjeta'], a1))
+        d.text((110, y0 + 80), 'Parece…', font=av('bold', 52), fill=apaga(P['tinta3'], a1), anchor='ls')
+        oscuro = 1 - 0.55 * tacha
+        suave_capa(im, (380, y0 + 20, 1000, y1 - 20), lambda dc, T, S: casco_vikingo(dc, T, S, 690, y0 + 300, 0.85))
+        if oscuro < 1:   # se apaga lo de «parece»
+            velo = Image.new('RGBA', (W - 120, y1 - y0), rgb(P['tarjeta']) + (round(255 * (1 - oscuro)),)); im.paste(velo, (60, y0), velo)
+            d = ImageDraw.Draw(im)
+        d.text((240, y0 + 260), p['parece'], font=av('heavy', 76), fill=apaga(P['tinta'] if not tacha else P['tinta3'], a1), anchor='ms')
+        if tacha > 0:   # y se tacha
+            def x_(dc, T, S):
+                w = 18 * S
+                dc.line([T(170, y0 + 110), T(170 + 760 * tacha, y0 + 110 + 220 * tacha)], fill=rgb(P['rojo']), width=w)
+            suave_capa(im, (60, y0, W - 60, y1), x_)
+            d = ImageDraw.Draw(im)
+    if modo == 'es':
+        a2 = entra(v, ts[0][0] + 0.3) if ts else 1
+        y0, y1 = 1000, 1480
+        d.rounded_rectangle([60, y0, W - 60, y1], 36, fill=apaga(P['tarjeta'], a2), outline=apaga(P['acento'], a2), width=5)
+        d.text((110, y0 + 80), 'En Japón es…', font=av('bold', 52), fill=apaga(P['acento300'], a2), anchor='ls')
+        if a2 > 0.05:
+            suave_capa(im, (120, y0 + 100, W - 120, y0 + 380), lambda dc, T, S: bufe(dc, T, S, W / 2, y0 + 250, 0.95))
+            if a2 < 1:
+                velo = Image.new('RGBA', (W - 240, 280), rgb(P['tarjeta']) + (round(255 * (1 - a2)),)); im.paste(velo, (120, y0 + 100), velo)
+            d = ImageDraw.Draw(im)
+        d.text((W / 2, y0 + 400), p['es_jp'], font=av('heavy', 76), fill=apaga(P['tinta'], a2), anchor='ms')
+        a3 = entra(v, ts[1][0]) if len(ts) > 1 else 1
+        d.text((W / 2, y0 + 455), p['nota_es'], font=av('medium', 42), fill=apaga(P['tinta3'], a3), anchor='ms')
+    return im
+
+
+def lam_fal_ejemplo(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    tarjeta_ejemplo(d, W, 300, p['ej'], p['es'], COL_A)
+    suave_capa(im, (160, 860, 920, 1260), lambda dc, T, S: bufe(dc, T, S, W / 2, 1110, 1.1))
+    d.text((W / 2, 1380), f"{p['palabra']} = {p['es_jp']}", font=_fuente(GOTICA, 64), fill=rgb(P['acento300']), anchor='ms')
+    return im
+
+
+def lam_fal_origen(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    d.text((W / 2, 440), '¿Por qué «vikingo»?', font=av('heavy', 80), fill=rgb(P['tinta']), anchor='ms')
+    a = entra(v, ts[1][0]) if len(ts) > 1 else 1
+    d.rounded_rectangle([60, 520, W - 60, 1000], 36, fill=apaga(P['tarjeta'], a))
+    d.text((W / 2, 700), '1958', font=av('heavy', 170), fill=apaga(P['acento300'], a), anchor='ms')
+    d.text((W / 2, 800), 'un hotel de Tokio abre un bufé', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
+    d.text((W / 2, 880), 'al estilo escandinavo', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
+    d.text((W / 2, 950), '(del norte de Europa)', font=av('medium', 40), fill=apaga(P['tinta3'], a), anchor='ms')
+    a = entra(v, ts[2][0]) if len(ts) > 2 else 1
+    if a > 0:
+        suave_capa(im, (300, 1040, 780, 1300), lambda dc, T, S: casco_vikingo(dc, T, S, 540, 1270, 0.7))
+        if a < 1:
+            velo = Image.new('RGBA', (480, 260), rgb(P['fondo']) + (round(255 * (1 - a)),)); im.paste(velo, (300, 1040), velo)
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, 1420), '→ バイキング', font=_fuente(GOTICA, 84), fill=apaga(P['acento300'], a), anchor='ms')
+    return im
+
+
+# --- «Contadores»
+def lapiz(dc, T, S, x, y0, largo, ancho, color):
+    """Un lápiz de pie: goma, casquillo, cuerpo, madera y punta; (x, y0): arriba en medio."""
+    w = ancho / 2
+    dc.rounded_rectangle([*T(x - w, y0), *T(x + w, y0 + ancho * 0.7)], 10 * S, fill=rgb('#f4a3b0'))
+    dc.rectangle([*T(x - w, y0 + ancho * 0.6), *T(x + w, y0 + ancho * 1.05)], fill=rgb('#c9cbe0'))
+    cuerpo = y0 + largo - ancho * 1.4
+    dc.rectangle([*T(x - w, y0 + ancho * 1.05), *T(x + w, cuerpo)], fill=rgb(color))
+    dc.rectangle([*T(x - w * 0.2, y0 + ancho * 1.05), *T(x + w * 0.2, cuerpo)], fill=mezcla(color, '#ffffff', 0.25))
+    dc.polygon([T(x - w, cuerpo), T(x + w, cuerpo), T(x, y0 + largo)], fill=rgb('#e0c48a'))
+    dc.polygon([T(x - w * 0.32, y0 + largo - ancho * 0.45), T(x + w * 0.32, y0 + largo - ancho * 0.45), T(x, y0 + largo)], fill=rgb('#3a3c4a'))
+
+
+def botella(dc, T, S, x, y0, alto, ancho):
+    w = ancho / 2
+    dc.rounded_rectangle([*T(x - w * 0.32, y0), *T(x + w * 0.32, y0 + alto * 0.08)], 6 * S, fill=rgb('#e2445c'))
+    dc.rectangle([*T(x - w * 0.25, y0 + alto * 0.08), *T(x + w * 0.25, y0 + alto * 0.3)], fill=rgb('#5fae6e'))
+    dc.polygon([T(x - w * 0.25, y0 + alto * 0.3), T(x + w * 0.25, y0 + alto * 0.3), T(x + w, y0 + alto * 0.45), T(x - w, y0 + alto * 0.45)], fill=rgb('#5fae6e'))
+    dc.rounded_rectangle([*T(x - w, y0 + alto * 0.44), *T(x + w, y0 + alto)], 22 * S, fill=rgb('#5fae6e'))
+    dc.rectangle([*T(x - w, y0 + alto * 0.58), *T(x + w, y0 + alto * 0.78)], fill=rgb('#f2f2f6'))
+    dc.rectangle([*T(x - w * 0.62, y0 + alto * 0.5), *T(x - w * 0.42, y0 + alto * 0.95)], fill=rgb('#8fd19a'))
+
+
+def paraguas(dc, T, S, x, y0, alto, ancho):
+    """Un paraguas cerrado: la punta, la tela recogida, la cinta y el mango en gancho."""
+    w = ancho / 2
+    dc.line([T(x, y0), T(x, y0 + alto * 0.12)], fill=rgb('#9aa2b6'), width=round(8 * S))
+    dc.polygon([T(x, y0 + alto * 0.1), T(x + w, y0 + alto * 0.68), T(x + w * 0.4, y0 + alto * 0.74), T(x - w * 0.4, y0 + alto * 0.74), T(x - w, y0 + alto * 0.68)],
+               fill=rgb('#5aa0e6'))
+    dc.line([T(x, y0 + alto * 0.12), T(x + w * 0.2, y0 + alto * 0.7)], fill=rgb('#3d79c2'), width=round(5 * S))
+    dc.rectangle([*T(x - w * 0.6, y0 + alto * 0.42), *T(x + w * 0.6, y0 + alto * 0.48)], fill=rgb('#3d79c2'))
+    dc.line([T(x, y0 + alto * 0.74), T(x, y0 + alto * 0.9)], fill=rgb('#9aa2b6'), width=round(8 * S))
+    xa, ya = T(x - w * 0.55, y0 + alto * 0.84); xb, yb = T(x + w * 0.05, y0 + alto * 1.0)
+    dc.arc([xa, ya, xb, yb], 0, 180, fill=rgb('#8a6040'), width=round(16 * S))
+
+
+def lam_con_pregunta(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    def tres(dc, T, S):
+        for i, c in enumerate(('#f6cf67', '#9184d9', '#5fae6e')):
+            lapiz(dc, T, S, W / 2 + (i - 1) * 150, 360 + abs(i - 1) * 30, 560, 74, c)
+    suave_capa(im, (200, 330, 880, 980), tres)
+    d.text((W / 2, 1110), p['pregunta'], font=av('heavy', 104), fill=rgb(P['tinta']), anchor='ms')
+    d.text((W / 2, 1185), '¿Cómo los cuentas?', font=av('demi', 54), fill=rgb(P['acento300']), anchor='ms')
+    fin = ts[-1][1] if ts else 0
+    cuenta_atras(im, W / 2, 1360, v, max(fin + 0.2, dur - 0.15 - 3.25))
+    return im
+
+
+def lam_con_respuesta(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    frase_ruby(d, W / 2, 560, p['respuesta'], 120, rgb(P['tinta']), rgb(COL_A), ancho_max=9999)
+    d.text((W / 2, 690), p['traduccion'], font=av('demi', 60), fill=rgb(P['tinta2']), anchor='ms')
+    a = entra(v, ts[1][0]) if len(ts) > 1 else 1
+    d.rounded_rectangle([60, 760, W - 60, 1440], 36, fill=apaga(P['tarjeta'], a))
+    mixto(d, (W / 2, 850), '本 (ほん): cosas largas y delgadas', 'bold', 52, apaga(P['acento300'], a), 'm')
+    dibujos = [('lápices', lambda dc, T, S: [lapiz(dc, T, S, 230 + i * 56, 930, 330, 48, c) for i, c in enumerate(('#f6cf67', '#9184d9'))]),
+               ('botellas', lambda dc, T, S: botella(dc, T, S, 540, 930, 330, 120)),
+               ('paraguas', lambda dc, T, S: paraguas(dc, T, S, 830, 930, 330, 120))]
+    for i, (txt, dib) in enumerate(dibujos):
+        ai = entra(v, ts[2 + i][0]) if len(ts) > 2 + i else 1
+        if ai <= 0:
+            continue
+        x = 258 + i * 286
+        suave_capa(im, (int(x - 140), 900, int(x + 140), 1290), dib)
+        if ai < 1:
+            velo = Image.new('RGBA', (280, 390), rgb(P['tarjeta']) + (round(255 * (1 - ai)),)); im.paste(velo, (int(x - 140), 900), velo)
+        d = ImageDraw.Draw(im)
+        d.text((x if i else 258, 1370), txt, font=av('demi', 50), fill=apaga(P['tinta'], ai), anchor='ms')
+    return im
+
+
+def lam_con_tabla(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    d.text((W / 2, 400), 'Ojo: el sonido cambia', font=av('heavy', 74), fill=rgb(P['tinta']), anchor='ms')
+    colores = {'ほ': P['tinta'], 'ぽ': COL_A, 'ぼ': COL_B}
+    for i, (n, lect) in enumerate(p['cuenta']):
+        col, fila = i // 5, i % 5
+        x0 = 60 + col * 490; y0 = 460 + fila * 160
+        activo = len(ts) > 1 + i and ts[1 + i][0] - 0.05 <= v < (ts[2 + i][0] - 0.05 if len(ts) > 2 + i else 1e9)
+        dicho = len(ts) > 1 + i and v >= ts[1 + i][0] - 0.05
+        d.rounded_rectangle([x0, y0, x0 + 470, y0 + 140], 28, fill=rgb(P['tarjeta'] if dicho else P['tarjeta_off']),
+                            outline=rgb(P['acento']) if activo else None, width=5)
+        d.text((x0 + 70, y0 + 98), n, font=av('heavy', 66), fill=rgb(P['tinta'] if dicho else P['tinta4']), anchor='ms')
+        sufijo = lect[-2:]; base = lect[:-2]
+        c = colores.get(sufijo[0], P['tinta'])
+        fj = _fuente(GOTICA, 62); x = x0 + 150
+        d.text((x, y0 + 96), base, font=fj, fill=rgb(P['tinta'] if dicho else P['tinta4']), anchor='ls'); x += d.textlength(base, font=fj)
+        d.text((x, y0 + 96), sufijo, font=fj, fill=rgb(c if dicho else P['tinta4']), anchor='ls')
+    # la leyenda: ほん, ぽん, ぼん; y al final, なんぼん
+    for i, (s, c) in enumerate((('ほん', P['tinta']), ('ぽん', COL_A), ('ぼん', COL_B))):
+        d.text((W / 2 + (i - 1) * 200, 1330), s, font=_fuente(GOTICA, 64), fill=rgb(c), anchor='ms')
+    a = entra(v, ts[-2][0]) if len(ts) > 12 else 0
+    if a > 0:
+        chip_txt(d, W / 2, 1460, '¿cuántos? なんぼん', 56, P['acento'], '#ffffff', a)
+    return im
+
+
+# --- «Onomatopeyas»
+def corazon_pts(cx, cy, r, n=80):
+    """El corazón de siempre (la curva de 16 sen³ t), centrado en (cx, cy), de unos 2r de ancho."""
+    out = []
+    for k in range(n):
+        t = 2 * math.pi * k / n
+        x = 16 * math.sin(t) ** 3; y = 13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)
+        out.append((cx + x * r / 16, cy - y * r / 16 - r * 0.1))
+    return out
+
+
+def latido(t, bpm=110):
+    """El pulso de un corazón (dos golpes, «do-kin»), de 0 a 1."""
+    fase = (t * bpm / 60) % 1
+    return max(math.exp(-((fase - 0.08) / 0.05) ** 2), 0.7 * math.exp(-((fase - 0.28) / 0.05) ** 2))
+
+
+def lam_ono_gancho(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    t_ja = ts[2][0] if len(ts) > 2 else 0
+    fuerte = entra(v, t_ja - 0.1, 0.3)
+    k = 1 + (0.05 + 0.08 * fuerte) * latido(max(v, 0), 90 + 40 * fuerte)
+    def dib(dc, T, S):
+        dc.polygon([T(*q) for q in corazon_pts(540, 720, 250 * k)], fill=rgb('#e2445c'))
+        dc.polygon([T(*q) for q in corazon_pts(470, 640, 60 * k)], fill=rgb('#f4a3b0'))
+    suave_capa(im, (180, 380, 900, 1060), dib)
+    if fuerte > 0:   # los «ドキ» que salen con cada latido
+        for i, (x, y, ang) in enumerate(((210, 520, 0), (860, 600, 0), (230, 930, 0), (850, 960, 0))):
+            a = entra(v, t_ja + i * 0.35, 0.2)
+            if a > 0:
+                d.text((x, y), 'ドキ', font=_fuente(GOTICA, round(70 + 20 * latido(v + i * 0.2, 130))), fill=apaga(P['rojo_claro'], a), anchor='mm')
+    a = entra(v, t_ja, 0.3)
+    d.text((W / 2, 1250), p['palabra'], font=_fuente(GOTICA, 170), fill=apaga(P['tinta'], a), anchor='ms')
+    return im
+
+
+def lam_ono_significa(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    k = 1 + 0.08 * latido(max(v, 0), 120)
+    suave_capa(im, (380, 330, 700, 620), lambda dc, T, S: dc.polygon([T(*q) for q in corazon_pts(540, 480, 110 * k)], fill=rgb('#e2445c')))
+    d.text((W / 2, 760), p['palabra'], font=_fuente(GOTICA, 140), fill=rgb(P['tinta']), anchor='ms')
+    a = entra(v, ts[0][0]) if ts else 1
+    d.text((W / 2, 860), p['significado'], font=av('demi', 64), fill=apaga(P['acento300'], a), anchor='ms')
+    for i, txt in enumerate(p['motivos']):
+        ai = entra(v, ts[1 + i][0]) if len(ts) > 1 + i else 1
+        if ai <= 0:
+            continue
+        y0 = 940 + i * 170
+        d.rounded_rectangle([110, y0, W - 110, y0 + 140], 30, fill=apaga(P['tarjeta'], ai))
+        d.rounded_rectangle([110, y0, 130, y0 + 140], 10, fill=apaga('#e2445c', ai))
+        tam = 56
+        while tam > 40 and d.textlength(txt, font=av('demi', tam)) > W - 320:
+            tam -= 2
+        d.text((W / 2 + 10, y0 + 90), txt, font=av('demi', tam), fill=apaga(P['tinta'], ai), anchor='ms')
+    return im
+
+
+def lam_ono_ejemplo(e, g, f, dur, W, H):
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    y = tarjeta_ejemplo(d, W, 300, p['ej'], p['es'], COL_B) + 40
+    a = entra(v, ts[2][0]) if len(ts) > 2 else 1
+    d.text((W / 2, y + 90), 'Y si es la emoción', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
+    d.text((W / 2, y + 160), 'de algo bueno que viene:', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
+    a = entra(v, ts[3][0]) if len(ts) > 3 else 1
+    if a > 0:
+        d.rounded_rectangle([160, y + 220, W - 160, y + 500], 40, fill=apaga(P['tarjeta'], a), outline=apaga(P['acento'], a), width=5)
+        d.text((W / 2, y + 400), p['otra'][0], font=_fuente(GOTICA, 150), fill=apaga(P['acento300'], a), anchor='ms')
+        d.text((W / 2, y + 570), p['otra'][1], font=av('medium', 44), fill=apaga(P['tinta3'], a), anchor='ms')
+    return im
+
+
+PILOTO_LAMINAS = {'lec-pregunta': lam_lec_pregunta, 'lec-respuesta': lam_lec_respuesta, 'lec-ejemplo': lam_lec_ejemplo,
+                  'lec-comenta': lam_lec_comenta, 'fal': lam_fal, 'fal-ejemplo': lam_fal_ejemplo, 'fal-origen': lam_fal_origen,
+                  'con-pregunta': lam_con_pregunta, 'con-respuesta': lam_con_respuesta, 'con-tabla': lam_con_tabla,
+                  'ono-gancho': lam_ono_gancho, 'ono-significa': lam_ono_significa, 'ono-ejemplo': lam_ono_ejemplo}
+
+
 def dibujar(e, g, f, dur, voz_dur, W, H):
     t = e['lamina']
     if t in ('dif-gancho', 'dif'):   # fijas: se dibujan una vez
@@ -2961,6 +3538,8 @@ def dibujar(e, g, f, dur, voz_dur, W, H):
         return lam_kanji_palabras(e, g, f, dur, W, H)
     if t == 'kanji-remate':
         return lam_kanji_remate(e, g, f, dur, W, H)
+    if t in PILOTO_LAMINAS:   # los pilotos de las cuatro series nuevas
+        return PILOTO_LAMINAS[t](e, g, f, dur, W, H)
     raise SystemExit(f'lámina desconocida: {t}')
 
 

@@ -1,0 +1,139 @@
+{
+ "serie": "lectura",
+ "p": {
+  "clave": "piloto-lectura",
+  "serie": "lectura",
+  "titulo": "¿Cómo se lee?",
+  "nivel": "N5",
+  "palabra": "大人",
+  "lectura": "おとな",
+  "significado": "adulto",
+  "pistas": [
+   [
+    "大",
+    "grande"
+   ],
+   [
+    "人",
+    "persona"
+   ]
+  ],
+  "sueltas": [
+   [
+    "大",
+    "おお・ダイ"
+   ],
+   [
+    "人",
+    "ひと・ジン"
+   ]
+  ],
+  "ej": "{大人[おとな]}に なったら、 日本[にほん]に 住[す]みたいです。",
+  "es": "Cuando sea adulto, quiero vivir en Japón.",
+  "otros": [
+   [
+    "今日",
+    "きょう",
+    "hoy"
+   ],
+   [
+    "果物",
+    "くだもの",
+    "fruta"
+   ]
+  ]
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Vocabulario del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "lec-pregunta",
+   "dur": 7.6,
+   "voces": [
+    {
+     "texto": "Ya conoces estos dos kanji: grande y persona.",
+     "despues": 0.3
+    },
+    {
+     "texto": "¿Cómo se lee la palabra?"
+    }
+   ]
+  },
+  {
+   "lamina": "lec-respuesta",
+   "voces": [
+    {
+     "texto": "おとな。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.35
+    },
+    {
+     "texto": "Significa adulto.",
+     "despues": 0.3
+    },
+    {
+     "texto": "No va kanji por kanji: es la lectura de la palabra entera."
+    }
+   ]
+  },
+  {
+   "lamina": "lec-ejemplo",
+   "voces": [
+    {
+     "texto": "おとなに なったら、にほんに すみたいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "Pasa igual con hoy,",
+     "despues": 0.1
+    },
+    {
+     "texto": "きょう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "y con fruta,",
+     "despues": 0.1
+    },
+    {
+     "texto": "くだもの。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "lamina": "lec-comenta",
+   "voz": "¿Le atinaste? Dinos en los comentarios."
+  },
+  {
+   "final": true,
+   "voz": "Más vocabulario en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿Cómo se lee? 大人\n\nSe lee おとな (otona), y significa «adulto». No se lee kanji por kanji: la palabra entera tiene su propia lectura.\n\n大人(おとな)になったら、日本(にほん)に住(す)みたいです。 Cuando sea adulto, quiero vivir en Japón.\n\nPasa igual con 今日 (きょう), «hoy», y con 果物 (くだもの), «fruta».\n\n¿Le atinaste? Dinos en los comentarios. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #kanji #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-lectura.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 大人 (606, おとな, N5), 今日 (1172, きょう) y 果物 (1272, くだもの); los tres, lecturas de la palabra entera (熟字訓) del 付表 del 常用漢字表"
+}

@@ -1,0 +1,105 @@
+{
+ "serie": "falsos",
+ "p": {
+  "clave": "piloto-falsos",
+  "serie": "falsos",
+  "titulo": "Falsos amigos",
+  "nivel": "N3",
+  "palabra": "バイキング",
+  "parece": "vikingo",
+  "es_jp": "bufé libre",
+  "nota_es": "pagas una vez y comes lo que quieras",
+  "ej": "ホテルの 朝[あさ]ご飯[はん]は<わ> {バイキング}です。",
+  "es": "El desayuno del hotel es bufé libre."
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Vocabulario del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "fal",
+   "modo": "parece",
+   "voces": [
+    {
+     "texto": "Esta palabra suena a algo que ya conoces:",
+     "despues": 0.2
+    },
+    {
+     "texto": "バイキング。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "Parece vikingo, ¿verdad?"
+    }
+   ]
+  },
+  {
+   "lamina": "fal",
+   "modo": "es",
+   "voces": [
+    {
+     "texto": "Pues en Japón es el bufé libre:",
+     "despues": 0.2
+    },
+    {
+     "texto": "pagas una vez, y comes todo lo que quieras."
+    }
+   ]
+  },
+  {
+   "lamina": "fal-ejemplo",
+   "voces": [
+    {
+     "texto": "ホテルの あさごはんは バイキングです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "El desayuno del hotel es bufé libre."
+    }
+   ]
+  },
+  {
+   "lamina": "fal-origen",
+   "voces": [
+    {
+     "texto": "¿Y por qué vikingo?",
+     "despues": 0.25
+    },
+    {
+     "texto": "En mil novecientos cincuenta y ocho, un hotel de Tokio abrió un bufé escandinavo,",
+     "despues": 0.15
+    },
+    {
+     "texto": "y le puso un nombre fácil: el de los vikingos."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para tu viaje."
+  }
+ ],
+ "pie": "Falsos amigos: バイキング\n\nParece «vikingo»… pero en Japón es el bufé libre: pagas una vez y comes todo lo que quieras.\n\nホテルの朝(あさ)ご飯(はん)はバイキングです。 El desayuno del hotel es bufé libre.\n\n¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió un bufé al estilo escandinavo y, buscando un nombre fácil, le puso el de los vikingos, los del norte de Europa.\n\nGuárdalo para tu viaje. Más vocabulario en jlptest.org\n\n#JLPT #N3 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-falsos.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "nivel": "N3",
+ "fuente_contenido": "banco de jlptest: バイキング (900017, N3), «el bufé libre»; JMdict: バイキング «buffet; smorgasbord»; el origen, ja.wikipedia.org/wiki/食べ放題: en 1958 un hotel de Tokio abrió un bufé al estilo escandinavo (スモーガスボード) y, como ese nombre costaba, lo llamó «バイキング» («北欧と言えばバイキング»)"
+}

@@ -1,0 +1,195 @@
+{
+ "serie": "contadores",
+ "p": {
+  "clave": "piloto-contadores",
+  "serie": "contadores",
+  "titulo": "Contadores",
+  "nivel": "N5",
+  "pregunta": "¿3 lápices?",
+  "respuesta": "鉛筆[えんぴつ]が {三本[さんぼん]}",
+  "traduccion": "tres lápices",
+  "cuenta": [
+   [
+    "1",
+    "いっぽん"
+   ],
+   [
+    "2",
+    "にほん"
+   ],
+   [
+    "3",
+    "さんぼん"
+   ],
+   [
+    "4",
+    "よんほん"
+   ],
+   [
+    "5",
+    "ごほん"
+   ],
+   [
+    "6",
+    "ろっぽん"
+   ],
+   [
+    "7",
+    "ななほん"
+   ],
+   [
+    "8",
+    "はっぽん"
+   ],
+   [
+    "9",
+    "きゅうほん"
+   ],
+   [
+    "10",
+    "じゅっぽん"
+   ]
+  ]
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Vocabulario del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "con-pregunta",
+   "dur": 6.6,
+   "voces": [
+    {
+     "texto": "¿Cómo cuentas tres lápices en japonés?"
+    }
+   ]
+  },
+  {
+   "lamina": "con-respuesta",
+   "voces": [
+    {
+     "texto": "えんぴつが さんぼん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.35
+    },
+    {
+     "texto": "Hon cuenta cosas largas y delgadas:",
+     "despues": 0.15
+    },
+    {
+     "texto": "lápices,",
+     "despues": 0.1
+    },
+    {
+     "texto": "botellas,",
+     "despues": 0.1
+    },
+    {
+     "texto": "paraguas."
+    }
+   ]
+  },
+  {
+   "lamina": "con-tabla",
+   "voces": [
+    {
+     "texto": "Ojo, que el sonido cambia:",
+     "despues": 0.2
+    },
+    {
+     "texto": "いっぽん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "にほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "さんぼん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "よんほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "ごほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "ろっぽん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "ななほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "はっぽん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "きゅうほん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "じゅっぽん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.05
+    },
+    {
+     "texto": "¿Cuántos?",
+     "despues": 0.1
+    },
+    {
+     "texto": "なんぼん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más vocabulario en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Contadores: 本 (ほん)\n\n¿Cómo cuentas 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n本 sirve para cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia:\n1 いっぽん · 2 にほん · 3 さんぼん · 4 よんほん · 5 ごほん\n6 ろっぽん · 7 ななほん · 8 はっぽん · 9 きゅうほん · 10 じゅっぽん\n¿Cuántos? なんぼん\n\nGuárdalo para repasar. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-contadores.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 鉛筆 (482), 一本 (913363, いっぽん), 傘 (828); lecturas de 本 del 1 al 10 y 何本 (なんぼん) según JMdict"
+}
