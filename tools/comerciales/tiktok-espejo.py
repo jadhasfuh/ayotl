@@ -23,6 +23,7 @@ los ya programados.
   que el 6-dic se actualizaron las descripciones subidas, es el mismo texto: lo comprobó la huella de Sony), sin
   comparar la hora ni la duración con YouTube. Los retos de ttcode, que no están en youtube.json, se saltan.
 --seco: sólo la lista, sin copiar ni escribir la página.
+Lo que en youtube.json lleva `"sin_tiktok": true` no entra (17-dic-2026: el mejor del 14-dic, que no salió en YouTube).
 
 Qué entra: el Short de cada reto de ttcode (13:00; el horizontal es el mismo vídeo y en TikTok saldría repetido),
 de ayotl/public/media/retos/, y los vídeos de LeIA de youtube.json (18:00, 18:20 y 18:40, en es/en/ja), de
@@ -90,7 +91,7 @@ for v in plan_yt:
             items.append({'clave': v['clave'], 'cuando': tt, 'yt_cuando': cuando, 'id': v.get('id'), 'idioma': v.get('idioma', 'es'),
                           'ia': True, 'origen': f"{COM}/{v['video']}", 'plan': v, 'atrasado': tt != cuando, 'reemplazo': True})
         continue
-    if v.get('en_tiktok') or not INICIO <= cuando <= HASTA:
+    if v.get('en_tiktok') or v.get('sin_tiktok') or not INICIO <= cuando <= HASTA:   # sin_tiktok: no va a TikTok
         continue
     origen = f"{COM}/{v['video']}"
     if not os.path.exists(origen):
