@@ -2965,62 +2965,74 @@ PILOTOS = [
         'ej': '{大人[おとな]}に なったら、 日本[にほん]に 住[す]みたいです。', 'es': 'Cuando sea adulto, quiero vivir en Japón.',
         'otros': [['今日', 'きょう', 'hoy'], ['果物', 'くだもの', 'fruta']],
         'escenas': [
-            {'lamina': 'lec-pregunta', 'dur': 7.6,
-             'voces': [{'texto': 'Ya conoces estos dos kanji: grande y persona.', 'despues': 0.3}, {'texto': '¿Cómo se lee la palabra?'}]},
+            {'lamina': 'lec-pregunta', 'dur': 7.8,
+             'voces': [{'texto': 'Esta palabra no se lee como imaginas.', 'despues': 0.25}, {'texto': '¿Cómo se lee?'}]},
             {'lamina': 'lec-respuesta',
              'voces': [{'texto': 'おとな。', **JA, 'despues': 0.35}, {'texto': 'Significa adulto.', 'despues': 0.3},
-                       {'texto': 'No va kanji por kanji: es la lectura de la palabra entera.'}]},
+                       {'texto': 'Es una lectura especial: aquí no se lee kanji por kanji.'}]},
             {'lamina': 'lec-ejemplo',
              'voces': [{'texto': 'おとなに なったら、にほんに すみたいです。', **JA, 'despues': 0.4},
                        {'texto': 'Pasa igual con hoy,', 'despues': 0.1}, {'texto': 'きょう。', **JA, 'despues': 0.3},
                        {'texto': 'y con fruta,', 'despues': 0.1}, {'texto': 'くだもの。', **JA}]},
-            {'lamina': 'lec-comenta', 'voz': '¿Le atinaste? Dinos en los comentarios.'},
+            {'lamina': 'lec-comenta', 'voz': '¿Le atinaste, o te equivocaste? Dinos en los comentarios.'},
         ],
-        'final': 'Más vocabulario en jota ele pe test punto org.',
+        'lema': '¿Preparas el JLPT?',
+        'final': '¿Preparas el JLPT? Practica gratis en jota ele pe test punto org.',
         'pie': ('¿Cómo se lee? 大人\n\n'
-                'Se lee おとな (otona), y significa «adulto». No se lee kanji por kanji: la palabra entera tiene su propia lectura.\n\n'
+                'No se lee como imaginas: se lee おとな (otona), y significa «adulto».\n\n'
+                'Es una lectura especial: aquí no sirve leer kanji por kanji, porque la palabra entera tiene su propia lectura.\n\n'
                 '大人(おとな)になったら、日本(にほん)に住(す)みたいです。 Cuando sea adulto, quiero vivir en Japón.\n\n'
                 'Pasa igual con 今日 (きょう), «hoy», y con 果物 (くだもの), «fruta».\n\n'
-                '¿Le atinaste? Dinos en los comentarios. Más vocabulario en jlptest.org\n\n'
-                '#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #kanji #jlptest'),
+                '¿Le atinaste o te equivocaste? Dinos en los comentarios. ¿Preparas el JLPT? Practica gratis en jlptest.org\n\n'
+                '#AprenderJapones #JLPT #N5 #kanji #日本語 #jlptest'),
     },
     {
         'clave': 'piloto-falsos', 'serie': 'falsos', 'titulo': 'Falsos amigos', 'nivel': 'N3',
         'fuente': 'banco de jlptest: バイキング (900017, N3), «el bufé libre»; JMdict: バイキング «buffet; smorgasbord»; el origen, '
-                  'ja.wikipedia.org/wiki/食べ放題: en 1958 un hotel de Tokio abrió un bufé al estilo escandinavo (スモーガスボード) y, '
-                  'como ese nombre costaba, lo llamó «バイキング» («北欧と言えばバイキング»)',
+                  'ja.wikipedia.org/wiki/食べ放題 y notas de prensa del hotel (rurubu.jp/andmore/article/8263): el 1-ago-1958 el '
+                  'hotel abrió el primer bufé de Japón, al estilo de la スモーガスボード escandinava, y el nombre «インペリアルバイキング» salió '
+                  'de un concurso interno inspirado en el banquete de una película de vikingos de entonces',
         'palabra': 'バイキング', 'parece': 'vikingo', 'es_jp': 'bufé libre', 'nota_es': 'pagas una vez y comes lo que quieras',
         'ej': 'ホテルの 朝[あさ]ご飯[はん]は<わ> {バイキング}です。', 'es': 'El desayuno del hotel es bufé libre.',
         'escenas': [
             {'lamina': 'fal', 'modo': 'parece',
-             'voces': [{'texto': 'Esta palabra suena a algo que ya conoces:', 'despues': 0.2}, {'texto': 'バイキング。', **JA, 'despues': 0.3},
-                       {'texto': 'Parece vikingo, ¿verdad?'}]},
+             'voces': [{'texto': 'En japonés, vikingo también es algo que te puedes comer:', 'despues': 0.2},
+                       {'texto': 'バイキング。', **JA, 'despues': 0.5}]},
             {'lamina': 'fal', 'modo': 'es',
-             'voces': [{'texto': 'Pues en Japón es el bufé libre:', 'despues': 0.2}, {'texto': 'pagas una vez, y comes todo lo que quieras.'}]},
+             'voces': [{'texto': 'En un restaurante, es el bufé libre:', 'despues': 0.2}, {'texto': 'pagas una vez, y comes todo lo que quieras.'}]},
             {'lamina': 'fal-ejemplo',
              'voces': [{'texto': 'ホテルの あさごはんは バイキングです。', **JA, 'despues': 0.3}, {'texto': 'El desayuno del hotel es bufé libre.'}]},
             {'lamina': 'fal-origen',
              'voces': [{'texto': '¿Y por qué vikingo?', 'despues': 0.25},
-                       {'texto': 'En mil novecientos cincuenta y ocho, un hotel de Tokio abrió un bufé escandinavo,', 'despues': 0.15},
-                       {'texto': 'y le puso un nombre fácil: el de los vikingos.'}]},
+                       {'texto': 'En mil novecientos cincuenta y ocho, un hotel de Tokio abrió el primer bufé de Japón, al estilo escandinavo.',
+                        'despues': 0.2},
+                       {'texto': 'Y el nombre salió de una película de vikingos de esos días, con un banquete enorme.'}]},
+            {'lamina': 'fal-remate',
+             'voces': [{'texto': 'Así que, si te invitan a un', 'despues': 0.05}, {'texto': 'バイキング、', **JA, 'despues': 0.2},
+                       {'texto': 'no vas a pelear:', 'despues': 0.15}, {'texto': 'vas a comer.'}]},
         ],
-        'final': 'Guárdalo para tu viaje.',
+        'lema': '¿Conocías este significado?',
+        'final': '¿Conocías este significado? Hay más curiosidades en jota ele pe test punto org.',
         'pie': ('Falsos amigos: バイキング\n\n'
-                'Parece «vikingo»… pero en Japón es el bufé libre: pagas una vez y comes todo lo que quieras.\n\n'
+                'En japonés, バイキング es «vikingo»… y también algo que te puedes comer. En un restaurante, バイキング es el bufé libre: '
+                'pagas una vez y comes todo lo que quieras.\n\n'
                 'ホテルの朝(あさ)ご飯(はん)はバイキングです。 El desayuno del hotel es bufé libre.\n\n'
-                '¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió un bufé al estilo escandinavo y, buscando un nombre fácil, '
-                'le puso el de los vikingos, los del norte de Europa.\n\n'
-                'Guárdalo para tu viaje. Más vocabulario en jlptest.org\n\n'
-                '#JLPT #N3 #japonés #日本語 #nihongo #vocabulario #jlptest'),
+                '¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió el primer bufé de Japón, al estilo escandinavo, y el nombre '
+                'salió de una película de vikingos de esos días, con un banquete enorme.\n\n'
+                'Así que, si te invitan a un バイキング, no vas a pelear: vas a comer.\n\n'
+                '¿Conocías este significado? Más curiosidades del japonés en jlptest.org\n\n'
+                '#AprenderJapones #JLPT #N3 #日本語 #jlptest'),
     },
     {
         'clave': 'piloto-contadores', 'serie': 'contadores', 'titulo': 'Contadores', 'nivel': 'N5',
         'fuente': 'banco de jlptest: 鉛筆 (482), 一本 (913363, いっぽん), 傘 (828); lecturas de 本 del 1 al 10 y 何本 (なんぼん) según JMdict',
-        'pregunta': '¿3 lápices?', 'respuesta': '鉛筆[えんぴつ]が {三本[さんぼん]}', 'traduccion': 'tres lápices',
+        'pregunta': '¿3 lápices?', 'reto': '¿8 botellas?', 'respuesta': '鉛筆[えんぴつ]が {三本[さんぼん]}', 'traduccion': 'tres lápices',
         'cuenta': [['1', 'いっぽん'], ['2', 'にほん'], ['3', 'さんぼん'], ['4', 'よんほん'], ['5', 'ごほん'],
                    ['6', 'ろっぽん'], ['7', 'ななほん'], ['8', 'はっぽん'], ['9', 'きゅうほん'], ['10', 'じゅっぽん']],
         'escenas': [
-            {'lamina': 'con-pregunta', 'dur': 6.6, 'voces': [{'texto': '¿Cómo cuentas tres lápices en japonés?'}]},
+            {'lamina': 'con-pregunta', 'dur': 8.6,
+             'voces': [{'texto': 'Un lápiz y una persona no se cuentan igual.', 'despues': 0.2},
+                       {'texto': '¿Cómo dices tres lápices?'}]},
             {'lamina': 'con-respuesta',
              'voces': [{'texto': 'えんぴつが さんぼん。', **JA, 'despues': 0.35}, {'texto': 'Hon cuenta cosas largas y delgadas:', 'despues': 0.15},
                        {'texto': 'lápices,', 'despues': 0.1}, {'texto': 'botellas,', 'despues': 0.1}, {'texto': 'paraguas.'}]},
@@ -3029,16 +3041,20 @@ PILOTOS = [
                        + [{'texto': r + '。', **JA, 'despues': 0.05} for r in ('いっぽん', 'にほん', 'さんぼん', 'よんほん', 'ごほん',
                                                                             'ろっぽん', 'ななほん', 'はっぽん', 'きゅうほん', 'じゅっぽん')]
                        + [{'texto': '¿Cuántos?', 'despues': 0.1}, {'texto': 'なんぼん。', **JA}])},
+            {'lamina': 'con-reto',
+             'voces': [{'texto': 'Y ahora, un reto:', 'despues': 0.15}, {'texto': '¿cómo dices ocho botellas?', 'despues': 0.25},
+                       {'texto': 'Respóndelo en los comentarios.'}]},
         ],
-        'final': 'Más vocabulario en jota ele pe test punto org.',
+        'final': 'Más japonés en jota ele pe test punto org.',
         'pie': ('Contadores: 本 (ほん)\n\n'
-                '¿Cómo cuentas 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n'
-                '本 sirve para cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia:\n'
+                'En japonés, un lápiz y una persona no se cuentan igual. ¿Cómo dices 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n'
+                '本 cuenta cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia con el número:\n'
                 '1 いっぽん · 2 にほん · 3 さんぼん · 4 よんほん · 5 ごほん\n'
                 '6 ろっぽん · 7 ななほん · 8 はっぽん · 9 きゅうほん · 10 じゅっぽん\n'
                 '¿Cuántos? なんぼん\n\n'
-                'Guárdalo para repasar. Más vocabulario en jlptest.org\n\n'
-                '#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest'),
+                'Reto: ¿cómo dices «8 botellas»? Respóndelo en los comentarios.\n\n'
+                'Guárdalo para repasar. Más japonés en jlptest.org\n\n'
+                '#AprenderJapones #JLPT #N5 #日本語 #jlptest'),
     },
     {
         'clave': 'piloto-onomatopeyas', 'serie': 'onomatopeyas', 'titulo': 'Onomatopeyas', 'nivel': 'N2',
@@ -3046,10 +3062,10 @@ PILOTOS = [
                   'pounding heart», わくわく «excited; thrilled; with a fluttering heart»',
         'palabra': 'ドキドキ', 'significado': 'el corazón late fuerte', 'motivos': ['por nervios', 'por emoción', 'cuando alguien te gusta'],
         'ej': '試験[しけん]の 前[まえ]は<わ> いつも {ドキドキ} します。', 'es': 'Antes de un examen, siempre me pongo nervioso.',
-        'otra': ['ワクワク', 'la emoción de algo bueno que viene'],
+        'otra': ['ワクワク', 'como antes de un viaje'],
         'escenas': [
             {'lamina': 'ono-gancho', 'dur': 6.6,
-             'voces': [{'texto': 'En japonés, el corazón no hace pum pum.', 'despues': 0.25}, {'texto': 'Hace:', 'despues': 0.15},
+             'voces': [{'texto': '¿Mariposas en el estómago?', 'despues': 0.25}, {'texto': 'En japonés, tu corazón hace:', 'despues': 0.15},
                        {'texto': 'ドキドキ。', **JA, 'despues': 0.6}]},
             {'lamina': 'ono-significa',
              'voces': [{'texto': 'Es el corazón que late fuerte:', 'despues': 0.15}, {'texto': 'por nervios,', 'despues': 0.1},
@@ -3057,24 +3073,27 @@ PILOTOS = [
             {'lamina': 'ono-ejemplo',
              'voces': [{'texto': 'しけんの まえわ いつも ドキドキ します。', **JA, 'despues': 0.3},
                        {'texto': 'Antes de un examen, siempre me pongo nervioso.', 'despues': 0.4},
-                       {'texto': 'Y si es la emoción de algo bueno que viene:', 'despues': 0.15}, {'texto': 'ワクワク。', **JA}]},
+                       {'texto': 'En cambio, la ilusión por algo bueno que viene, como un viaje, es:', 'despues': 0.15},
+                       {'texto': 'ワクワク。', **JA}]},
         ],
-        'final': 'Guárdalo para repasar. Hay más en jota ele pe test punto org.',
+        'lema': '¿Cuál aprendemos después?',
+        'final': '¿Qué onomatopeya aprendemos después? Dinos en los comentarios.',
         'pie': ('Onomatopeyas: ドキドキ\n\n'
-                'En japonés, el corazón no hace «pum pum»: hace ドキドキ. Es el corazón que late fuerte: por nervios, por emoción '
-                'o cuando ves a alguien que te gusta.\n\n'
+                '¿Mariposas en el estómago? En japonés, tu corazón hace ドキドキ (dokidoki): es el corazón que late fuerte, por nervios, '
+                'por emoción o cuando ves a alguien que te gusta.\n\n'
                 '試験(しけん)の前(まえ)はいつもドキドキします。 Antes de un examen, siempre me pongo nervioso.\n\n'
-                'Y si es la emoción de algo bueno que viene: ワクワク.\n\n'
-                'Guárdalo para repasar. Más vocabulario en jlptest.org\n\n'
-                '#JLPT #N2 #japonés #日本語 #nihongo #vocabulario #onomatopeyas #jlptest'),
+                'En cambio, ワクワク (wakuwaku) es la ilusión por algo bueno que viene, como un viaje.\n\n'
+                '¿Qué onomatopeya aprendemos después? Dinos en los comentarios. Más expresiones japonesas en jlptest.org\n\n'
+                '#AprenderJapones #JLPT #N2 #日本語 #jlptest'),
     },
 ]
 
 
 def guion_piloto(p):
-    datos = {k: v for k, v in p.items() if k not in ('escenas', 'pie', 'final', 'fuente')}
+    datos = {k: v for k, v in p.items() if k not in ('escenas', 'pie', 'final', 'fuente', 'lema')}
     escenas = [dict(e) for e in p['escenas']] + [{'final': True, 'voz': p['final']}]
-    return {'serie': p['serie'], 'p': datos, 'marca': marca('Guárdalo para repasar', 'Vocabulario del N5 al N1, gratis'),
+    # el cierre cambia con la serie (pregunta, reto o «guárdalo»), para que no se repita igual en todos
+    return {'serie': p['serie'], 'p': datos, 'marca': marca(p.get('lema', 'Guárdalo para repasar'), 'Vocabulario del N5 al N1, gratis'),
             'escenas': escenas, 'pie': p['pie']}
 
 
@@ -3151,7 +3170,7 @@ def lam_lec_pregunta(e, g, f, dur, W, H):
     im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
     cabecera(d, W, p['titulo'], p['nivel'])
     d.text((W / 2, 640), p['palabra'], font=_fuente(MINCHO, 340), fill=rgb(P['tinta']), anchor='mm')
-    a = entra(v, ts[0][0] + 1.2) if ts else 1   # las pistas, cuando la narradora dice «grande y persona»
+    a = entra(v, ts[0][1] - 0.6) if ts else 1   # las pistas (grande, persona), al terminar el gancho
     for i, (kj, sig) in enumerate(p['pistas']):
         chip_txt(d, W / 2 + (i - 0.5) * 360, 935, f'{kj} = {sig}', 46, P['tarjeta'], P['tinta2'], a)
     d.text((W / 2, 1130), '¿Cómo se lee?', font=av('heavy', 96), fill=rgb(P['acento300']), anchor='ms')
@@ -3266,29 +3285,23 @@ def lam_fal(e, g, f, dur, W, H):
     cabecera(d, W, p['titulo'], p['nivel'])
     d.text((W / 2, 500), p['palabra'], font=_fuente(GOTICA, 150), fill=rgb(P['tinta']), anchor='ms')
     # la tarjeta de «Parece…»
-    a1 = 1 if modo == 'es' else (entra(v, ts[2][0]) if len(ts) > 2 else 1)
+    a1 = 1 if modo == 'es' else (entra(v, ts[0][0], 0.3) if ts else 1)   # el casco, desde el gancho
     tacha = entra(v, ts[0][0], 0.4) if (modo == 'es' and ts) else 0
     if a1 > 0:
         y0, y1 = 570, 960
         d.rounded_rectangle([60, y0, W - 60, y1], 36, fill=apaga(P['tarjeta'], a1))
-        d.text((110, y0 + 80), 'Parece…', font=av('bold', 52), fill=apaga(P['tinta3'], a1), anchor='ls')
+        d.text((110, y0 + 80), 'Suena a…', font=av('bold', 52), fill=apaga(P['tinta3'], a1), anchor='ls')
         oscuro = 1 - 0.55 * tacha
         suave_capa(im, (380, y0 + 20, 1000, y1 - 20), lambda dc, T, S: casco_vikingo(dc, T, S, 690, y0 + 300, 0.85))
         if oscuro < 1:   # se apaga lo de «parece»
             velo = Image.new('RGBA', (W - 120, y1 - y0), rgb(P['tarjeta']) + (round(255 * (1 - oscuro)),)); im.paste(velo, (60, y0), velo)
             d = ImageDraw.Draw(im)
         d.text((240, y0 + 260), p['parece'], font=av('heavy', 76), fill=apaga(P['tinta'] if not tacha else P['tinta3'], a1), anchor='ms')
-        if tacha > 0:   # y se tacha
-            def x_(dc, T, S):
-                w = 18 * S
-                dc.line([T(170, y0 + 110), T(170 + 760 * tacha, y0 + 110 + 220 * tacha)], fill=rgb(P['rojo']), width=w)
-            suave_capa(im, (60, y0, W - 60, y1), x_)
-            d = ImageDraw.Draw(im)
     if modo == 'es':
         a2 = entra(v, ts[0][0] + 0.3) if ts else 1
         y0, y1 = 1000, 1480
         d.rounded_rectangle([60, y0, W - 60, y1], 36, fill=apaga(P['tarjeta'], a2), outline=apaga(P['acento'], a2), width=5)
-        d.text((110, y0 + 80), 'En Japón es…', font=av('bold', 52), fill=apaga(P['acento300'], a2), anchor='ls')
+        d.text((110, y0 + 80), 'En un restaurante es…', font=av('bold', 52), fill=apaga(P['acento300'], a2), anchor='ls')
         if a2 > 0.05:
             suave_capa(im, (120, y0 + 100, W - 120, y0 + 380), lambda dc, T, S: bufe(dc, T, S, W / 2, y0 + 250, 0.95))
             if a2 < 1:
@@ -3320,9 +3333,9 @@ def lam_fal_origen(e, g, f, dur, W, H):
     a = entra(v, ts[1][0]) if len(ts) > 1 else 1
     d.rounded_rectangle([60, 520, W - 60, 1000], 36, fill=apaga(P['tarjeta'], a))
     d.text((W / 2, 700), '1958', font=av('heavy', 170), fill=apaga(P['acento300'], a), anchor='ms')
-    d.text((W / 2, 800), 'un hotel de Tokio abre un bufé', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
-    d.text((W / 2, 880), 'al estilo escandinavo', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
-    d.text((W / 2, 950), '(del norte de Europa)', font=av('medium', 40), fill=apaga(P['tinta3'], a), anchor='ms')
+    d.text((W / 2, 800), 'un hotel de Tokio abre', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
+    d.text((W / 2, 880), 'el primer bufé de Japón', font=av('demi', 54), fill=apaga(P['tinta'], a), anchor='ms')
+    d.text((W / 2, 950), '(al estilo escandinavo)', font=av('medium', 40), fill=apaga(P['tinta3'], a), anchor='ms')
     a = entra(v, ts[2][0]) if len(ts) > 2 else 1
     if a > 0:
         suave_capa(im, (300, 1040, 780, 1300), lambda dc, T, S: casco_vikingo(dc, T, S, 540, 1270, 0.7))
@@ -3330,6 +3343,27 @@ def lam_fal_origen(e, g, f, dur, W, H):
             velo = Image.new('RGBA', (480, 260), rgb(P['fondo']) + (round(255 * (1 - a)),)); im.paste(velo, (300, 1040), velo)
         d = ImageDraw.Draw(im)
         d.text((W / 2, 1420), '→ バイキング', font=_fuente(GOTICA, 84), fill=apaga(P['acento300'], a), anchor='ms')
+        d.text((W / 2, 1500), 'por el banquete de una película', font=av('medium', 42), fill=apaga(P['tinta3'], a), anchor='ms')
+    return im
+
+
+def lam_fal_remate(e, g, f, dur, W, H):
+    """El remate: «si te invitan a un バイキング, no vas a pelear: vas a comer»."""
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    d.text((W / 2, 500), 'Si te invitan a un', font=av('demi', 66), fill=rgb(P['tinta2']), anchor='ms')
+    d.text((W / 2, 660), p['palabra'] + '…', font=_fuente(GOTICA, 130), fill=rgb(P['tinta']), anchor='ms')
+    a = entra(v, ts[2][0]) if len(ts) > 2 else 1   # «no vas a pelear»
+    d.text((W / 2, 800), 'no vas a pelear:', font=av('demi', 62), fill=apaga(P['tinta3'], a), anchor='ms')
+    a = entra(v, ts[3][0]) if len(ts) > 3 else 1   # «vas a comer»
+    if a > 0:
+        suave_capa(im, (160, 880, 920, 1260), lambda dc, T, S: bufe(dc, T, S, W / 2, 1110, 1.1))
+        if a < 1:
+            velo = Image.new('RGBA', (760, 380), rgb(P['fondo']) + (round(255 * (1 - a)),)); im.paste(velo, (160, 880), velo)
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, 1400), '¡vas a comer!', font=av('heavy', 100), fill=apaga(P['acento300'], a), anchor='ms')
     return im
 
 
@@ -3440,6 +3474,23 @@ def lam_con_tabla(e, g, f, dur, W, H):
     return im
 
 
+def lam_con_reto(e, g, f, dur, W, H):
+    """El reto: ocho botellas, para contestarlo en los comentarios (la respuesta no sale: es el chiste)."""
+    from PIL import Image, ImageDraw
+    p = g['p']; v, ts = tiempos(e, f, dur)
+    im = Image.new('RGB', (W, H), rgb(P['fondo'])); d = ImageDraw.Draw(im)
+    cabecera(d, W, p['titulo'], p['nivel'])
+    chip_txt(d, W / 2, 430, 'Reto', 60, P['acento'], '#ffffff')
+    def ocho(dc, T, S):
+        for i in range(8):
+            botella(dc, T, S, W / 2 + (i % 4 - 1.5) * 170, 530 + (i // 4) * 300, 260, 96)
+    suave_capa(im, (160, 510, 920, 1120), ocho)
+    d.text((W / 2, 1260), p['reto'], font=av('heavy', 104), fill=rgb(P['tinta']), anchor='ms')
+    a = entra(v, ts[2][0]) if len(ts) > 2 else 1
+    d.text((W / 2, 1370), 'Respóndelo en los comentarios', font=av('demi', 56), fill=apaga(P['acento300'], a), anchor='ms')
+    return im
+
+
 # --- «Onomatopeyas»
 def corazon_pts(cx, cy, r, n=80):
     """El corazón de siempre (la curva de 16 sen³ t), centrado en (cx, cy), de unos 2r de ancho."""
@@ -3476,6 +3527,7 @@ def lam_ono_gancho(e, g, f, dur, W, H):
                 d.text((x, y), 'ドキ', font=_fuente(GOTICA, round(70 + 20 * latido(v + i * 0.2, 130))), fill=apaga(P['rojo_claro'], a), anchor='mm')
     a = entra(v, t_ja, 0.3)
     d.text((W / 2, 1250), p['palabra'], font=_fuente(GOTICA, 170), fill=apaga(P['tinta'], a), anchor='ms')
+    d.text((W / 2, 1420), '¿Mariposas en el estómago?', font=av('demi', 60), fill=rgb(P['tinta2']), anchor='ms')
     return im
 
 
@@ -3510,8 +3562,8 @@ def lam_ono_ejemplo(e, g, f, dur, W, H):
     cabecera(d, W, p['titulo'], p['nivel'])
     y = tarjeta_ejemplo(d, W, 300, p['ej'], p['es'], COL_B) + 40
     a = entra(v, ts[2][0]) if len(ts) > 2 else 1
-    d.text((W / 2, y + 90), 'Y si es la emoción', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
-    d.text((W / 2, y + 160), 'de algo bueno que viene:', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
+    d.text((W / 2, y + 90), 'En cambio, la ilusión', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
+    d.text((W / 2, y + 160), 'por algo bueno que viene:', font=av('demi', 58), fill=apaga(P['tinta2'], a), anchor='ms')
     a = entra(v, ts[3][0]) if len(ts) > 3 else 1
     if a > 0:
         d.rounded_rectangle([160, y + 220, W - 160, y + 500], 40, fill=apaga(P['tarjeta'], a), outline=apaga(P['acento'], a), width=5)
@@ -3522,7 +3574,8 @@ def lam_ono_ejemplo(e, g, f, dur, W, H):
 
 PILOTO_LAMINAS = {'lec-pregunta': lam_lec_pregunta, 'lec-respuesta': lam_lec_respuesta, 'lec-ejemplo': lam_lec_ejemplo,
                   'lec-comenta': lam_lec_comenta, 'fal': lam_fal, 'fal-ejemplo': lam_fal_ejemplo, 'fal-origen': lam_fal_origen,
-                  'con-pregunta': lam_con_pregunta, 'con-respuesta': lam_con_respuesta, 'con-tabla': lam_con_tabla,
+                  'fal-remate': lam_fal_remate, 'con-pregunta': lam_con_pregunta, 'con-respuesta': lam_con_respuesta,
+                  'con-tabla': lam_con_tabla, 'con-reto': lam_con_reto,
                   'ono-gancho': lam_ono_gancho, 'ono-significa': lam_ono_significa, 'ono-ejemplo': lam_ono_ejemplo}
 
 

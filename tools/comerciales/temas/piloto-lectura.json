@@ -46,21 +46,21 @@
  "marca": {
   "nombre": "jlptest",
   "punto": "#d7263d",
-  "lema": "Guárdalo para repasar",
+  "lema": "¿Preparas el JLPT?",
   "sitio": "jlptest.org",
   "pie": "Vocabulario del N5 al N1, gratis"
  },
  "escenas": [
   {
    "lamina": "lec-pregunta",
-   "dur": 7.6,
+   "dur": 7.8,
    "voces": [
     {
-     "texto": "Ya conoces estos dos kanji: grande y persona.",
-     "despues": 0.3
+     "texto": "Esta palabra no se lee como imaginas.",
+     "despues": 0.25
     },
     {
-     "texto": "¿Cómo se lee la palabra?"
+     "texto": "¿Cómo se lee?"
     }
    ]
   },
@@ -78,7 +78,7 @@
      "despues": 0.3
     },
     {
-     "texto": "No va kanji por kanji: es la lectura de la palabra entera."
+     "texto": "Es una lectura especial: aquí no se lee kanji por kanji."
     }
    ]
   },
@@ -114,14 +114,14 @@
   },
   {
    "lamina": "lec-comenta",
-   "voz": "¿Le atinaste? Dinos en los comentarios."
+   "voz": "¿Le atinaste, o te equivocaste? Dinos en los comentarios."
   },
   {
    "final": true,
-   "voz": "Más vocabulario en jota ele pe test punto org."
+   "voz": "¿Preparas el JLPT? Practica gratis en jota ele pe test punto org."
   }
  ],
- "pie": "¿Cómo se lee? 大人\n\nSe lee おとな (otona), y significa «adulto». No se lee kanji por kanji: la palabra entera tiene su propia lectura.\n\n大人(おとな)になったら、日本(にほん)に住(す)みたいです。 Cuando sea adulto, quiero vivir en Japón.\n\nPasa igual con 今日 (きょう), «hoy», y con 果物 (くだもの), «fruta».\n\n¿Le atinaste? Dinos en los comentarios. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #kanji #jlptest",
+ "pie": "¿Cómo se lee? 大人\n\nNo se lee como imaginas: se lee おとな (otona), y significa «adulto».\n\nEs una lectura especial: aquí no sirve leer kanji por kanji, porque la palabra entera tiene su propia lectura.\n\n大人(おとな)になったら、日本(にほん)に住(す)みたいです。 Cuando sea adulto, quiero vivir en Japón.\n\nPasa igual con 今日 (きょう), «hoy», y con 果物 (くだもの), «fruta».\n\n¿Le atinaste o te equivocaste? Dinos en los comentarios. ¿Preparas el JLPT? Practica gratis en jlptest.org\n\n#AprenderJapones #JLPT #N5 #kanji #日本語 #jlptest",
  "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-lectura.mp4",
  "voz": "es-US-Chirp3-HD-Aoede",
  "idioma": "es-US",

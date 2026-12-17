@@ -15,7 +15,7 @@
  "marca": {
   "nombre": "jlptest",
   "punto": "#d7263d",
-  "lema": "Guárdalo para repasar",
+  "lema": "¿Conocías este significado?",
   "sitio": "jlptest.org",
   "pie": "Vocabulario del N5 al N1, gratis"
  },
@@ -25,17 +25,14 @@
    "modo": "parece",
    "voces": [
     {
-     "texto": "Esta palabra suena a algo que ya conoces:",
+     "texto": "En japonés, vikingo también es algo que te puedes comer:",
      "despues": 0.2
     },
     {
      "texto": "バイキング。",
      "voz": "ja-JP-Neural2-B",
      "idioma": "ja-JP",
-     "despues": 0.3
-    },
-    {
-     "texto": "Parece vikingo, ¿verdad?"
+     "despues": 0.5
     }
    ]
   },
@@ -44,7 +41,7 @@
    "modo": "es",
    "voces": [
     {
-     "texto": "Pues en Japón es el bufé libre:",
+     "texto": "En un restaurante, es el bufé libre:",
      "despues": 0.2
     },
     {
@@ -74,20 +71,42 @@
      "despues": 0.25
     },
     {
-     "texto": "En mil novecientos cincuenta y ocho, un hotel de Tokio abrió un bufé escandinavo,",
+     "texto": "En mil novecientos cincuenta y ocho, un hotel de Tokio abrió el primer bufé de Japón, al estilo escandinavo.",
+     "despues": 0.2
+    },
+    {
+     "texto": "Y el nombre salió de una película de vikingos de esos días, con un banquete enorme."
+    }
+   ]
+  },
+  {
+   "lamina": "fal-remate",
+   "voces": [
+    {
+     "texto": "Así que, si te invitan a un",
+     "despues": 0.05
+    },
+    {
+     "texto": "バイキング、",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.2
+    },
+    {
+     "texto": "no vas a pelear:",
      "despues": 0.15
     },
     {
-     "texto": "y le puso un nombre fácil: el de los vikingos."
+     "texto": "vas a comer."
     }
    ]
   },
   {
    "final": true,
-   "voz": "Guárdalo para tu viaje."
+   "voz": "¿Conocías este significado? Hay más curiosidades en jota ele pe test punto org."
   }
  ],
- "pie": "Falsos amigos: バイキング\n\nParece «vikingo»… pero en Japón es el bufé libre: pagas una vez y comes todo lo que quieras.\n\nホテルの朝(あさ)ご飯(はん)はバイキングです。 El desayuno del hotel es bufé libre.\n\n¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió un bufé al estilo escandinavo y, buscando un nombre fácil, le puso el de los vikingos, los del norte de Europa.\n\nGuárdalo para tu viaje. Más vocabulario en jlptest.org\n\n#JLPT #N3 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "pie": "Falsos amigos: バイキング\n\nEn japonés, バイキング es «vikingo»… y también algo que te puedes comer. En un restaurante, バイキング es el bufé libre: pagas una vez y comes todo lo que quieras.\n\nホテルの朝(あさ)ご飯(はん)はバイキングです。 El desayuno del hotel es bufé libre.\n\n¿Y por qué «vikingo»? En 1958, un hotel de Tokio abrió el primer bufé de Japón, al estilo escandinavo, y el nombre salió de una película de vikingos de esos días, con un banquete enorme.\n\nAsí que, si te invitan a un バイキング, no vas a pelear: vas a comer.\n\n¿Conocías este significado? Más curiosidades del japonés en jlptest.org\n\n#AprenderJapones #JLPT #N3 #日本語 #jlptest",
  "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-falsos.mp4",
  "voz": "es-US-Chirp3-HD-Aoede",
  "idioma": "es-US",
@@ -101,5 +120,5 @@
  "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
  "recortar": true,
  "nivel": "N3",
- "fuente_contenido": "banco de jlptest: バイキング (900017, N3), «el bufé libre»; JMdict: バイキング «buffet; smorgasbord»; el origen, ja.wikipedia.org/wiki/食べ放題: en 1958 un hotel de Tokio abrió un bufé al estilo escandinavo (スモーガスボード) y, como ese nombre costaba, lo llamó «バイキング» («北欧と言えばバイキング»)"
+ "fuente_contenido": "banco de jlptest: バイキング (900017, N3), «el bufé libre»; JMdict: バイキング «buffet; smorgasbord»; el origen, ja.wikipedia.org/wiki/食べ放題 y notas de prensa del hotel (rurubu.jp/andmore/article/8263): el 1-ago-1958 el hotel abrió el primer bufé de Japón, al estilo de la スモーガスボード escandinava, y el nombre «インペリアルバイキング» salió de un concurso interno inspirado en el banquete de una película de vikingos de entonces"
 }

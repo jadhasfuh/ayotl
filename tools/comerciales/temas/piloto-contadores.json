@@ -6,6 +6,7 @@
   "titulo": "Contadores",
   "nivel": "N5",
   "pregunta": "¿3 lápices?",
+  "reto": "¿8 botellas?",
   "respuesta": "鉛筆[えんぴつ]が {三本[さんぼん]}",
   "traduccion": "tres lápices",
   "cuenta": [
@@ -61,10 +62,14 @@
  "escenas": [
   {
    "lamina": "con-pregunta",
-   "dur": 6.6,
+   "dur": 8.6,
    "voces": [
     {
-     "texto": "¿Cómo cuentas tres lápices en japonés?"
+     "texto": "Un lápiz y una persona no se cuentan igual.",
+     "despues": 0.2
+    },
+    {
+     "texto": "¿Cómo dices tres lápices?"
     }
    ]
   },
@@ -173,11 +178,27 @@
    ]
   },
   {
+   "lamina": "con-reto",
+   "voces": [
+    {
+     "texto": "Y ahora, un reto:",
+     "despues": 0.15
+    },
+    {
+     "texto": "¿cómo dices ocho botellas?",
+     "despues": 0.25
+    },
+    {
+     "texto": "Respóndelo en los comentarios."
+    }
+   ]
+  },
+  {
    "final": true,
-   "voz": "Más vocabulario en jota ele pe test punto org."
+   "voz": "Más japonés en jota ele pe test punto org."
   }
  ],
- "pie": "Contadores: 本 (ほん)\n\n¿Cómo cuentas 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n本 sirve para cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia:\n1 いっぽん · 2 にほん · 3 さんぼん · 4 よんほん · 5 ごほん\n6 ろっぽん · 7 ななほん · 8 はっぽん · 9 きゅうほん · 10 じゅっぽん\n¿Cuántos? なんぼん\n\nGuárdalo para repasar. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "pie": "Contadores: 本 (ほん)\n\nEn japonés, un lápiz y una persona no se cuentan igual. ¿Cómo dices 3 lápices? 鉛筆(えんぴつ)が三本(さんぼん).\n\n本 cuenta cosas largas y delgadas: lápices, botellas, paraguas. Pero ojo, el sonido cambia con el número:\n1 いっぽん · 2 にほん · 3 さんぼん · 4 よんほん · 5 ごほん\n6 ろっぽん · 7 ななほん · 8 はっぽん · 9 きゅうほん · 10 じゅっぽん\n¿Cuántos? なんぼん\n\nReto: ¿cómo dices «8 botellas»? Respóndelo en los comentarios.\n\nGuárdalo para repasar. Más japonés en jlptest.org\n\n#AprenderJapones #JLPT #N5 #日本語 #jlptest",
  "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-contadores.mp4",
  "voz": "es-US-Chirp3-HD-Aoede",
  "idioma": "es-US",

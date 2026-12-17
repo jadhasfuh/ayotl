@@ -16,13 +16,13 @@
   "es": "Antes de un examen, siempre me pongo nervioso.",
   "otra": [
    "ワクワク",
-   "la emoción de algo bueno que viene"
+   "como antes de un viaje"
   ]
  },
  "marca": {
   "nombre": "jlptest",
   "punto": "#d7263d",
-  "lema": "Guárdalo para repasar",
+  "lema": "¿Cuál aprendemos después?",
   "sitio": "jlptest.org",
   "pie": "Vocabulario del N5 al N1, gratis"
  },
@@ -32,11 +32,11 @@
    "dur": 6.6,
    "voces": [
     {
-     "texto": "En japonés, el corazón no hace pum pum.",
+     "texto": "¿Mariposas en el estómago?",
      "despues": 0.25
     },
     {
-     "texto": "Hace:",
+     "texto": "En japonés, tu corazón hace:",
      "despues": 0.15
     },
     {
@@ -81,7 +81,7 @@
      "despues": 0.4
     },
     {
-     "texto": "Y si es la emoción de algo bueno que viene:",
+     "texto": "En cambio, la ilusión por algo bueno que viene, como un viaje, es:",
      "despues": 0.15
     },
     {
@@ -93,10 +93,10 @@
   },
   {
    "final": true,
-   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+   "voz": "¿Qué onomatopeya aprendemos después? Dinos en los comentarios."
   }
  ],
- "pie": "Onomatopeyas: ドキドキ\n\nEn japonés, el corazón no hace «pum pum»: hace ドキドキ. Es el corazón que late fuerte: por nervios, por emoción o cuando ves a alguien que te gusta.\n\n試験(しけん)の前(まえ)はいつもドキドキします。 Antes de un examen, siempre me pongo nervioso.\n\nY si es la emoción de algo bueno que viene: ワクワク.\n\nGuárdalo para repasar. Más vocabulario en jlptest.org\n\n#JLPT #N2 #japonés #日本語 #nihongo #vocabulario #onomatopeyas #jlptest",
+ "pie": "Onomatopeyas: ドキドキ\n\n¿Mariposas en el estómago? En japonés, tu corazón hace ドキドキ (dokidoki): es el corazón que late fuerte, por nervios, por emoción o cuando ves a alguien que te gusta.\n\n試験(しけん)の前(まえ)はいつもドキドキします。 Antes de un examen, siempre me pongo nervioso.\n\nEn cambio, ワクワク (wakuwaku) es la ilusión por algo bueno que viene, como un viaje.\n\n¿Qué onomatopeya aprendemos después? Dinos en los comentarios. Más expresiones japonesas en jlptest.org\n\n#AprenderJapones #JLPT #N2 #日本語 #jlptest",
  "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/piloto-onomatopeyas.mp4",
  "voz": "es-US-Chirp3-HD-Aoede",
  "idioma": "es-US",
