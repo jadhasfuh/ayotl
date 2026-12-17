@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Kanji",
+  "gancho": {
+   "linea1": "Sólo cambia la izquierda",
+   "linea2": "y es otro verbo",
+   "voz": "Se parecen mucho: sólo cambia la parte de la izquierda, y ya es otro verbo."
+  },
+  "a": {
+   "forma": "待つ",
+   "forma_voz": "まつ。",
+   "regla": "Esperar",
+   "nota": "a la izquierda, 彳: camino",
+   "ej": "駅[えき]で 友達[ともだち]を {待[ま]ちます}。",
+   "es": "Espero a mi amigo en la estación.",
+   "explica": "es esperar. A la izquierda lleva un camino: esperas en el camino.",
+   "pie": "待つ es esperar; a la izquierda lleva 彳, el de los caminos:"
+  },
+  "b": {
+   "forma": "持つ",
+   "forma_voz": "もつ。",
+   "regla": "Tener, llevar",
+   "nota": "a la izquierda, 扌: mano",
+   "ej": "重[おも]い 荷物[にもつ]を {持[も]ちます}。",
+   "es": "Llevo el equipaje pesado.",
+   "explica": "es tener o llevar. A la izquierda lleva una mano: lo tienes en la mano.",
+   "pie": "持つ es tener o llevar; a la izquierda lleva 扌, la mano:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Se parecen mucho: sólo cambia la parte de la izquierda, y ya es otro verbo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "えきでともだちをまちます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "まつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es esperar. A la izquierda lleva un camino: esperas en el camino."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "おもいにもつをもちます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "もつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es tener o llevar. A la izquierda lleva una mano: lo tienes en la mano."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "El camino:",
+     "despues": 0.15
+    },
+    {
+     "texto": "まつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "la mano:",
+     "despues": 0.15
+    },
+    {
+     "texto": "もつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿待つ o 持つ? Se parecen mucho: sólo cambia la parte de la izquierda.\n\n待つ es esperar; a la izquierda lleva 彳, el de los caminos:\n駅(えき)で友達(ともだち)を待(ま)ちます。 Espero a mi amigo en la estación.\n\n持つ es tener o llevar; a la izquierda lleva 扌, la mano:\n重(おも)い荷物(にもつ)を持(も)ちます。 Llevo el equipaje pesado.\n\nGuárdalo para repasar. El 扌 de la mano sale en muchos verbos de manos, como 打つ (golpear) o 押す (empujar). Más kanji en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #kanji #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-27.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-02",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 待つ (4359) y 持つ (4597), los dos N5"
+}

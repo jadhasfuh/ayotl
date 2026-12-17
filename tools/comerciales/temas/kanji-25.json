@@ -1,0 +1,106 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "年",
+  "nivel": "N5",
+  "kun": "とし",
+  "on": "ネン",
+  "significado": "año",
+  "dibujo": "cosecha",
+  "palabras": [
+   {
+    "id": 3358,
+    "jp": "年[とし]",
+    "es": "año"
+   },
+   {
+    "id": 102730,
+    "jp": "来年[らいねん]",
+    "es": "próximo año"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Se suele contar que es una persona que carga el arroz.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero la persona sólo daba el sonido:",
+     "despues": 0.15,
+     "parte": "persona"
+    },
+    {
+     "texto": "lo que cuenta es la espiga, la cosecha.",
+     "despues": 0.4,
+     "parte": "espiga"
+    },
+    {
+     "texto": "De la cosecha pasó a significar año, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa año, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "とし。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee nen, como en el año que viene:",
+     "despues": 0.25
+    },
+    {
+     "texto": "らいねん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Feliz fin de año. Guárdalo para repasar, y hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 年 (とし, ネン), año.\n\nSe suele contar que es una persona que carga el arroz. Pero la persona sólo daba el sonido: lo que cuenta es la espiga, la cosecha. De la cosecha pasó a significar «año».\n\n年(とし): año\n来年(らいねん): el año que viene\n\n¡Feliz fin de año!\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-25.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-31",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/年 (字源): 「形声」, 「禾」+ 音符「人」; leerlo como una persona que carga el grano (会意) es un 「誤った分析」",
+  "en.wiktionary.org/wiki/年, Glyph origin: «Phono-semantic compound (形聲)»: semántico 禾, fonético 人",
+  "Shuowen Jiezi (説文解字), 年: «穀孰也» (el grano maduro, la cosecha)"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "明",
+  "nivel": "N4",
+  "kun": "あか(るい)",
+  "on": "メイ・ミョウ",
+  "significado": "luz, claro",
+  "dibujo": "amanecer",
+  "palabras": [
+   {
+    "id": 102655,
+    "jp": "明[あか]るい",
+    "es": "luminoso"
+   },
+   {
+    "id": 61,
+    "jp": "明日[あした]",
+    "es": "mañana"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es el amanecer:",
+     "despues": 0.2
+    },
+    {
+     "texto": "el sol que sale,",
+     "despues": 0.15,
+     "parte": "sol"
+    },
+    {
+     "texto": "y la luna, que todavía no se mete.",
+     "despues": 0.4,
+     "parte": "luna"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa luz, o claro, y luminoso se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "あかるい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y mañana también se escribe con este kanji:",
+     "despues": 0.25
+    },
+    {
+     "texto": "あした。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "¡Feliz año nuevo! Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 明 (あかるい, メイ), luz, claro.\n\nEs el amanecer: el sol que sale y la luna, que todavía no se mete. Hay otra forma antigua, con una ventana en lugar del sol.\n\n明るい(あかるい): luminoso, claro\n明日(あした): mañana\n\nY en 明けましておめでとう, «feliz año nuevo», va este kanji: el año nuevo «amanece». ¡Feliz año!\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-26.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-01",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/明 (字源): el 古文 「明」 es 「「日」と「月」から成る会意文字」 (hay otra forma antigua, 眀 / 朙)",
+  "en.wiktionary.org/wiki/明, Glyph origin: «Ideogrammic compound (會意): 日 (“sun”) + 月 (“moon”) – the sun just rising and the moon not yet set – dawn»"
+ ]
+}

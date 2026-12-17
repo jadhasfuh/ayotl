@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos sirven para pedir",
+   "linea2": "pero no piden lo mismo",
+   "voz": "Las dos sirven para pedir, pero no piden lo mismo."
+  },
+  "a": {
+   "forma": "をください",
+   "forma_voz": "を ください。",
+   "regla": "Pides una cosa",
+   "nota": "con un sustantivo",
+   "ej": "コーヒー{を ください}。",
+   "es": "Un café, por favor.",
+   "explica": "pide una cosa.",
+   "pie": "をください pide una cosa:"
+  },
+  "b": {
+   "forma": "〜てください",
+   "forma_voz": "てください。",
+   "regla": "Pides una acción",
+   "nota": "con la forma て",
+   "ej": "もう 一度[いちど] 言[い]っ{て ください}。",
+   "es": "Dígalo otra vez, por favor.",
+   "explica": "pide que alguien haga algo.",
+   "pie": "〜てください pide que alguien haga algo (con la forma て):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos sirven para pedir, pero no piden lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "コーヒーをください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "を ください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "pide una cosa."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "もういちどいってください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "pide que alguien haga algo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Una cosa:",
+     "despues": 0.15
+    },
+    {
+     "texto": "を ください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "una acción:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿をください o 〜てください? Las dos sirven para pedir, pero no piden lo mismo.\n\nをください pide una cosa:\nコーヒーをください。 Un café, por favor.\n\n〜てください pide que alguien haga algo (con la forma て):\nもう一度(いちど)言(い)ってください。 Dígalo otra vez, por favor.\n\nGuárdalo para repasar. Y para pedir que NO lo hagan: 〜ないでください. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-33.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-08",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-o-kudasai y n5-te-kudasai («水をください / 水をのんでください»)"
+}

@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Prestar y pedir prestado",
+   "linea2": "se confunden mucho",
+   "voz": "Prestar y pedir prestado: dos verbos que se confunden mucho."
+  },
+  "a": {
+   "forma": "借りる",
+   "forma_voz": "かりる。",
+   "regla": "Pedir prestado",
+   "nota": "la cosa viene hacia ti",
+   "ej": "友達[ともだち]に 本[ほん]を {借[か]りました}。",
+   "es": "Le pedí prestado un libro a un amigo.",
+   "explica": "es pedir prestado: la cosa viene hacia ti.",
+   "pie": "借りる es pedir prestado: la cosa viene hacia ti (de quién, con に):"
+  },
+  "b": {
+   "forma": "貸す",
+   "forma_voz": "かす。",
+   "regla": "Prestar",
+   "nota": "la cosa se va de ti",
+   "ej": "友達[ともだち]に 本[ほん]を {貸[か]しました}。",
+   "es": "Le presté un libro a un amigo.",
+   "explica": "es prestar: la cosa se va de ti.",
+   "pie": "貸す es prestar: la cosa se va de ti (a quién, con に):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Prestar y pedir prestado: dos verbos que se confunden mucho."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "ともだちにほんをかりました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "かりる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es pedir prestado: la cosa viene hacia ti."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ともだちにほんをかしました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "かす。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es prestar: la cosa se va de ti."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Viene hacia ti:",
+     "despues": 0.15
+    },
+    {
+     "texto": "かりる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "se va de ti:",
+     "despues": 0.15
+    },
+    {
+     "texto": "かす。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿借りる o 貸す? Prestar y pedir prestado, dos verbos que se confunden mucho.\n\n借りる es pedir prestado: la cosa viene hacia ti (de quién, con に):\n友達(ともだち)に本(ほん)を借(か)りました。 Le pedí prestado un libro a un amigo.\n\n貸す es prestar: la cosa se va de ti (a quién, con に):\n友達(ともだち)に本(ほん)を貸(か)しました。 Le presté un libro a un amigo.\n\nGuárdalo para repasar. Fíjate: la frase es la misma y sólo cambia el verbo. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-20.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-26",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 借りる (966) y 貸す (850), los dos N5"
+}

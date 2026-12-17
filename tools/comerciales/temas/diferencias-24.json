@@ -1,0 +1,135 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Se parecen mucho",
+   "linea2": "pero preguntan otra cosa",
+   "voz": "Se parecen mucho, pero preguntan cosas distintas."
+  },
+  "a": {
+   "forma": "どうして",
+   "regla": "¿Por qué?",
+   "nota": "pregunta la razón",
+   "ej": "{どうして} 日本語[にほんご]を 勉強[べんきょう]して いますか。",
+   "es": "¿Por qué estudias japonés?",
+   "explica": "pregunta la razón: por qué.",
+   "pie": "どうして pregunta la razón, «¿por qué?»:"
+  },
+  "b": {
+   "forma": "どうやって",
+   "regla": "¿Cómo?",
+   "nota": "pregunta el medio",
+   "ej": "{どうやって} 学校[がっこう]へ<え> 来[き]ますか。",
+   "es": "¿Cómo vienes a la escuela?",
+   "explica": "pregunta el medio: cómo lo haces.",
+   "pie": "どうやって pregunta el medio, «¿cómo?» (se contesta, por ejemplo, バスで):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Se parecen mucho, pero preguntan cosas distintas."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "どうしてにほんごをべんきょうしていますか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "どうして。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "pregunta la razón: por qué."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "どうやってがっこうえきますか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "どうやって。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "pregunta el medio: cómo lo haces."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "La razón:",
+     "despues": 0.15
+    },
+    {
+     "texto": "どうして。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "el medio:",
+     "despues": 0.15
+    },
+    {
+     "texto": "どうやって。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿どうして o どうやって? Se parecen mucho, pero preguntan cosas distintas.\n\nどうして pregunta la razón, «¿por qué?»:\nどうして日本語(にほんご)を勉強(べんきょう)していますか。 ¿Por qué estudias japonés?\n\nどうやって pregunta el medio, «¿cómo?» (se contesta, por ejemplo, バスで):\nどうやって学校(がっこう)へ来(き)ますか。 ¿Cómo vienes a la escuela?\n\nGuárdalo para repasar. A どうして se suele contestar con から: 好きだから. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-24.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-30",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-doushite y n5-douyatte («どうして来ましたか / どうやって来ましたか»)"
+}

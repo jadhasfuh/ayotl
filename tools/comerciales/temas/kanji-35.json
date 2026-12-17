@@ -1,0 +1,101 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "見",
+  "nivel": "N5",
+  "kun": "み(る)",
+  "on": "ケン",
+  "significado": "ver",
+  "dibujo": "mirar",
+  "palabras": [
+   {
+    "id": 4475,
+    "jp": "見[み]る",
+    "es": "ver"
+   },
+   {
+    "id": 3800,
+    "jp": "花見[はなみ]",
+    "es": "ver los cerezos"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una persona arrodillada,",
+     "despues": 0.15,
+     "parte": "persona"
+    },
+    {
+     "texto": "con un ojo enorme encima.",
+     "despues": 0.4,
+     "parte": "ojo"
+    },
+    {
+     "texto": "Alguien que mira. Con los siglos quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa ver, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "みる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y ver los cerezos en flor se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "はなみ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 見 (みる, ケン), ver.\n\nEs una persona arrodillada con un ojo enorme encima: alguien que mira. Arriba quedó 目, el ojo.\n\n見る(みる): ver\n花見(はなみ): ver los cerezos en flor\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-35.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-10",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/見 (字源): 「会意（又は象形）」, 「目」+「卩」: 人が見るさまを象る",
+  "en.wiktionary.org/wiki/見, Glyph origin: «Ideogrammic compound (會意)»: 目 + 卩, una persona arrodillada con un ojo grande"
+ ]
+}

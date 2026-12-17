@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N4",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos terminan igual",
+   "linea2": "pero no dicen lo mismo",
+   "voz": "Las dos terminan igual, pero no dicen lo mismo."
+  },
+  "a": {
+   "forma": "降[ふ]りそう",
+   "forma_voz": "ふりそう。",
+   "regla": "Parece que…",
+   "nota": "lo ves tú: con la raíz",
+   "ej": "雨[あめ]が 降[ふ]{りそうです}。",
+   "es": "Parece que va a llover.",
+   "explica": "es lo que parece, porque lo ves tú. Va con la raíz del verbo.",
+   "pie": "〜そう con la raíz (降りそう) es lo que parece, porque lo ves tú:"
+  },
+  "b": {
+   "forma": "降[ふ]るそう",
+   "forma_voz": "ふるそう。",
+   "regla": "Dicen que…",
+   "nota": "lo oíste: verbo entero",
+   "ej": "明日[あした]は<わ> 雨[あめ]が 降[ふ]{るそうです}。",
+   "es": "Dicen que mañana va a llover.",
+   "explica": "es lo que dicen: algo que oíste. Va con el verbo entero.",
+   "pie": "〜そうだ con el verbo entero (降るそうだ) es lo que dicen, algo que oíste:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos terminan igual, pero no dicen lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "あめがふりそうです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ふりそう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es lo que parece, porque lo ves tú. Va con la raíz del verbo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "あしたわあめがふるそうです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ふるそう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es lo que dicen: algo que oíste. Va con el verbo entero."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Parece:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ふりそう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "dicen:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ふるそう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿降りそう o 降るそう? Las dos terminan en そうです, pero no dicen lo mismo.\n\n〜そう con la raíz (降りそう) es lo que parece, porque lo ves tú:\n雨(あめ)が降(ふ)りそうです。 Parece que va a llover.\n\n〜そうだ con el verbo entero (降るそうだ) es lo que dicen, algo que oíste:\n明日(あした)は雨(あめ)が降(ふ)るそうです。 Dicen que mañana va a llover.\n\nGuárdalo para repasar. Con adjetivos igual: おいしそう (se ve rico) y おいしいそうだ (dicen que está rico). Más en jlptest.org\n\n#JLPT #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-45.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-20",
+ "hora": "14:00",
+ "nivel": "N4",
+ "fuente_contenido": "jlptest, ficha n4-sou-da-1, contraste con そうに／そうな («ふるそうだ / ふりそうだ»)"
+}

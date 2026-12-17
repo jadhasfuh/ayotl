@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Kanji",
+  "gancho": {
+   "linea1": "Casi gemelos",
+   "linea2": "pero uno lleva puntito",
+   "voz": "Son casi gemelos, pero uno lleva un puntito arriba."
+  },
+  "a": {
+   "forma": "万",
+   "forma_voz": "まん。",
+   "regla": "Diez mil",
+   "nota": "sin punto arriba",
+   "ej": "この 時計[とけい]は<わ> {一万[いちまん]}円[えん]です。",
+   "es": "Este reloj cuesta diez mil yenes.",
+   "explica": "es diez mil. No lleva punto arriba.",
+   "pie": "万 (まん) es diez mil; no lleva punto arriba:"
+  },
+  "b": {
+   "forma": "方",
+   "forma_voz": "ほう。",
+   "regla": "Lado, dirección",
+   "nota": "con un puntito arriba",
+   "ej": "駅[えき]の {方[ほう]}へ<え> 歩[ある]きます。",
+   "es": "Camino hacia la estación.",
+   "explica": "es lado, o dirección, y lleva un puntito arriba.",
+   "pie": "方 (ほう) es lado o dirección; lleva un puntito arriba:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Son casi gemelos, pero uno lleva un puntito arriba."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "このとけいわいちまんえんです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "まん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es diez mil. No lleva punto arriba."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "えきのほうえあるきます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ほう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es lado, o dirección, y lleva un puntito arriba."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Sin punto:",
+     "despues": 0.15
+    },
+    {
+     "texto": "まん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "con punto:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ほう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿万 o 方? Son casi gemelos, pero uno lleva un puntito arriba.\n\n万 (まん) es diez mil; no lleva punto arriba:\nこの時計(とけい)は一万(いちまん)円(えん)です。 Este reloj cuesta diez mil yenes.\n\n方 (ほう) es lado o dirección; lleva un puntito arriba:\n駅(えき)の方(ほう)へ歩(ある)きます。 Camino hacia la estación.\n\nGuárdalo para repasar. 方 también se lee かた: あの方, «aquella persona», con respeto. Más kanji en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #kanji #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-40.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-15",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 万 (4401) y 方 (4211, ほう), los dos N5"
+}

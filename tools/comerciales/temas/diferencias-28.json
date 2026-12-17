@@ -1,0 +1,136 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Adverbios",
+  "gancho": {
+   "linea1": "Las dos van con negativo",
+   "linea2": "pero cambia cuánto",
+   "voz": "Las dos van con un verbo en negativo, pero cambia cuánto."
+  },
+  "a": {
+   "forma": "あまり",
+   "regla": "No mucho",
+   "nota": "un poco, sí",
+   "ej": "肉[にく]は<わ> {あまり} 食[た]べません。",
+   "es": "No como mucha carne.",
+   "explica": "es no mucho: un poco, sí.",
+   "pie": "あまり con negativo es «no mucho»:"
+  },
+  "b": {
+   "forma": "全然[ぜんぜん]",
+   "forma_voz": "ぜんぜん。",
+   "regla": "Nada, en absoluto",
+   "nota": "cero, ni un poco",
+   "ej": "肉[にく]は<わ> {全然[ぜんぜん]} 食[た]べません。",
+   "es": "No como nada de carne.",
+   "explica": "es nada: cero, ni un poco.",
+   "pie": "全然 con negativo es «nada, en absoluto»:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos van con un verbo en negativo, pero cambia cuánto."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "にくわあまりたべません。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "あまり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es no mucho: un poco, sí."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "にくわぜんぜんたべません。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ぜんぜん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es nada: cero, ni un poco."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Un poco:",
+     "despues": 0.15
+    },
+    {
+     "texto": "あまり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "nada:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ぜんぜん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿あまり o 全然? Las dos van con un verbo en negativo, pero cambia cuánto.\n\nあまり con negativo es «no mucho»:\n肉(にく)はあまり食(た)べません。 No como mucha carne.\n\n全然 con negativo es «nada, en absoluto»:\n肉(にく)は全然(ぜんぜん)食(た)べません。 No como nada de carne.\n\nGuárdalo para repasar. Y para «a veces», ときどき, sin negativo. Más en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-28.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-03",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "jlptest, ficha n4-amari-nai, contraste con 全然〜ない («no mucho / nada en absoluto»)"
+}

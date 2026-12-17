@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Empiezan igual",
+   "linea2": "pero una prohíbe",
+   "voz": "Las dos empiezan igual, pero una da permiso y la otra lo prohíbe."
+  },
+  "a": {
+   "forma": "〜てもいい",
+   "forma_voz": "てもいい。",
+   "regla": "Se puede",
+   "nota": "das permiso",
+   "ej": "ここで 写真[しゃしん]を 撮[と]っ{ても いいです}。",
+   "es": "Aquí se pueden tomar fotos.",
+   "explica": "da permiso: se puede.",
+   "pie": "〜てもいい da permiso, «se puede»:"
+  },
+  "b": {
+   "forma": "〜てはいけない",
+   "forma_voz": "てわ いけない。",
+   "regla": "No se puede",
+   "nota": "está prohibido",
+   "ej": "ここで 写真[しゃしん]を 撮[と]っ{ては<わ> いけません}。",
+   "es": "Aquí no se pueden tomar fotos.",
+   "explica": "lo prohíbe: no se puede.",
+   "pie": "〜てはいけない lo prohíbe, «no se puede»:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos empiezan igual, pero una da permiso y la otra lo prohíbe."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "ここでしゃしんをとってもいいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てもいい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "da permiso: se puede."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ここでしゃしんをとってわいけません。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "てわ いけない。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "lo prohíbe: no se puede."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Se puede:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てもいい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "no se puede:",
+     "despues": 0.15
+    },
+    {
+     "texto": "てわ いけない。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿〜てもいい o 〜てはいけない? Empiezan igual, pero una da permiso y la otra lo prohíbe.\n\n〜てもいい da permiso, «se puede»:\nここで写真(しゃしん)を撮(と)ってもいいです。 Aquí se pueden tomar fotos.\n\n〜てはいけない lo prohíbe, «no se puede»:\nここで写真(しゃしん)を撮(と)ってはいけません。 Aquí no se pueden tomar fotos.\n\nGuárdalo para repasar. A 「〜てもいいですか」 se puede contestar 「はい、どうぞ」. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-25.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-31",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-temo-ii-desu y n5-te-wa-ikenai («すってもいいです / すってはいけません»)"
+}

@@ -1,0 +1,100 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "心",
+  "nivel": "N4",
+  "kun": "こころ",
+  "on": "シン",
+  "significado": "corazón, mente",
+  "dibujo": "corazon",
+  "palabras": [
+   {
+    "id": 1599,
+    "jp": "心[こころ]",
+    "es": "corazón, mente"
+   },
+   {
+    "id": 2316,
+    "jp": "心配[しんぱい]",
+    "es": "preocupación"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un corazón:",
+     "despues": 0.2
+    },
+    {
+     "texto": "el de verdad, el que late en el pecho.",
+     "despues": 0.4,
+     "parte": "corazon"
+    },
+    {
+     "texto": "Con los siglos se simplificó mucho, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa corazón, y también mente, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "こころ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee shin, como en preocupación:",
+     "despues": 0.25
+    },
+    {
+     "texto": "しんぱい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 心 (こころ, シン), corazón, mente.\n\nEs el dibujo de un corazón, el que late en el pecho. Con los siglos se simplificó tanto que hoy son cuatro trazos.\n\n心(こころ): corazón, mente\n心配(しんぱい): preocupación\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-32.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-07",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/心 (字源): 「象形。心臓を象る」",
+  "en.wiktionary.org/wiki/心, Glyph origin: «Pictogram (象形) – a heart, now highly stylized»"
+ ]
+}

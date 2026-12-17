@@ -1,0 +1,136 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Querer una cosa",
+   "linea2": "o querer hacer algo",
+   "voz": "Querer una cosa, o querer hacer algo: en japonés son dos formas."
+  },
+  "a": {
+   "forma": "ほしい",
+   "regla": "Quiero una cosa",
+   "nota": "con un sustantivo: が",
+   "ej": "新[あたら]しい 靴[くつ]が {ほしい}です。",
+   "es": "Quiero unos zapatos nuevos.",
+   "explica": "es querer una cosa.",
+   "pie": "ほしい es querer una cosa (va con が):"
+  },
+  "b": {
+   "forma": "〜たい",
+   "forma_voz": "たい。",
+   "regla": "Quiero hacer algo",
+   "nota": "con la raíz del verbo",
+   "ej": "新[あたら]しい 靴[くつ]を 買[か]い{たい}です。",
+   "es": "Quiero comprar unos zapatos nuevos.",
+   "explica": "es querer hacer algo.",
+   "pie": "〜たい es querer hacer algo (con la raíz del verbo):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Querer una cosa, o querer hacer algo: en japonés son dos formas."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "あたらしいくつがほしいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ほしい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es querer una cosa."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "あたらしいくつをかいたいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "たい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es querer hacer algo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Una cosa:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ほしい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "una acción:",
+     "despues": 0.15
+    },
+    {
+     "texto": "たい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿ほしい o 〜たい? Querer una cosa, o querer hacer algo: en japonés son dos formas.\n\nほしい es querer una cosa (va con が):\n新(あたら)しい靴(くつ)がほしいです。 Quiero unos zapatos nuevos.\n\n〜たい es querer hacer algo (con la raíz del verbo):\n新(あたら)しい靴(くつ)を買(か)いたいです。 Quiero comprar unos zapatos nuevos.\n\nGuárdalo para repasar. Y si quieres que lo haga otra persona: 〜てほしい. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-46.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-21",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, ficha n5-ga-hoshii, contraste con たい («くつがほしい / くつをかいたい»)"
+}

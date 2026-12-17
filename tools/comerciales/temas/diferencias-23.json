@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Las dos se leen はやい",
+   "linea2": "pero no son lo mismo",
+   "voz": "Las dos se leen igual, pero no significan lo mismo."
+  },
+  "a": {
+   "forma": "早い",
+   "forma_voz": "はやい。",
+   "regla": "Temprano",
+   "nota": "la hora, el momento",
+   "ej": "今日[きょう]は<わ> {早[はや]く} 寝[ね]ます。",
+   "es": "Hoy me voy a dormir temprano.",
+   "explica": "es temprano: habla de la hora.",
+   "pie": "早い es temprano: habla de la hora:"
+  },
+  "b": {
+   "forma": "速い",
+   "forma_voz": "はやい。",
+   "regla": "Rápido",
+   "nota": "la velocidad",
+   "ej": "新幹線[しんかんせん]は<わ> とても {速[はや]い}です。",
+   "es": "El tren bala es muy rápido.",
+   "explica": "es rápido: habla de la velocidad.",
+   "pie": "速い es rápido: habla de la velocidad:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se leen igual, pero no significan lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "きょうわはやくねます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "はやい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es temprano: habla de la hora."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "しんかんせんわとてもはやいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "はやい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es rápido: habla de la velocidad."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "La hora:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はやい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "la velocidad:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はやい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Mismo sonido, otro kanji. Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿早い o 速い? Las dos se leen はやい, pero no son lo mismo.\n\n早い es temprano: habla de la hora:\n今日(きょう)は早(はや)く寝(ね)ます。 Hoy me voy a dormir temprano.\n\n速い es rápido: habla de la velocidad:\n新幹線(しんかんせん)はとても速(はや)いです。 El tren bala es muy rápido.\n\nGuárdalo para repasar. Es como 暑い y 熱い: mismo sonido, otro kanji. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-23.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-29",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 早い (3816) y 速い (3817), los dos N5"
+}

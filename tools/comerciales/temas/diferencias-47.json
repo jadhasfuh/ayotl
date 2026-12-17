@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Las dos se leen はじめて",
+   "linea2": "y se confunden al escribir",
+   "voz": "Las dos se leen igual, y se confunden mucho al escribir."
+  },
+  "a": {
+   "forma": "初めて",
+   "forma_voz": "はじめて。",
+   "regla": "Por primera vez",
+   "nota": "algo que nunca pasó",
+   "ej": "日本[にほん]は<わ> {初[はじ]めて}です。",
+   "es": "Es mi primera vez en Japón.",
+   "explica": "es por primera vez.",
+   "pie": "初めて es «por primera vez»:"
+  },
+  "b": {
+   "forma": "始めて",
+   "forma_voz": "はじめて。",
+   "regla": "Empezar, en forma て",
+   "nota": "de 始める",
+   "ej": "日本語[にほんご]を {始[はじ]めて}、 一年[いちねん]です。",
+   "es": "Empecé japonés hace un año.",
+   "explica": "es empezar, en forma te.",
+   "pie": "始めて es la forma て de 始める, «empezar»:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se leen igual, y se confunden mucho al escribir."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "にほんわはじめてです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "はじめて。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es por primera vez."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "にほんごをはじめて、いちねんです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "はじめて。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es empezar, en forma te."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Por primera vez:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はじめて。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "empezar:",
+     "despues": 0.15
+    },
+    {
+     "texto": "はじめて。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Mismo sonido, otro kanji. Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿初めて o 始めて? Las dos se leen はじめて, y se confunden mucho al escribir.\n\n初めて es «por primera vez»:\n日本(にほん)は初(はじ)めてです。 Es mi primera vez en Japón.\n\n始めて es la forma て de 始める, «empezar»:\n日本語(にほんご)を始(はじ)めて、一年(いちねん)です。 Empecé japonés hace un año.\n\nGuárdalo para repasar. Y en 初めまして, «mucho gusto», va 初: es la primera vez que se ven. Más vocabulario en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-47.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-22",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "banco de jlptest: 初めて (3738, N5) y 始める (3740, N4)"
+}

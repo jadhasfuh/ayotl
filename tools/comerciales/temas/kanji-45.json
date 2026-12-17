@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "食",
+  "nivel": "N5",
+  "kun": "た(べる)",
+  "on": "ショク",
+  "significado": "comer",
+  "dibujo": "comida",
+  "palabras": [
+   {
+    "id": 2864,
+    "jp": "食[た]べる",
+    "es": "comer"
+   },
+   {
+    "id": 2242,
+    "jp": "食堂[しょくどう]",
+    "es": "comedor"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Se suele contar que es una olla con su tapa.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero lo de arriba es una boca abierta,",
+     "despues": 0.15,
+     "parte": "boca"
+    },
+    {
+     "texto": "sobre un plato lleno de comida.",
+     "despues": 0.4,
+     "parte": "comida"
+    },
+    {
+     "texto": "Comer. Con los siglos quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa comer, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "たべる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee shoku, como en comedor:",
+     "despues": 0.25
+    },
+    {
+     "texto": "しょくどう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 食 (たべる, ショク), comer.\n\nSe suele contar que es una olla con su tapa. Pero lo de arriba es una boca abierta, sobre un plato lleno de comida: comer.\n\n食べる(たべる): comer\n食堂(しょくどう): comedor\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-45.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-20",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/食 (字源): 「会意。「亼」（口）+「皀」（たべものを盛った食器）」; descarta que 亼 sea la tapa del recipiente (「誤った解釈」)",
+  "en.wiktionary.org/wiki/食, Glyph origin: «Ideogrammic compound (會意): 亼 (“mouth”) + 皀 (“a bowl of rice on a stand”)»"
+ ]
+}

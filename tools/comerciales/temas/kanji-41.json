@@ -1,0 +1,109 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "母",
+  "nivel": "N5",
+  "kun": "はは",
+  "on": "ボ",
+  "significado": "madre",
+  "dibujo": "madre",
+  "palabras": [
+   {
+    "id": 3808,
+    "jp": "母[はは]",
+    "es": "mi mamá"
+   },
+   {
+    "id": 524,
+    "jp": "お母[かあ]さん",
+    "es": "mamá"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una mujer arrodillada,",
+     "despues": 0.15,
+     "parte": "mujer"
+    },
+    {
+     "texto": "con dos puntos.",
+     "despues": 0.25,
+     "parte": "puntos"
+    },
+    {
+     "texto": "Se suele contar que son el pecho de una madre,",
+     "despues": 0.15
+    },
+    {
+     "texto": "pero eran sólo marcas, para no confundirlo con mujer.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Mi mamá, cuando hablo de ella, se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "はは。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y para llamarla, o para la mamá de otro:",
+     "despues": 0.25
+    },
+    {
+     "texto": "おかあさん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 母 (はは, ボ), madre.\n\nEs 女, una mujer arrodillada, con dos puntos. Se suele contar que son el pecho de una madre, pero eran marcas para no confundirlo con 女.\n\n母(はは): mi mamá\nお母さん(おかあさん): mamá\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-41.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-16",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/母 (字源): 「象形」: 「女」 (una mujer arrodillada) con dos puntos añadidos; leerlos como pechos es un 「誤った分析」",
+  "en.wiktionary.org/wiki/母, Glyph origin: «Differentiated form of 女 with the addition of distinguishing dots»"
+ ]
+}

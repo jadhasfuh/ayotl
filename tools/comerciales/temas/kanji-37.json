@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "鳥",
+  "nivel": "N4",
+  "kun": "とり",
+  "on": "チョウ",
+  "significado": "pájaro, ave",
+  "dibujo": "pajaro",
+  "palabras": [
+   {
+    "id": 3409,
+    "jp": "鳥[とり]",
+    "es": "pájaro"
+   },
+   {
+    "id": 1643,
+    "jp": "小鳥[ことり]",
+    "es": "pajarito"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un pájaro, visto de lado:",
+     "despues": 0.2
+    },
+    {
+     "texto": "la cabeza,",
+     "despues": 0.15,
+     "parte": "cabeza"
+    },
+    {
+     "texto": "y la cola larga, colgando.",
+     "despues": 0.4,
+     "parte": "cola"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa pájaro, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "とり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y un pajarito se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ことり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 鳥 (とり, チョウ), pájaro, ave.\n\nEs un pájaro visto de lado, con la cabeza arriba y la cola larga, colgando.\n\n鳥(とり): pájaro, ave\n小鳥(ことり): pajarito\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-37.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-12",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/鳥 (字源): 「象形。鳥の姿を象る」",
+  "en.wiktionary.org/wiki/鳥, Glyph origin: «Pictogram (象形): a bird with a dangling tail»"
+ ]
+}

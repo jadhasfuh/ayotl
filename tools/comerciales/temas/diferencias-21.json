@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Kanji",
+  "gancho": {
+   "linea1": "Se parecen mucho",
+   "linea2": "pero son lo contrario",
+   "voz": "Se parecen mucho, pero son justo lo contrario."
+  },
+  "a": {
+   "forma": "右",
+   "forma_voz": "みぎ。",
+   "regla": "Derecha",
+   "nota": "abajo, un cuadrito: 口",
+   "ej": "あの 角[かど]を {右[みぎ]}に 曲[ま]がって ください。",
+   "es": "En esa esquina, da vuelta a la derecha.",
+   "explica": "es derecha: abajo lleva un cuadrito.",
+   "pie": "右 (みぎ) es derecha; abajo lleva un cuadrito, 口:"
+  },
+  "b": {
+   "forma": "左",
+   "forma_voz": "ひだり。",
+   "regla": "Izquierda",
+   "nota": "abajo, 工: I de izquierda",
+   "ej": "あの 角[かど]を {左[ひだり]}に 曲[ま]がって ください。",
+   "es": "En esa esquina, da vuelta a la izquierda.",
+   "explica": "es izquierda. Truco: abajo lleva algo que parece una I mayúscula. I, de izquierda.",
+   "pie": "左 (ひだり) es izquierda; abajo lleva 工, que parece una I, de izquierda:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Se parecen mucho, pero son justo lo contrario."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "あのかどをみぎにまがってください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "みぎ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es derecha: abajo lleva un cuadrito."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "あのかどをひだりにまがってください。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ひだり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es izquierda. Truco: abajo lleva algo que parece una I mayúscula. I, de izquierda."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Con cuadrito:",
+     "despues": 0.15
+    },
+    {
+     "texto": "みぎ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "con la I:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ひだり。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿右 o 左? Se parecen mucho, pero son justo lo contrario.\n\n右 (みぎ) es derecha; abajo lleva un cuadrito, 口:\nあの角(かど)を右(みぎ)に曲(ま)がってください。 En esa esquina, da vuelta a la derecha.\n\n左 (ひだり) es izquierda; abajo lleva 工, que parece una I, de izquierda:\nあの角(かど)を左(ひだり)に曲(ま)がってください。 En esa esquina, da vuelta a la izquierda.\n\nGuárdalo para repasar. Truco: el 工 de 左 parece una I, de izquierda. Más kanji en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #kanji #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-21.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-27",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 右 (4423) y 左 (3912), los dos N5"
+}

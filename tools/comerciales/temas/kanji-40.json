@@ -1,0 +1,101 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "土",
+  "nivel": "N5",
+  "kun": "つち",
+  "on": "ド・ト",
+  "significado": "tierra",
+  "dibujo": "monton",
+  "palabras": [
+   {
+    "id": 3091,
+    "jp": "土[つち]",
+    "es": "tierra"
+   },
+   {
+    "id": 102701,
+    "jp": "土曜日[どようび]",
+    "es": "sábado"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un montón de tierra",
+     "despues": 0.15,
+     "parte": "monton"
+    },
+    {
+     "texto": "sobre el suelo.",
+     "despues": 0.4,
+     "parte": "suelo"
+    },
+    {
+     "texto": "Con los siglos, el montón se volvió una cruz, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa tierra, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "つち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee do, como en sábado:",
+     "despues": 0.25
+    },
+    {
+     "texto": "どようび。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 土 (つち, ド), tierra.\n\nEs un montón de tierra sobre el suelo. La raya larga de abajo es el suelo.\n\n土(つち): tierra\n土曜日(どようび): sábado\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-40.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-15",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/土 (字源): 「象形。地面の上の土塊を象る」",
+  "en.wiktionary.org/wiki/土, Glyph origin: «Pictogram (象形): a mound of earth»"
+ ]
+}

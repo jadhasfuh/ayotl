@@ -1,0 +1,101 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "立",
+  "nivel": "N4",
+  "kun": "た(つ)",
+  "on": "リツ",
+  "significado": "ponerse de pie",
+  "dibujo": "depie",
+  "palabras": [
+   {
+    "id": 2830,
+    "jp": "立[た]つ",
+    "es": "ponerse de pie"
+   },
+   {
+    "id": 102805,
+    "jp": "役[やく]に立[た]つ",
+    "es": "ser útil"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una persona, de frente,",
+     "despues": 0.15,
+     "parte": "persona"
+    },
+    {
+     "texto": "de pie sobre el suelo.",
+     "despues": 0.4,
+     "parte": "suelo"
+    },
+    {
+     "texto": "Con los siglos se simplificó, pero sigue de pie, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Ponerse de pie se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "たつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y ser útil se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "やくにたつ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 立 (たつ, リツ), ponerse de pie.\n\nEs 大, una persona de frente, de pie sobre una línea: el suelo.\n\n立つ(たつ): ponerse de pie\n役に立つ(やくにたつ): ser útil\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-43.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-18",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/立 (字源): 「会意。「大（人）」+「－（地面）」。人が地面に立っている様を象る」",
+  "en.wiktionary.org/wiki/立, Glyph origin: «Pictogram (象形) – a person standing on the ground»"
+ ]
+}

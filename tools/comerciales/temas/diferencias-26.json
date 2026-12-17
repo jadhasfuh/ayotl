@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Se escriben igual",
+   "linea2": "pero no se leen igual",
+   "voz": "Se escriben igual, pero no se leen igual. Y hoy es el día perfecto para aprenderlo."
+  },
+  "a": {
+   "forma": "一日[ついたち]",
+   "forma_voz": "ついたち。",
+   "regla": "El día primero",
+   "nota": "el 1 de cada mes",
+   "ej": "一月[いちがつ] {一日[ついたち]}は<わ> 休[やす]みです。",
+   "es": "El 1 de enero es día libre.",
+   "explica": "es el día primero del mes, como hoy.",
+   "pie": "一日 (ついたち) es el día primero del mes:"
+  },
+  "b": {
+   "forma": "一日[いちにち]",
+   "forma_voz": "いちにち。",
+   "regla": "Un día",
+   "nota": "veinticuatro horas",
+   "ej": "{一日[いちにち]}に 三回[さんかい] 歯[は]を 磨[みが]きます。",
+   "es": "Me lavo los dientes tres veces al día.",
+   "explica": "es un día entero, de veinticuatro horas.",
+   "pie": "一日 (いちにち) es un día, de veinticuatro horas:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Se escriben igual, pero no se leen igual. Y hoy es el día perfecto para aprenderlo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "いちがつついたちわやすみです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ついたち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es el día primero del mes, como hoy."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "いちにちにさんかいはをみがきます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "いちにち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es un día entero, de veinticuatro horas."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "El día primero:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ついたち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "un día:",
+     "despues": 0.15
+    },
+    {
+     "texto": "いちにち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Feliz año nuevo. Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más vocabulario en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿ついたち o いちにち? 一日 se escribe igual, pero no se lee igual. Y hoy, 1 de enero, es el día perfecto para aprenderlo.\n\n一日 (ついたち) es el día primero del mes:\n一月(いちがつ)一日(ついたち)は休(やす)みです。 El 1 de enero es día libre.\n\n一日 (いちにち) es un día, de veinticuatro horas:\n一日(いちにち)に三回(さんかい)歯(は)を磨(みが)きます。 Me lavo los dientes tres veces al día.\n\nGuárdalo para repasar. Y del 2 al 10 también tienen su lectura: ふつか, みっか, よっか… ¡Feliz año nuevo! Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-26.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-01",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 一日 (3040, ついたち, N5); いちにち, «un día», con los mismos kanji"
+}

@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "牛",
+  "nivel": "N4",
+  "kun": "うし",
+  "on": "ギュウ",
+  "significado": "vaca",
+  "dibujo": "vaca",
+  "palabras": [
+   {
+    "id": 366,
+    "jp": "牛[うし]",
+    "es": "vaca"
+   },
+   {
+    "id": 1166,
+    "jp": "牛乳[ぎゅうにゅう]",
+    "es": "leche"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es la cabeza de una vaca:",
+     "despues": 0.2
+    },
+    {
+     "texto": "arriba, los cuernos,",
+     "despues": 0.15,
+     "parte": "cuernos"
+    },
+    {
+     "texto": "y a los lados, las orejas.",
+     "despues": 0.4,
+     "parte": "orejas"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa vaca, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "うし。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee gyuu, como en leche:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ぎゅうにゅう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 牛 (うし, ギュウ), vaca.\n\nEs la cabeza de una vaca vista de frente: arriba, los cuernos, y a los lados, las orejas.\n\n牛(うし): vaca\n牛乳(ぎゅうにゅう): leche\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-31.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-06",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/牛 (字源): 「象形。牛の頭を象る」; la explicación del 説文解字 (cuernos, cabeza, lomo y cola) es 「誤った分析」",
+  "en.wiktionary.org/wiki/牛, Glyph origin: «Pictogram (象形) of a bull’s head, with two horns and two ears»"
+ ]
+}

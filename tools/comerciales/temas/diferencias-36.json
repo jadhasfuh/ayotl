@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Aprender y estudiar",
+   "linea2": "no se usan igual",
+   "voz": "Aprender y estudiar: en japonés no se usan igual."
+  },
+  "a": {
+   "forma": "習う",
+   "forma_voz": "ならう。",
+   "regla": "Aprender de alguien",
+   "nota": "con maestro: に",
+   "ej": "先生[せんせい]に ピアノを {習[なら]って} います。",
+   "es": "Tomo clases de piano con un maestro.",
+   "explica": "es aprender de alguien, con un maestro.",
+   "pie": "習う es aprender de alguien, con maestro (de quién, con に):"
+  },
+  "b": {
+   "forma": "勉強する",
+   "forma_voz": "べんきょうする。",
+   "regla": "Estudiar",
+   "nota": "por tu cuenta",
+   "ej": "図書館[としょかん]で 日本語[にほんご]を {勉強[べんきょう]します}。",
+   "es": "Estudio japonés en la biblioteca.",
+   "explica": "es estudiar, muchas veces por tu cuenta y con esfuerzo.",
+   "pie": "勉強する es estudiar, muchas veces por tu cuenta y con esfuerzo:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Aprender y estudiar: en japonés no se usan igual."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "せんせいにピアノをならっています。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ならう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es aprender de alguien, con un maestro."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "としょかんでにほんごをべんきょうします。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "べんきょうする。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es estudiar, muchas veces por tu cuenta y con esfuerzo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Con maestro:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ならう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "por tu cuenta:",
+     "despues": 0.15
+    },
+    {
+     "texto": "べんきょうする。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿習う o 勉強する? Aprender y estudiar: en japonés no se usan igual.\n\n習う es aprender de alguien, con maestro (de quién, con に):\n先生(せんせい)にピアノを習(なら)っています。 Tomo clases de piano con un maestro.\n\n勉強する es estudiar, muchas veces por tu cuenta y con esfuerzo:\n図書館(としょかん)で日本語(にほんご)を勉強(べんきょう)します。 Estudio japonés en la biblioteca.\n\nGuárdalo para repasar. Por eso se dice ピアノを習う, pero 試験の勉強をする. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-36.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-11",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 習う (3506) y 勉強 (4200), los dos N5"
+}

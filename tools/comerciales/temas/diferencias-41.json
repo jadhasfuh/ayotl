@@ -1,0 +1,135 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos son «pero»",
+   "linea2": "pero van en otro lugar",
+   "voz": "Las dos se traducen «pero», pero no van en el mismo lugar."
+  },
+  "a": {
+   "forma": "でも",
+   "regla": "Al principio",
+   "nota": "empieza otra frase",
+   "ej": "高[たか]いです。 {でも}、 おいしいです。",
+   "es": "Es caro. Pero está rico.",
+   "explica": "va al principio: empieza una frase nueva.",
+   "pie": "でも va al principio y empieza una frase nueva:"
+  },
+  "b": {
+   "forma": "けど",
+   "regla": "En medio",
+   "nota": "une las dos partes",
+   "ej": "高[たか]い{けど}、 おいしいです。",
+   "es": "Es caro, pero está rico.",
+   "explica": "va en medio: une las dos partes en una sola frase.",
+   "pie": "けど va en medio y une las dos partes en una sola frase:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos se traducen «pero», pero no van en el mismo lugar."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "たかいです。でも、おいしいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "でも。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "va al principio: empieza una frase nueva."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "たかいけど、おいしいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "けど。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "va en medio: une las dos partes en una sola frase."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Frase nueva:",
+     "despues": 0.15
+    },
+    {
+     "texto": "でも。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "en la misma frase:",
+     "despues": 0.15
+    },
+    {
+     "texto": "けど。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿でも o けど? Las dos se traducen «pero», pero no van en el mismo lugar.\n\nでも va al principio y empieza una frase nueva:\n高(たか)いです。でも、おいしいです。 Es caro. Pero está rico.\n\nけど va en medio y une las dos partes en una sola frase:\n高(たか)いけど、おいしいです。 Es caro, pero está rico.\n\nGuárdalo para repasar. En tono más formal: しかし y けれども. Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-41.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-16",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-demo y n5-kedo («高いです。でも、おいしい / 高いけど、おいしい»)"
+}

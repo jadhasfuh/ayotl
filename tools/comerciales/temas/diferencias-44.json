@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Verbos",
+  "gancho": {
+   "linea1": "Despertarte tú",
+   "linea2": "o despertar a alguien",
+   "voz": "Despertarte tú, o despertar a alguien: no es el mismo verbo."
+  },
+  "a": {
+   "forma": "起きる",
+   "forma_voz": "おきる。",
+   "regla": "Despertarse",
+   "nota": "tú mismo",
+   "ej": "毎朝[まいあさ] 七時[しちじ]に {起[お]きます}。",
+   "es": "Me levanto a las siete todas las mañanas.",
+   "explica": "es despertarte, o levantarte, tú mismo.",
+   "pie": "起きる es despertarse o levantarse uno mismo:"
+  },
+  "b": {
+   "forma": "起こす",
+   "forma_voz": "おこす。",
+   "regla": "Despertar a alguien",
+   "nota": "a quién: を",
+   "ej": "母[はは]が 私[わたし]を {起[お]こしました}。",
+   "es": "Mi mamá me despertó.",
+   "explica": "es despertar a otra persona.",
+   "pie": "起こす es despertar a otra persona (a quién, con を):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Despertarte tú, o despertar a alguien: no es el mismo verbo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "まいあさしちじにおきます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "おきる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es despertarte, o levantarte, tú mismo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "ははがわたしをおこしました。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "おこす。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es despertar a otra persona."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Tú mismo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "おきる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "a alguien:",
+     "despues": 0.15
+    },
+    {
+     "texto": "おこす。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿起きる o 起こす? Despertarte tú, o despertar a alguien: no es el mismo verbo.\n\n起きる es despertarse o levantarse uno mismo:\n毎朝(まいあさ)七時(しちじ)に起(お)きます。 Me levanto a las siete todas las mañanas.\n\n起こす es despertar a otra persona (a quién, con を):\n母(はは)が私(わたし)を起(お)こしました。 Mi mamá me despertó.\n\nGuárdalo para repasar. 起こす también es «causar»: 事故を起こす, causar un accidente. Más en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-44.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-19",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "banco de jlptest: 起きる (537, N5) y 起こす (102744, N4); ficha 他動詞・自動詞"
+}

@@ -1,0 +1,100 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "北",
+  "nivel": "N5",
+  "kun": "きた",
+  "on": "ホク",
+  "significado": "norte",
+  "dibujo": "espaldas",
+  "palabras": [
+   {
+    "id": 1101,
+    "jp": "北[きた]",
+    "es": "norte"
+   },
+   {
+    "id": 911306,
+    "jp": "北口[きたぐち]",
+    "es": "salida norte"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo son dos personas,",
+     "despues": 0.15,
+     "parte": "personas"
+    },
+    {
+     "texto": "de espaldas una a la otra.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Se usó para decir norte porque sonaba parecido, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa norte, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "きた。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y la salida norte de una estación se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "きたぐち。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 北 (きた, ホク), norte.\n\nSon dos personas de espaldas una a la otra. Se usó para decir «norte» porque sonaba parecido.\n\n北(きた): norte\n北口(きたぐち): salida norte (de una estación)\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-39.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-14",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/北 (字源): 「象形。人がふたり背を向け合った形」; luego 仮借 para «norte»",
+  "en.wiktionary.org/wiki/北, Glyph origin: «Ideogrammic compound (會意) – two men back to back»"
+ ]
+}

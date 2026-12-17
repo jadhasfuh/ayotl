@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Un kanji de diferencia",
+   "linea2": "y ya no es la misma hora",
+   "voz": "Sólo un kanji de diferencia, y ya no hablas de lo mismo."
+  },
+  "a": {
+   "forma": "三時[さんじ]",
+   "forma_voz": "さんじ。",
+   "regla": "Las tres",
+   "nota": "la hora del reloj",
+   "ej": "{三時[さんじ]}に 会[あ]いましょう。",
+   "es": "Veámonos a las tres.",
+   "explica": "son las tres: la hora del reloj.",
+   "pie": "三時 (さんじ) son las tres, la hora del reloj:"
+  },
+  "b": {
+   "forma": "三時間[さんじかん]",
+   "forma_voz": "さんじかん。",
+   "regla": "Tres horas",
+   "nota": "cuánto dura algo",
+   "ej": "毎日[まいにち] {三時間[さんじかん]} 勉強[べんきょう]します。",
+   "es": "Estudio tres horas todos los días.",
+   "explica": "son tres horas: cuánto dura algo.",
+   "pie": "三時間 (さんじかん) son tres horas, cuánto dura algo:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Sólo un kanji de diferencia, y ya no hablas de lo mismo."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "さんじにあいましょう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "さんじ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "son las tres: la hora del reloj."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "まいにちさんじかんべんきょうします。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "さんじかん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "son tres horas: cuánto dura algo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "La hora:",
+     "despues": 0.15
+    },
+    {
+     "texto": "さんじ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "cuánto dura:",
+     "despues": 0.15
+    },
+    {
+     "texto": "さんじかん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿三時 o 三時間? Sólo un kanji de diferencia, y ya no hablas de lo mismo.\n\n三時 (さんじ) son las tres, la hora del reloj:\n三時(さんじ)に会(あ)いましょう。 Veámonos a las tres.\n\n三時間 (さんじかん) son tres horas, cuánto dura algo:\n毎日(まいにち)三時間(さんじかん)勉強(べんきょう)します。 Estudio tres horas todos los días.\n\nGuárdalo para repasar. Y con 半: 三時半 son las tres y media. Más vocabulario en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-31.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-06",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 時 (3323) y 時間 (1885), los dos N5"
+}

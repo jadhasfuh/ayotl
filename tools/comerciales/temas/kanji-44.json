@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "半",
+  "nivel": "N5",
+  "kun": "なか(ば)",
+  "on": "ハン",
+  "significado": "mitad",
+  "dibujo": "mitad",
+  "palabras": [
+   {
+    "id": 3863,
+    "jp": "半分[はんぶん]",
+    "es": "la mitad"
+   },
+   {
+    "id": 3835,
+    "jp": "三時半[さんじはん]",
+    "es": "las tres y media"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este kanji junta dos dibujos:",
+     "despues": 0.2
+    },
+    {
+     "texto": "abajo, una vaca;",
+     "despues": 0.15,
+     "parte": "vaca"
+    },
+    {
+     "texto": "arriba, la señal de separar en dos.",
+     "despues": 0.4,
+     "parte": "separar"
+    },
+    {
+     "texto": "Partir una vaca por la mitad. Y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa mitad, y la mitad se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "はんぶん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y con la hora significa y media, como en las tres y media:",
+     "despues": 0.25
+    },
+    {
+     "texto": "さんじはん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 半 (なかば, ハン), mitad.\n\nJunta 八, «separar», y 牛, «vaca»: partir una vaca por la mitad.\n\n半分(はんぶん): la mitad\n三時半(さんじはん): las tres y media\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-44.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-19",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/半 (字源): 「会意。「八」+「牛」」",
+  "en.wiktionary.org/wiki/半, Glyph origin: «Ideogrammic compound (會意): 八 (“to divide”) + 牛 (“cow”) – to cut a cow into two halves»"
+ ]
+}

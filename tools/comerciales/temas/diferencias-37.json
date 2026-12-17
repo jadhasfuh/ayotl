@@ -1,0 +1,136 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Muy o demasiado",
+   "linea2": "no es lo mismo",
+   "voz": "Muy, o demasiado: no es lo mismo, y en la tienda se nota."
+  },
+  "a": {
+   "forma": "とても",
+   "regla": "Muy",
+   "nota": "sin queja",
+   "ej": "この かばんは<わ> {とても} 高[たか]いです。",
+   "es": "Esta bolsa es muy cara.",
+   "explica": "es muy, sin quejarse.",
+   "pie": "とても es «muy», sin queja:"
+  },
+  "b": {
+   "forma": "〜すぎる",
+   "forma_voz": "すぎる。",
+   "regla": "Demasiado",
+   "nota": "pasa del límite: queja",
+   "ej": "この かばんは<わ> 高[たか]{すぎます}。",
+   "es": "Esta bolsa es demasiado cara.",
+   "explica": "es demasiado: pasa del límite, y lleva queja.",
+   "pie": "〜すぎる es «demasiado», y lleva queja (va pegado: 高すぎる):"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Muy, o demasiado: no es lo mismo, y en la tienda se nota."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "このかばんわとてもたかいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "とても。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es muy, sin quejarse."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "このかばんわたかすぎます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "すぎる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es demasiado: pasa del límite, y lleva queja."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Muy:",
+     "despues": 0.15
+    },
+    {
+     "texto": "とても。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "demasiado:",
+     "despues": 0.15
+    },
+    {
+     "texto": "すぎる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿とても o 〜すぎる? Muy, o demasiado: no es lo mismo, y en la tienda se nota.\n\nとても es «muy», sin queja:\nこのかばんはとても高(たか)いです。 Esta bolsa es muy cara.\n\n〜すぎる es «demasiado», y lleva queja (va pegado: 高すぎる):\nこのかばんは高(たか)すぎます。 Esta bolsa es demasiado cara.\n\nGuárdalo para repasar. Con verbos también: 食べすぎた, «comí de más». Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-37.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-12",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-totemo y n5-sugiru («とても高い / 高すぎる»)"
+}

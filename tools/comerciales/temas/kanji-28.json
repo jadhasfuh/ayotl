@@ -1,0 +1,157 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "上",
+  "nivel": "N5",
+  "kun": "うえ",
+  "on": "ジョウ",
+  "significado": "arriba",
+  "dibujo": "encima",
+  "palabras": [
+   {
+    "id": 345,
+    "jp": "上[うえ]",
+    "es": "arriba"
+   },
+   {
+    "id": 2197,
+    "jp": "上手[じょうず]",
+    "es": "hábil"
+   }
+  ],
+  "remate": {
+   "titulo": "Y con la marca abajo…",
+   "kanji": [
+    [
+     "上",
+     "うえ",
+     "arriba"
+    ],
+    [
+     "下",
+     "した",
+     "abajo"
+    ]
+   ],
+   "notas": [
+    "marca arriba",
+    "marca abajo"
+   ],
+   "voz": [
+    {
+     "texto": "Con la marca abajo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "した。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "abajo."
+    }
+   ]
+  },
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este no es el dibujo de una cosa:",
+     "despues": 0.2
+    },
+    {
+     "texto": "es una línea,",
+     "despues": 0.15,
+     "parte": "linea"
+    },
+    {
+     "texto": "con una marca encima.",
+     "despues": 0.4,
+     "parte": "marca"
+    },
+    {
+     "texto": "Encima: arriba. Con los siglos quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa arriba, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "うえ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee jou, como en hábil:",
+     "despues": 0.25
+    },
+    {
+     "texto": "じょうず。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-remate",
+   "voces": [
+    {
+     "texto": "Con la marca abajo:",
+     "despues": 0.15
+    },
+    {
+     "texto": "した。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "abajo."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 上 (うえ, ジョウ), arriba.\n\nNo es el dibujo de una cosa, sino una idea: una línea con una marca encima, para decir «arriba».\n\n上(うえ): arriba\n上手(じょうず): hábil, bueno en algo\n\nY al revés, con la marca abajo: 下(した), abajo.\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-28.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-03",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/上 (字源): 「指事。横棒の上側に印を加えたもの」",
+  "ja.wiktionary.org/wiki/下 (字源): 「指事。横棒の下側に印を加えたもの」",
+  "en.wiktionary.org/wiki/下, Glyph origin: «Ideogram (指事): short horizontal below long arc (contrast 上)»"
+ ]
+}

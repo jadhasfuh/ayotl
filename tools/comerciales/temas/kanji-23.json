@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "魚",
+  "nivel": "N4",
+  "kun": "さかな",
+  "on": "ギョ",
+  "significado": "pez, pescado",
+  "dibujo": "pez",
+  "palabras": [
+   {
+    "id": 1744,
+    "jp": "魚[さかな]",
+    "es": "pez, pescado"
+   },
+   {
+    "id": 1225,
+    "jp": "金魚[きんぎょ]",
+    "es": "pez de colores"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un pez:",
+     "despues": 0.2
+    },
+    {
+     "texto": "arriba, la cabeza,",
+     "despues": 0.15,
+     "parte": "cabeza"
+    },
+    {
+     "texto": "y abajo, la cola.",
+     "despues": 0.4,
+     "parte": "cola"
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa pez, y pescado, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "さかな。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee gyo, como en pez de colores:",
+     "despues": 0.25
+    },
+    {
+     "texto": "きんぎょ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 魚 (さかな, ギョ), pez, pescado.\n\nEs el dibujo de un pez, de la cabeza a la cola: arriba la cabeza, en medio el cuerpo con escamas y abajo la cola.\n\n魚(さかな): pez, pescado\n金魚(きんぎょ): pez de colores\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-23.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-29",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/魚 (字源): 「象形。魚の姿を象る」",
+  "en.wiktionary.org/wiki/魚, Glyph origin: «Pictogram (象形) – a fish»"
+ ]
+}

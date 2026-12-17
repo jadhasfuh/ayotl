@@ -1,0 +1,105 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "先",
+  "nivel": "N5",
+  "kun": "さき",
+  "on": "セン",
+  "significado": "antes, adelante",
+  "dibujo": "delante",
+  "palabras": [
+   {
+    "id": 2585,
+    "jp": "先生[せんせい]",
+    "es": "maestro"
+   },
+   {
+    "id": 102691,
+    "jp": "先週[せんしゅう]",
+    "es": "semana pasada"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este kanji junta dos dibujos:",
+     "despues": 0.2
+    },
+    {
+     "texto": "arriba, un pie;",
+     "despues": 0.15,
+     "parte": "pie"
+    },
+    {
+     "texto": "abajo, una persona.",
+     "despues": 0.4,
+     "parte": "persona"
+    },
+    {
+     "texto": "El pie va por delante: ir primero. Y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Maestro, el que nació antes, se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "せんせい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y la semana pasada:",
+     "despues": 0.25
+    },
+    {
+     "texto": "せんしゅう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 先 (さき, セン), antes, adelante.\n\nJunta un pie, arriba, y una persona, abajo: el pie que va por delante. Por eso significa «antes» y «adelante».\n\n先生(せんせい): maestro, «el que nació antes»\n先週(せんしゅう): la semana pasada\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-46.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-21",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/先 (字源): 「会意。「止」（あるいは「之」）+「人」」",
+  "en.wiktionary.org/wiki/先, Glyph origin: 會意, 止 (pie) + 儿 (persona)"
+ ]
+}

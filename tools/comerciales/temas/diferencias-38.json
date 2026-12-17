@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5·N4",
+  "tema": "Vocabulario",
+  "gancho": {
+   "linea1": "Los dos son «volver»",
+   "linea2": "pero no al mismo lugar",
+   "voz": "Los dos se traducen «volver», pero no al mismo lugar."
+  },
+  "a": {
+   "forma": "帰る",
+   "forma_voz": "かえる。",
+   "regla": "Volver a casa",
+   "nota": "a donde perteneces",
+   "ej": "六時[ろくじ]に 家[いえ]へ<え> {帰[かえ]ります}。",
+   "es": "Vuelvo a casa a las seis.",
+   "explica": "es volver a casa, o al lugar al que perteneces.",
+   "pie": "帰る es volver a casa, o al lugar al que perteneces:"
+  },
+  "b": {
+   "forma": "戻る",
+   "forma_voz": "もどる。",
+   "regla": "Volver a donde estabas",
+   "nota": "al punto de antes",
+   "ej": "すぐ 席[せき]に {戻[もど]ります}。",
+   "es": "Enseguida vuelvo a mi lugar.",
+   "explica": "es volver al punto donde estabas antes.",
+   "pie": "戻る es volver al punto donde estabas antes:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Los dos se traducen «volver», pero no al mismo lugar."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "ろくじにいええかえります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "かえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es volver a casa, o al lugar al que perteneces."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "すぐせきにもどります。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "もどる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es volver al punto donde estabas antes."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "A casa:",
+     "despues": 0.15
+    },
+    {
+     "texto": "かえる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "a donde estabas:",
+     "despues": 0.15
+    },
+    {
+     "texto": "もどる。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿帰る o 戻る? Los dos se traducen «volver», pero no al mismo lugar.\n\n帰る es volver a casa, o al lugar al que perteneces:\n六時(ろくじ)に家(いえ)へ帰(かえ)ります。 Vuelvo a casa a las seis.\n\n戻る es volver al punto donde estabas antes:\nすぐ席(せき)に戻(もど)ります。 Enseguida vuelvo a mi lugar.\n\nGuárdalo para repasar. Por eso, al salir de la oficina se dice 帰ります, y al ir un momento al baño, すぐ戻ります. Más vocabulario en jlptest.org\n\n#JLPT #N5 #N4 #japonés #日本語 #nihongo #vocabulario #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-38.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-13",
+ "hora": "14:00",
+ "nivel": "N5·N4",
+ "fuente_contenido": "banco de jlptest: 帰る (764, N5) y 戻る (4610, N4)"
+}

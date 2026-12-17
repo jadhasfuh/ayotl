@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Gramática",
+  "gancho": {
+   "linea1": "Las dos invitan",
+   "linea2": "pero no de la misma forma",
+   "voz": "Las dos sirven para invitar, pero no de la misma forma."
+  },
+  "a": {
+   "forma": "〜ませんか",
+   "forma_voz": "ませんか。",
+   "regla": "Invitas y preguntas",
+   "nota": "el otro decide",
+   "ej": "一緒[いっしょ]に 映画[えいが]を 見[み]{ませんか}。",
+   "es": "¿No quieres ver una película conmigo?",
+   "explica": "invita, y deja que el otro decida.",
+   "pie": "〜ませんか invita y deja que el otro decida:"
+  },
+  "b": {
+   "forma": "〜ましょう",
+   "forma_voz": "ましょう。",
+   "regla": "Propones con ganas",
+   "nota": "o aceptas: ¡vamos!",
+   "ej": "いいですね。 見[み]{ましょう}。",
+   "es": "¡Qué buena idea! Vamos a verla.",
+   "explica": "propone con decisión, o acepta: vamos.",
+   "pie": "〜ましょう propone con decisión, o acepta, «¡vamos!»:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Las dos sirven para invitar, pero no de la misma forma."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "いっしょにえいがをみませんか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ませんか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "invita, y deja que el otro decida."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "いいですね。みましょう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "ましょう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "propone con decisión, o acepta: vamos."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Para invitar:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ませんか。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "para decir vamos:",
+     "despues": 0.15
+    },
+    {
+     "texto": "ましょう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿〜ませんか o 〜ましょう? Las dos sirven para invitar, pero no de la misma forma.\n\n〜ませんか invita y deja que el otro decida:\n一緒(いっしょ)に映画(えいが)を見(み)ませんか。 ¿No quieres ver una película conmigo?\n\n〜ましょう propone con decisión, o acepta, «¡vamos!»:\nいいですね。見(み)ましょう。 ¡Qué buena idea! Vamos a verla.\n\nGuárdalo para repasar. Y para ofrecer ayuda: 持ちましょうか, «¿te ayudo a cargarlo?». Más en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #gramática #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-48.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-23",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "jlptest, fichas n5-masen-ka y n5-mashou («行きませんか / 行きましょう»)"
+}

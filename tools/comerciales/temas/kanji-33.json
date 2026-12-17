@@ -1,0 +1,100 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "自",
+  "nivel": "N4",
+  "kun": "みずか(ら)",
+  "on": "ジ・シ",
+  "significado": "uno mismo",
+  "dibujo": "nariz",
+  "palabras": [
+   {
+    "id": 2001,
+    "jp": "自分[じぶん]",
+    "es": "uno mismo"
+   },
+   {
+    "id": 1982,
+    "jp": "自転車[じてんしゃ]",
+    "es": "bicicleta"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una nariz.",
+     "despues": 0.25,
+     "parte": "nariz"
+    },
+    {
+     "texto": "Se suele contar que significa uno mismo porque, al decir yo, uno se señala la nariz.",
+     "despues": 0.25
+    },
+    {
+     "texto": "Pero no: se usó así porque sonaba parecido, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Hoy significa uno mismo, como en:",
+     "despues": 0.25
+    },
+    {
+     "texto": "じぶん。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Y la bicicleta es el carro que gira por sí mismo:",
+     "despues": 0.25
+    },
+    {
+     "texto": "じてんしゃ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 自 (みずから, ジ), uno mismo.\n\nEs el dibujo de una nariz. Se suele contar que significa «uno mismo» porque, al decir «yo», uno se señala la nariz. Pero eso es una leyenda: se usó así porque sonaba parecido. Para «nariz» se hizo otro kanji, 鼻, que lleva 自 arriba.\n\n自分(じぶん): uno mismo\n自転車(じてんしゃ): bicicleta\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N4 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-33.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-08",
+ "hora": "20:00",
+ "nivel": "N4",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/自 (字源): 「象形。人の鼻を象る」, luego 仮借 para «uno mismo»; lo de señalarse la nariz es un 「民間俗説」",
+  "en.wiktionary.org/wiki/自, Glyph origin: «Pictogram (象形): a nose — original form of 鼻»; «Folk etymology considers the meaning to arise from a habit of pointing at one’s nose to indicate oneself»"
+ ]
+}

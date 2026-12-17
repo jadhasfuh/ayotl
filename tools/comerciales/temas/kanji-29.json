@@ -1,0 +1,100 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "大",
+  "nivel": "N5",
+  "kun": "おお(きい)",
+  "on": "ダイ・タイ",
+  "significado": "grande",
+  "dibujo": "adulto",
+  "palabras": [
+   {
+    "id": 512,
+    "jp": "大[おお]きい",
+    "es": "grande"
+   },
+   {
+    "id": 2724,
+    "jp": "大学[だいがく]",
+    "es": "universidad"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es una persona adulta,",
+     "despues": 0.15,
+     "parte": "persona"
+    },
+    {
+     "texto": "de pie y vista de frente.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Con los siglos se simplificó, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Significa grande, y grande se dice:",
+     "despues": 0.25
+    },
+    {
+     "texto": "おおきい。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee dai, como en universidad:",
+     "despues": 0.25
+    },
+    {
+     "texto": "だいがく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 大 (おおきい, ダイ), grande.\n\nEs una persona adulta, de pie y vista de frente. Lo vas a ver dentro de otros kanji, como 天 o 立.\n\n大きい(おおきい): grande\n大学(だいがく): universidad\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-29.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-04",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/大 (字源): 「象形。正面を向いた大人を象る」",
+  "en.wiktionary.org/wiki/大, Glyph origin: «Pictogram (象形)», una persona de pie, de frente"
+ ]
+}

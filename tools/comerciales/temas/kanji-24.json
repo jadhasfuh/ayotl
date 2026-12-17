@@ -1,0 +1,100 @@
+{
+ "serie": "kanji",
+ "kanji": {
+  "kanji": "行",
+  "nivel": "N5",
+  "kun": "い(く)",
+  "on": "コウ・ギョウ",
+  "significado": "ir",
+  "dibujo": "cruce",
+  "palabras": [
+   {
+    "id": 202,
+    "jp": "行[い]く",
+    "es": "ir"
+   },
+   {
+    "id": 1227,
+    "jp": "銀行[ぎんこう]",
+    "es": "banco"
+   }
+  ],
+  "remate": null,
+  "pregunta": "¿Qué kanji salió de este dibujo?"
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Guárdalo para repasar",
+  "sitio": "jlptest.org",
+  "pie": "Kanji del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "kanji-origen",
+   "voces": [
+    {
+     "texto": "Este dibujo es un cruce de caminos,",
+     "despues": 0.15,
+     "parte": "caminos"
+    },
+    {
+     "texto": "visto desde arriba.",
+     "despues": 0.4
+    },
+    {
+     "texto": "Se usó para decir ir porque sonaba parecido, y quedó así.",
+     "simplifica": true
+    }
+   ]
+  },
+  {
+   "lamina": "kanji-palabras",
+   "voces": [
+    {
+     "texto": "Hoy significa ir, y se lee:",
+     "despues": 0.25
+    },
+    {
+     "texto": "いく。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "En compuestos se lee kou, como en banco:",
+     "despues": 0.25
+    },
+    {
+     "texto": "ぎんこう。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP"
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Guárdalo para repasar. Hay más en jota ele pe test punto org."
+  }
+ ],
+ "pie": "Kanji con historia: 行 (いく, コウ), ir.\n\nEs un cruce de caminos visto desde arriba. Se usó para decir «ir» porque sonaba parecido.\n\n行く(いく): ir\n銀行(ぎんこう): banco\n\nGuárdalo para repasar. Los kanji del N5 al N1, con sus lecturas y palabras, en jlptest.org\n\nOrigen: Wikcionario.\n\n#JLPT #N5 #kanji #japonés #日本語 #nihongo #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/kanji-24.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2026-12-30",
+ "hora": "20:00",
+ "nivel": "N5",
+ "fuentes": [
+  "ja.wiktionary.org/wiki/行 (字源): 「象形。十字路を象る」; luego 仮借 para «ir» y «hacer»",
+  "en.wiktionary.org/wiki/行, Glyph origin: «Pictogram (象形) – a street intersection»; «Later phonetically borrowed»"
+ ]
+}

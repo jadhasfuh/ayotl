@@ -1,0 +1,137 @@
+{
+ "serie": "diferencias",
+ "par": {
+  "nivel": "N5",
+  "tema": "Kanji",
+  "gancho": {
+   "linea1": "Una rayita de diferencia",
+   "linea2": "y otro significado",
+   "voz": "Una rayita de diferencia, y ya significan otra cosa."
+  },
+  "a": {
+   "forma": "休[やす]む",
+   "forma_voz": "やすむ。",
+   "regla": "Descansar",
+   "nota": "a la derecha, 木: árbol",
+   "ej": "今日[きょう]は<わ> 家[いえ]で {休[やす]みます}。",
+   "es": "Hoy descanso en casa.",
+   "explica": "es descansar. A la derecha lleva un árbol, sin rayita.",
+   "pie": "休む es descansar; a la derecha lleva 木, árbol:"
+  },
+  "b": {
+   "forma": "体[からだ]",
+   "forma_voz": "からだ。",
+   "regla": "Cuerpo",
+   "nota": "a la derecha, 本: con rayita",
+   "ej": "野菜[やさい]は<わ> {体[からだ]}に いいです。",
+   "es": "Las verduras son buenas para el cuerpo.",
+   "explica": "es cuerpo. A la derecha lleva el árbol con una rayita abajo.",
+   "pie": "体 es cuerpo; a la derecha lleva 本, el árbol con una rayita:"
+  }
+ },
+ "marca": {
+  "nombre": "jlptest",
+  "punto": "#d7263d",
+  "lema": "Prepara el JLPT",
+  "sitio": "jlptest.org",
+  "pie": "Gramática del N5 al N1, gratis"
+ },
+ "escenas": [
+  {
+   "lamina": "dif-gancho",
+   "voz": "Una rayita de diferencia, y ya significan otra cosa."
+  },
+  {
+   "lamina": "dif",
+   "activo": "a",
+   "voces": [
+    {
+     "texto": "きょうわいえでやすみます。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "やすむ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es descansar. A la derecha lleva un árbol, sin rayita."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "b",
+   "voces": [
+    {
+     "texto": "やさいわからだにいいです。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.3
+    },
+    {
+     "texto": "からだ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.1
+    },
+    {
+     "texto": "es cuerpo. A la derecha lleva el árbol con una rayita abajo."
+    }
+   ]
+  },
+  {
+   "lamina": "dif",
+   "activo": "ambos",
+   "voces": [
+    {
+     "texto": "Sin rayita:",
+     "despues": 0.15
+    },
+    {
+     "texto": "やすむ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.4
+    },
+    {
+     "texto": "con rayita:",
+     "despues": 0.15
+    },
+    {
+     "texto": "からだ。",
+     "voz": "ja-JP-Neural2-B",
+     "idioma": "ja-JP",
+     "despues": 0.5
+    },
+    {
+     "texto": "Guárdalo para repasar."
+    }
+   ]
+  },
+  {
+   "final": true,
+   "voz": "Más gramática en jota ele pe test punto org."
+  }
+ ],
+ "pie": "¿休 o 体? Una rayita de diferencia, y ya significan otra cosa.\n\n休む es descansar; a la derecha lleva 木, árbol:\n今日(きょう)は家(いえ)で休(やす)みます。 Hoy descanso en casa.\n\n体 es cuerpo; a la derecha lleva 本, el árbol con una rayita:\n野菜(やさい)は体(からだ)にいいです。 Las verduras son buenas para el cuerpo.\n\nGuárdalo para repasar. 本 es 木 con una marca en la raíz: lo contamos en «Kanji con historia». Más kanji en jlptest.org\n\n#JLPT #N5 #japonés #日本語 #nihongo #kanji #jlptest",
+ "salida": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/temas/mp4/diferencias-34.mp4",
+ "voz": "es-US-Chirp3-HD-Aoede",
+ "idioma": "es-US",
+ "bpm": 88,
+ "colores": {
+  "fondo": "#161826",
+  "acento": "#9184d9",
+  "texto": "#ffffff",
+  "tenue": "#8a8aa0"
+ },
+ "laminas": "/Users/jadhasfuh/Documents/ayotl/tools/comerciales/jlptest-temas.py",
+ "recortar": true,
+ "fecha": "2027-01-09",
+ "hora": "14:00",
+ "nivel": "N5",
+ "fuente_contenido": "banco de jlptest: 休む (4664) y 体 (964), los dos N5"
+}
