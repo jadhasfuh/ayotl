@@ -724,7 +724,7 @@ class Escena:
             if e.get('completo'):   # el juego llena la pantalla: el cuadro, pegado abajo
                 y0, y1 = ABAJO, ABAJO + 320
             elif e.get('arriba'):   # un juego vertical arriba: el cuadro, debajo de él y pegado abajo (letra de 24: la pixel no se emborrona)
-                (x0, y0, x1, y1), tam = ABAJO_JUEGO, 24
+                (x0, y0, x1, y1), tam = ABAJO_JUEGO, 32 if JAPONES_K8 else 24   # k8x12 a 48 (4x): a 36 se veía chica en el cuadro (Adrián, 19-dic)
         d = ImageDraw.Draw(im, 'RGBA')
         # la ventana: borde blanco doble y fondo azul de SNES, un poco transparente
         a = round(235 * aparece)
@@ -753,13 +753,18 @@ class Escena:
         # salían del cuadro), sin empezar línea con 。、！？ ni cerrar paréntesis
         ja = JAPONES and any(ord(ch) > 0x2E7F for ch in texto)
         partes, sep = (re.findall(r'[A-Za-z0-9.:/]+|.', texto), '') if ja else (re.split('[ \n\t]+', texto.strip()), ' ')   # en japonés, las palabras latinas (LeIA, Daily Challenge, direcciones) enteras
-        lineas, actual = [], ''
+        lineas, actual, ultima = [], '', ''
         for palabra in partes:
             prueba = (actual + sep + palabra) if actual else palabra
-            if d.textlength(prueba.replace('\u00a0', ' '), font=ft) > ancho and actual and palabra not in '。、！？）」・':
+            largo = d.textlength(prueba.replace('\u00a0', ' '), font=ft)
+            if largo > ancho and actual and palabra not in '。、！？）」・':
                 lineas.append(actual); actual = palabra
+            elif ja and largo > ancho + 40 and len(actual) > len(ultima) > 0:
+                # el signo ya no cabe ni en el margen del cuadro (letra de 48, o dos signos seguidos): baja con lo que cierra
+                lineas.append(actual[:-len(ultima)]); actual = ultima + palabra
             else:
                 actual = prueba
+            ultima = palabra if palabra not in '。、！？）」・' else ultima + palabra
         lineas.append(actual)
         cuantas = round(len(texto) * min(1, max(0, (t - 0.15) / max(0.3, voz_dur * 0.92))))
         y = py + lado + 40 if al_lado else y0 + 58; resto = cuantas
