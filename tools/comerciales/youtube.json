@@ -5627,5 +5627,60 @@
   "miniatura": "salida/mejor-2026-12-17-ja.jpg",
   "id": "_M1CuHUpuPU",
   "en_tiktok": "2026-12-20T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-18",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-18.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-20T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 18 de diciembre: 2,040 puntos en CEREZAS 🕹️ #shorts",
+  "descripcion": "El mejor del 18 de diciembre en Daily Challenge fue ADRIAN, con 2,040 puntos en CEREZAS. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "CEREZAS"
+  ],
+  "id": "Fjid4XMGUxQ"
+ },
+ {
+  "clave": "mejor-2026-12-18-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-18-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-20T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 18: 2,040 points in CEREZAS 🕹️ #shorts",
+  "descripcion": "The best run of December 18 on Daily Challenge was by ADRIAN, with 2,040 points in CEREZAS. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "CEREZAS"
+  ],
+  "idioma": "en",
+  "id": "Rxsa_rU_nk4"
+ },
+ {
+  "clave": "mejor-2026-12-18-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-18-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-20T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月18日のベスト、CEREZASで2,040点 🕹️ #shorts",
+  "descripcion": "12月18日のDaily Challengeでいちばんだったのは、CEREZASで2,040点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "セレサス"
+  ],
+  "idioma": "ja",
+  "id": "sYaNFvva-iM"
  }
 ]

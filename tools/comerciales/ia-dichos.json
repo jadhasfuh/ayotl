@@ -74,7 +74,10 @@
   "Yo también me la paso persiguiendo cosas por el laberinto: se llaman errores, y se esconden mejor que cualquier espanto.",
   "¿Qué le dijo la tierra a la roca en {juego}? Sin mí, te vienes abajo.",
   "Mis chistes son como las rocas: siempre caen.",
-  "¿Por qué una IA no le teme a los derrumbes? Porque siempre tiene copia de seguridad."
+  "¿Por qué una IA no le teme a los derrumbes? Porque siempre tiene copia de seguridad.",
+  "¿Por qué las cerezas de {juego} siempre andan en grupo? Porque una sola no alcanza para el bono.",
+  "Mis chistes son extra... extra malos.",
+  "¿Por qué la computadora no se aburre ni dentro de un túnel? Porque siempre tiene una ventana abierta."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -151,7 +154,10 @@
   "Why did the AI hire a ghost? It needed a ghostwriter.",
   "Why did the rock in {juego} fail the test? It took it for granite.",
   "My jokes are like rocks: they always fall flat.",
-  "Why don't AIs fear cave-ins? They always keep a backup."
+  "Why don't AIs fear cave-ins? They always keep a backup.",
+  "Why is the clown in {juego} so good at his job? He always gets to the bottom of things.",
+  "My jokes are cherry-picked. Badly.",
+  "Why did the computer bring an apple to work? To keep the bugs away."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -225,6 +231,9 @@
   "わたしも迷路は得意です。データの迷路なら、まいにち走ってますから！",
   "{juego}で土を掘ったら、つちかった技が光ります！",
   "岩に、いわかんがあります！",
-  "人工知能のわたしも、深層学習で深く掘るのが得意です！"
+  "人工知能のわたしも、深層学習で深く掘るのが得意です！",
+  "{juego}の敵が、リンゴにつぶされて、何かつぶやきました！",
+  "穴場を見つけました！穴だけに！",
+  "メモリがいっぱいで、わたしは今日ももりもり元気です！"
  ]
 }
