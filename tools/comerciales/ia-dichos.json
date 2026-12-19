@@ -71,7 +71,10 @@
   "Soy una IA de altura, como los basquetbolistas: yo vivo en la nube.",
   "¿Por qué los espantos de {juego} nunca dicen mentiras? Porque son muy transparentes.",
   "Un fantasma con gripe dice: ¡bú... achú!",
-  "Yo también me la paso persiguiendo cosas por el laberinto: se llaman errores, y se esconden mejor que cualquier espanto."
+  "Yo también me la paso persiguiendo cosas por el laberinto: se llaman errores, y se esconden mejor que cualquier espanto.",
+  "¿Qué le dijo la tierra a la roca en {juego}? Sin mí, te vienes abajo.",
+  "Mis chistes son como las rocas: siempre caen.",
+  "¿Por qué una IA no le teme a los derrumbes? Porque siempre tiene copia de seguridad."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -145,7 +148,10 @@
   "I'm great at basketball. I spend all day on the net.",
   "Why don't the ghosts in {juego} ever win a fight? They don't have the guts.",
   "What do ghosts eat? Boo-berries!",
-  "Why did the AI hire a ghost? It needed a ghostwriter."
+  "Why did the AI hire a ghost? It needed a ghostwriter.",
+  "Why did the rock in {juego} fail the test? It took it for granite.",
+  "My jokes are like rocks: they always fall flat.",
+  "Why don't AIs fear cave-ins? They always keep a backup."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -216,6 +222,9 @@
   "リングに入ると、わたしもりんりんうれしいです！",
   "ドットを食べて、どっと笑顔です！",
   "{juego}のおばけの好物は、お化けーキです！",
-  "わたしも迷路は得意です。データの迷路なら、まいにち走ってますから！"
+  "わたしも迷路は得意です。データの迷路なら、まいにち走ってますから！",
+  "{juego}で土を掘ったら、つちかった技が光ります！",
+  "岩に、いわかんがあります！",
+  "人工知能のわたしも、深層学習で深く掘るのが得意です！"
  ]
 }

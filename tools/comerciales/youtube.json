@@ -5566,5 +5566,63 @@
   "idioma": "ja",
   "id": "OYm4bqRhHas",
   "en_tiktok": "2026-12-19T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-17",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-17.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-19T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 17 de diciembre: 2,350 puntos en DERRUMBE 🕹️",
+  "descripcion": "El mejor del 17 de diciembre en Daily Challenge fue ADRIAN, con 2,350 puntos en DERRUMBE. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "DERRUMBE"
+  ],
+  "miniatura": "salida/mejor-2026-12-17.jpg",
+  "id": "DGzB8ymB768"
+ },
+ {
+  "clave": "mejor-2026-12-17-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-17-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-19T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 17: 2,350 points in DERRUMBE 🕹️",
+  "descripcion": "The best run of December 17 on Daily Challenge was by ADRIAN, with 2,350 points in DERRUMBE. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "DERRUMBE"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-17-en.jpg",
+  "id": "HwesrjSlZh4"
+ },
+ {
+  "clave": "mejor-2026-12-17-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-17-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-19T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月17日のベスト、DERRUMBEで2,350点 🕹️",
+  "descripcion": "12月17日のDaily Challengeでいちばんだったのは、DERRUMBEで2,350点のADRIANさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "デルンベ"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-17-ja.jpg",
+  "id": "_M1CuHUpuPU"
  }
 ]
