@@ -5,10 +5,11 @@
  * para cambiarlos se toca este fichero y ya.
  *
  * El primer escalón es gratis, y esta vez sí es verdad: desde el 28-sep-2026
- * Mercadito no le cobra a ningún negocio mientras dure el piloto de
- * investigación, hasta el 31-oct-2027 (mercadito.cx/piloto).
+ * Mercadito no le cobra a ningún negocio hasta el 31-oct-2027
+ * (mercadito.cx/piloto). El piloto de investigación que lo acompañaba terminó
+ * el 19-dic-2026; lo gratis se queda hasta la fecha prometida.
  *
- * Si el piloto termina y Mercadito vuelve a cobrar, aquí hay que volver a
+ * Si después de esa fecha Mercadito vuelve a cobrar, aquí hay que volver a
  * poner «2 meses gratis, luego $49 al mes» — y ese día las muestras tienen
  * que cambiar el MISMO día que cambie Mercadito. Ya se publicó una vez un
  * precio que no existía; que no vuelva a pasar al revés.
@@ -33,7 +34,7 @@ export const NIVELES: Nivel[] = [
     resumen: "Ya está hecha. Se carga el menú y esa misma tarde está en línea.",
     incluye: [
       "Su carta en mercadito.cx/m/su-negocio",
-      "Sin costo mientras dure el piloto de digitalización del comercio local",
+      "Sin costo hasta el 31 de octubre de 2027",
       "Pedido por WhatsApp, sin registro y sin comisiones",
       "Buscador, categorías y «lo más pedido»",
       "Mesas, comandas y reserva de citas, si el giro lo pide",

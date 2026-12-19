@@ -37,6 +37,12 @@ export default async function Research({ params }: Props) {
         <div className="contenedor">
           <div className="prosa" lang="en">
             <h1>Research</h1>
+            <p>
+              <b>Status, December 2026.</b> The study described on this page closed in December
+              2026, and nothing is collected for research any more. Mercadito continues as a
+              product, free for businesses until 31 October 2027. The page stays as a record of
+              how the study was designed.
+            </p>
             <p className="grande">
               How do you give a business numbers when its real sales channel is an informal
               one — WhatsApp, a phone call, word of mouth — without taking away the channel

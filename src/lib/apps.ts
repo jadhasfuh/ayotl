@@ -79,8 +79,8 @@ export const APPS: App[] = [
       en: "Orders go straight to the business's WhatsApp; Mercadito never touches the money.",
     },
     datos: [
-      // Durante el piloto de investigación (2026-2027) no hay mensualidad.
-      { valor: "Gratis", etiqueta: { es: "piloto 2026-2027", en: "2026-2027 pilot" } },
+      // Sin mensualidad hasta el 31-oct-2027 (el piloto de investigación terminó el 19-dic-2026; lo gratis se queda).
+      { valor: "Gratis", etiqueta: { es: "hasta oct. de 2027", en: "until Oct 2027" } },
       { valor: "0 %", etiqueta: { es: "comisión", en: "commission" } },
       { valor: "3", etiqueta: { es: "municipios", en: "towns" } },
     ],

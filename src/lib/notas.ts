@@ -5,6 +5,7 @@ import { NOTAS_10_NOV } from "./notas-10-nov";
 import { NOTAS_12_NOV } from "./notas-12-nov";
 import { NOTAS_16_NOV } from "./notas-16-nov";
 import { NOTAS_6_DIC } from "./notas-6-dic";
+import { NOTAS_19_DIC } from "./notas-19-dic";
 
 /**
  * Notas técnicas: problemas reales de los tres productos, contados por
@@ -822,6 +823,7 @@ db.from("ranking").select("fecha, puntaje, perfiles(nombre)").eq("puesto", 1).in
   ...NOTAS_12_NOV,   // la prueba con tropiezos, la puerta que entregaba las llaves y la moderación graduada de Eventos (12-nov-2026)
   ...NOTAS_16_NOV,   // la voz que deletreaba los títulos del Daily Stat y los dibujos con código de «¿Lo conoces?» (16-nov-2026)
   ...NOTAS_6_DIC,   // la fuga de ffmpeg, la mudanza al servidor propio, la ubicación de War Zone y las palabras de las noticias (23-nov a 6-dic-2026)
+  ...NOTAS_19_DIC,   // los logos que pesaban más que la página y el fin del piloto de Mercadito (19-dic-2026)
 ];
 
 export function notaPorId(id: string): Nota | undefined {
