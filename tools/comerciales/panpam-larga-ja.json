@@ -1,0 +1,807 @@
+{
+ "fuente": "pixel-k8x12",
+ "voz": "ja-JP-Chirp3-HD-Achernar",
+ "idioma": "ja-JP",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#0d0a10",
+  "acento": "#ff5fa2",
+  "texto": "#fff1dc",
+  "tenue": "#ff9cc4",
+  "sobre_acento": "#0d0a10",
+  "borde": "#6b2f5b"
+ },
+ "marca": {
+  "logo": "panpam/logo.png",
+  "logo_ancho": 882,
+  "lema": "落とす・くっつける・パン！",
+  "sitio": "dailychallenge.click/panpam",
+  "pie": "ブラウザとAndroidで無料"
+ },
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/panpam-larga-ja.mp4",
+ "musica": {
+  "archivo": "panpam-larga/es/sonido.wav",
+  "desde": 0,
+  "volumen": 0.055,
+  "agacha": 0.55
+ },
+ "marcador": "panpam-larga/marcador-ja.json",
+ "escenas": [
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.0,
+   "dur": 0.3,
+   "capitulo": "ゲーム開始"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.3,
+   "dur": 7.938,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "こんにちは！レイアです。今日はパンパムを、コンピューターが最初から最後までプレイします。",
+   "dice": "こんにちは！LeIAです。今日はPanPam!を、コンピューターが最初から最後までプレイします。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 8.238,
+   "dur": 8.418,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "フリーモード。同じパンはくっついて、次のパンに大きくなります。ラインをこえたらおしまい。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 16.656,
+   "dur": 0.277,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 16.933,
+   "dur": 0.567,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.5,
+   "dur": 7.218,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "どら焼きの「どら」は、楽器の銅鑼。丸い形が銅鑼に似ているからです。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 24.718,
+   "dur": 2.658,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "このゲーム最初のコンチャ！",
+   "capitulo": "最初のコンチャ"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 27.376,
+   "dur": 6.978,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "コンチャはスペイン語で貝がら。しま模様の表面が、貝がらに見えるからです。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 34.354,
+   "dur": 3.954,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "メロンパン！10個中の7つ目。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 38.308,
+   "dur": 9.114,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "メロンパンの名前の由来でいちばん有名なのは、格子もようの表面がメロンの皮に似ているから、という説です。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 47.422,
+   "dur": 6.426,
+   "continua": true,
+   "cara": "normal",
+   "voz": "左は10種類のパンと、それぞれ作った数。右はゲームの記録です。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 53.848,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 54.098,
+   "dur": 3.546,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "コンボ x4！おいしい！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 57.644,
+   "dur": 4.914,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "このゲームのBGMは、ショパンの「革命のエチュード」。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 62.558,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 62.808,
+   "dur": 5.034,
+   "continua": true,
+   "cara": "normal",
+   "voz": "いま705点。いちばん大きいパンはメロンパン。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 67.842,
+   "dur": 4.698,
+   "continua": true,
+   "cara": "guino",
+   "voz": "パンはパンでも、食べられないパンは？…フライパン！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.54,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.79,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.89,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.99,
+   "dur": 3.858,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "パン・デ・ムエルト！8つ目まで来ました。",
+   "capitulo": "パン・デ・ムエルト"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 76.848,
+   "dur": 10.698,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "パン・デ・ムエルトの丸い形は、生と死のめぐり。上のすじは骨か涙、まん中の玉は頭を表します。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 87.546,
+   "dur": 5.394,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "BGMがバッハの「インベンション第13番」に変わりました。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 92.94,
+   "dur": 3.378,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "3連続で、ドーナツができた！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 96.318,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "normal",
+   "voz": "交代！今度はカイが運びます。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 99.624,
+   "dur": 7.554,
+   "continua": true,
+   "cara": "normal",
+   "voz": "花見だんごは、ピンク・白・緑の三色。桜をながめながら食べます。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 107.178,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 107.428,
+   "dur": 2.106,
+   "continua": true,
+   "cara": "normal",
+   "voz": "コンボは最大5倍。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.534,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.784,
+   "dur": 0.183,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.967,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ロスカ・デ・レジェス！あと1つ！",
+   "capitulo": "ロスカ・デ・レジェス"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 113.273,
+   "dur": 8.874,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "ロスカの丸い形は東方の三博士の王冠、のせた果物の砂糖づけは宝石を表します。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 122.147,
+   "dur": 6.618,
+   "continua": true,
+   "cara": "normal",
+   "voz": "モモとカイは交代でパンを運びます。5個から8個ごとに交代。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 128.765,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 129.015,
+   "dur": 6.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "いま2547点。いちばん大きいパンはロスカ・デ・レジェス。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 135.561,
+   "dur": 1.818,
+   "continua": true,
+   "cara": "normal",
+   "voz": "カイの番。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 137.379,
+   "dur": 8.346,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ポルボロンの名前は、スペイン語の「ポルボ」、粉から。食べると粉のようにくずれます。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 145.725,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 145.975,
+   "dur": 2.538,
+   "continua": true,
+   "cara": "normal",
+   "voz": "メロンパンは28点。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 148.513,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 148.763,
+   "dur": 0.67,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 149.433,
+   "dur": 2.418,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "またロスカ・デ・レジェス！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 151.851,
+   "dur": 4.458,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "きんいろのアヨトル！ゲームでいちばん大きなパン！",
+   "dice": "金色のアヨトル！ゲームでいちばん大きなパン！",
+   "capitulo": "金色のアヨトル！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 156.309,
+   "dur": 7.194,
+   "continua": true,
+   "cara": "guino",
+   "voz": "アヨトルは、ナワトル語でカメ。だから金色のアヨトルは、カメの形のパンなのです。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 163.503,
+   "dur": 3.666,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "つぎつぎにくっついて、コンボ x3！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 167.169,
+   "dur": 2.418,
+   "continua": true,
+   "cara": "normal",
+   "voz": "カイにバトンタッチ。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 169.587,
+   "dur": 7.866,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "モモはいちごだいふくから、カイはドーナツから、パンが重くなります。がんばってる顔に注目。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 177.453,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 177.703,
+   "dur": 6.018,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "曲が変わりました。ベートーヴェン「交響曲第7番」のアレグレット。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 183.721,
+   "dur": 0.712,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 184.433,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "コンボ x5！パンパン！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 187.859,
+   "dur": 5.778,
+   "continua": true,
+   "cara": "normal",
+   "voz": "落としたパンは159個、3824点。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 193.637,
+   "dur": 7.434,
+   "continua": true,
+   "cara": "normal",
+   "voz": "大福は、形から最初は「腹太餅」と呼ばれ、のちに「大福餅」になりました。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 201.071,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 201.321,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "3連続で、コンチャができた！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 204.435,
+   "dur": 7.794,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "パンを落とすと、二人がびんの中の出来事にひとこと。大きな合体、コンボ、ピンチ。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 212.229,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 212.479,
+   "dur": 2.706,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "スコアが4000点をこえた！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 215.185,
+   "dur": 1.458,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "それっ！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.643,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.743,
+   "dur": 3.834,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "つぎつぎにくっついて、コンボ x5！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 220.577,
+   "dur": 2.538,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "またパン・デ・ムエルト！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 223.115,
+   "dur": 0.585,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 223.7,
+   "dur": 2.418,
+   "continua": true,
+   "cara": "normal",
+   "voz": "モモがもどってきた。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 226.118,
+   "dur": 0.115,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 226.233,
+   "dur": 0.767,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.0,
+   "dur": 0.333,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.333,
+   "dur": 10.506,
+   "continua": true,
+   "cara": "normal",
+   "voz": "ドーナツのご先祖は、オランダの「オリークック」、油のケーキ。移民がニューアムステルダム、今のニューヨークに伝えました。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 237.839,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.089,
+   "dur": 0.544,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.633,
+   "dur": 1.2,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 239.833,
+   "dur": 3.138,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "あっ！ラインまで積みあがってる。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 242.971,
+   "dur": 0.129,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 243.1,
+   "dur": 3.354,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "気をつけて、またラインの近く！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 246.454,
+   "dur": 2.538,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ライン、ライン！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 248.992,
+   "dur": 3.666,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "あぶない！2秒ラインの上にいたら終わり。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 252.658,
+   "dur": 1.866,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "わわわ、高すぎ！"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 254.524,
+   "dur": 4.914,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "ゲームオーバー！パンがラインの上に残りました。",
+   "capitulo": "ゲームオーバー"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 259.438,
+   "dur": 9.906,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "5235点！4分で218個のパンを落として、199回くっつけて、きんいろのアヨトルまで行きました。",
+   "dice": "5235点！4分で218個のパンを落として、199回くっつけて、金色のアヨトルまで行きました。"
+  },
+  {
+   "video": "panpam-larga/ja/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 269.344,
+   "dur": 9.714,
+   "continua": true,
+   "cara": "guino",
+   "voz": "この1回で、きせかえのごほうび38個のうち21個をゲット。おうさまのかんむりや、きんいろのカメも。",
+   "dice": "この1回で、きせかえのごほうび38個のうち21個をゲット。おうさまのかんむりや、金色のカメも。"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "あなたはどのパンまで行ける？",
+   "capitulo": "無料で遊ぶ"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "パンパムは無料。ブラウザならデイリーチャレンジ・ドット・クリック・スラッシュ・パンパム、Androidはグーグルプレイで。",
+   "dice": "PanPam!は無料。ブラウザならdailychallenge.click/panpam、AndroidはGoogle Playで。",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "チャンネル登録はもうした？こういうプレイをもっと見たいなら、フォローしてね！",
+   "continua": true
+  }
+ ]
+}

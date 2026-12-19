@@ -1,0 +1,848 @@
+{
+ "fuente": "pixel",
+ "voz": "es-US-Chirp3-HD-Achernar",
+ "idioma": "es-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#0d0a10",
+  "acento": "#ff5fa2",
+  "texto": "#fff1dc",
+  "tenue": "#ff9cc4",
+  "sobre_acento": "#0d0a10",
+  "borde": "#6b2f5b"
+ },
+ "marca": {
+  "logo": "panpam/logo.png",
+  "logo_ancho": 882,
+  "lema": "Suelta · junta · ¡pam!",
+  "sitio": "dailychallenge.click/panpam",
+  "pie": "Gratis en el navegador y en Android"
+ },
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/panpam-larga.mp4",
+ "musica": {
+  "archivo": "panpam-larga/es/sonido.wav",
+  "desde": 0,
+  "volumen": 0.055,
+  "agacha": 0.55
+ },
+ "marcador": "panpam-larga/marcador-es.json",
+ "escenas": [
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.0,
+   "dur": 0.3,
+   "capitulo": "La partida"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.3,
+   "dur": 7.458,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Hola! Soy Leia. Hoy, en Pan Pam: una partida completa, jugada por la computadora.",
+   "dice": "¡Hola! Soy LeIA. Hoy, en PanPam!: una partida completa, jugada por la computadora."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 7.758,
+   "dur": 7.674,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Modo libre: dos panes iguales se juntan y crecen al siguiente. Si la pila pasa la línea, se acabó."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 15.432,
+   "dur": 1.578,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Eso!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.01,
+   "dur": 0.49,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.5,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "El dorayaki se llama así porque «dora» es gong en japonés, y su forma redonda recuerda ese instrumento."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 24.838,
+   "dur": 2.994,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡La primera concha de la partida!",
+   "capitulo": "La primera concha"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 27.832,
+   "dur": 5.586,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Se llama concha porque su cubierta rayada parece el caparazón de una concha de mar."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 33.418,
+   "dur": 3.498,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Melonpan! El séptimo pan de diez."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 36.916,
+   "dur": 8.034,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La explicación más común del nombre del melonpan: su costra cuadriculada recuerda la cáscara de un melón."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 44.95,
+   "dur": 3.498,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Relevo: ahora carga Momo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 48.448,
+   "dur": 7.818,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A la izquierda, la cadena de los diez panes y cuántos van de cada uno; a la derecha, la cuenta de la partida."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 56.266,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 56.516,
+   "dur": 5.226,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "La música de esta partida: el estudio Revolucionario de Chopén.",
+   "dice": "La música de esta partida: el estudio Revolucionario de Chopin."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 61.742,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 61.992,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Combo por tres! ¡Dulce!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 64.818,
+   "dur": 7.698,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El hanami dango, de tres colores, rosa, blanco y verde, se come al contemplar los cerezos en flor."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.516,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.766,
+   "dur": 0.101,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.867,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.967,
+   "dur": 3.066,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Pan de muerto! Ya va en el octavo.",
+   "capitulo": "El pan de muerto"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 76.033,
+   "dur": 9.018,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La forma redonda del pan de muerto es el ciclo de la vida y la muerte; las tiras, los huesos o las lágrimas, y la bolita,"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 85.051,
+   "dur": 1.818,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "el cráneo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 86.869,
+   "dur": 3.858,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Ahora suena la Invención número 13 de Baj.",
+   "dice": "Ahora suena la Invención número 13 de Bach."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 90.727,
+   "dur": 6.858,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Momo y Kai se turnan para cargar el pan: cada cinco a ocho panes, cambian."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 97.585,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 97.835,
+   "dur": 5.274,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Lleva 79 panes soltados y 1604 puntos.",
+   "dice": "Lleva 79 panes soltados y 1 604 puntos."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 103.109,
+   "dur": 2.178,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Le toca a Momo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 105.287,
+   "dur": 4.266,
+   "continua": true,
+   "cara": "guino",
+   "voz": "¿Por qué el pan va al gimnasio? Para levantar masa."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.553,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.803,
+   "dur": 0.164,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.967,
+   "dur": 3.738,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La rosca de Reyes! Sólo falta uno.",
+   "capitulo": "La rosca de Reyes"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 113.705,
+   "dur": 7.554,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "La forma redonda de la rosca evoca las coronas de los Reyes Magos, y las frutas cristalizadas, sus joyas."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 121.259,
+   "dur": 4.866,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El polvorón se llama así porque se deshace en polvo al comerlo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 126.125,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 126.375,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Cadena por cuatro, y sale una concha!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 129.489,
+   "dur": 7.818,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "A Momo los panes le empiezan a pesar desde el daifuku; a Kai, desde la dona. Fíjate en su cara de esfuerzo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 137.307,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 137.557,
+   "dur": 4.938,
+   "continua": true,
+   "cara": "guino",
+   "voz": "¿Cuál es el pan favorito de una IA? El pan-talla."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 142.495,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 142.745,
+   "dur": 5.034,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Las semillitas de ajonjolí que bajan marcan dónde caería el pan."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 147.779,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 148.029,
+   "dur": 1.314,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Ahí va!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 149.343,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 149.443,
+   "dur": 2.706,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Otra rosca de Reyes!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 152.149,
+   "dur": 4.554,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La Ayotl dorada! ¡El pan más grande del juego!",
+   "capitulo": "¡La Ayotl dorada!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 156.703,
+   "dur": 6.786,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Ayotl quiere decir tortuga en náhuatl: por eso la Ayotl dorada es una tortuga de pan."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 163.489,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Una tras otra: combo por tres!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 166.795,
+   "dur": 3.354,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Cambio: Kai toma el pan."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 170.149,
+   "dur": 9.906,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El daifuku primero se llamó harabuto mochi, «mochi de panza gorda», por su forma. Luego, daifuku: «gran fortuna»."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 180.055,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 180.305,
+   "dur": 2.106,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Otro melonpan!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 182.411,
+   "dur": 1.506,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Ñam!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 183.917,
+   "dur": 0.516,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 184.433,
+   "dur": 2.778,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Combo por cinco! ¡Pan pam!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 187.211,
+   "dur": 5.994,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Lleva 159 panes soltados y 3824 puntos.",
+   "dice": "Lleva 159 panes soltados y 3 824 puntos."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 193.205,
+   "dur": 7.506,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Cuando sueltan el pan, comentan lo que pasó en el vaso: una fusión grande, una cadena o un susto."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 200.711,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 200.961,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Cadena por tres, y sale una concha!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 204.075,
+   "dur": 8.418,
+   "continua": true,
+   "cara": "normal",
+   "voz": "El antepasado más probable de la dona es el olykoek holandés, «pastel de aceite», que llegó a Nueva Ámsterdam, hoy Nueva York."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 212.493,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 212.743,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡Ya pasa de los 4000 puntos!",
+   "dice": "¡Ya pasa de los 4 000 puntos!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 215.857,
+   "dur": 0.21,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.067,
+   "dur": 0.633,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.7,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.8,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Una tras otra: combo por cinco!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 219.626,
+   "dur": 4.074,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Uy! La pila ya llega a la línea."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 223.7,
+   "dur": 1.986,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Vuelve Momo."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 225.686,
+   "dur": 0.547,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 226.233,
+   "dur": 0.767,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.0,
+   "dur": 0.333,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.333,
+   "dur": 7.338,
+   "continua": true,
+   "cara": "normal",
+   "voz": "La cadena tiene diez panes, del dango a la Ayotl dorada. Cada uno sale de juntar dos del anterior."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 234.671,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 234.921,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Está en español, inglés y japonés."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.227,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.477,
+   "dur": 0.156,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.633,
+   "dur": 1.2,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 239.833,
+   "dur": 4.026,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Cuidado: otra vez cerca de la línea!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 243.859,
+   "dur": 2.778,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡La línea, la línea!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 246.637,
+   "dur": 4.746,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Peligro! Si un pan se queda arriba dos segundos, se acaba."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 251.383,
+   "dur": 3.354,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Ay, ay, ay! ¡Muy arriba!"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 254.737,
+   "dur": 4.698,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "¡Y se acabó! Un pan se quedó arriba de la línea.",
+   "capitulo": "El final"
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 259.435,
+   "dur": 10.698,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "¡5235 puntos! En 4 minutos soltó 218 panes, hizo 199 fusiones y llegó hasta la Ayotl dorada.",
+   "dice": "¡5 235 puntos! En 4 minutos soltó 218 panes, hizo 199 fusiones y llegó hasta la Ayotl dorada."
+  },
+  {
+   "video": "panpam-larga/es/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 270.133,
+   "dur": 8.298,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Y en esta sola partida ganó 21 de los 38 premios del vestidor, como la corona de Reyes y la tortuguita dorada."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "¿Hasta qué pan llegarías tú?",
+   "capitulo": "Juega gratis"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Pan Pam es gratis: en el navegador, en Daily Challenge punto click, diagonal, Pan Pam, y en Android, en Google Play.",
+   "dice": "PanPam! es gratis: en el navegador, en dailychallenge.click/panpam, y en Android, en Google Play.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "¿Ya estás suscrito? Síguenos para más partidas como esta.",
+   "continua": true
+  }
+ ]
+}

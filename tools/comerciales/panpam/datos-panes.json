@@ -1,0 +1,659 @@
+{
+ "_nota": "Datos de los panes de PanPam! para la narración de LeIA (18/19-dic-2026). Cada dato lleva dos fuentes independientes o más (url y la frase que lo sostiene), buscadas y leídas el 18-dic-2026. `seguridad: media`: origen con más de una versión o leyenda: se dice como «se cree», «se dice» o «cuenta la leyenda». Descartado por no tener dos fuentes: el año de origen del polvorón, los colores del hanami dango, el inventor del ichigo daifuku, el origen del melonpan, el antecedente romano de la rosca, entre otros. Lo que va entre {llaves|así} se lee como lo primero y se pronuncia como lo segundo.",
+ "dango": [
+  {
+   "es": "El hanami dango, de tres colores, rosa, blanco y verde, se come al contemplar los cerezos en flor.",
+   "en": "Hanami dango, in three colors, pink, white and green, is eaten while viewing the cherry blossoms.",
+   "ja": "花見だんごは、ピンク・白・緑の三色。桜をながめながら食べます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E8%8A%B1%E8%A6%8B%E5%9B%A3%E5%AD%90",
+     "cita": "花見の際に食べるだんご。特に、薄紅色・白・緑の3色だんご。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dango",
+     "cita": "It has three colors (pink, white and green), and is traditionally made during sakura-viewing season."
+    }
+   ]
+  },
+  {
+   "es": "En otoño, en el tsukimi, la fiesta de contemplar la luna llena, se le ofrecen dango blancos a la luna.",
+   "en": "In autumn, at tsukimi, the moon-viewing festival, white dango are offered to the full moon.",
+   "ja": "秋のお月見では、白い月見だんごを月にお供えします。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E6%9C%88%E8%A6%8B%E5%9B%A3%E5%AD%90",
+     "cita": "陰暦八月十五夜と九月十三夜のとき、月に供える団子。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dango",
+     "cita": "is a white dango eaten during Tsukimi"
+    }
+   ]
+  },
+  {
+   "es": "Los mitarashi dango, con salsa dulce de soya, son del santuario Shimogamo, en Kioto. Dicen que imitan las burbujas de su estanque.",
+   "en": "Mitarashi dango, with a sweet soy glaze, come from Shimogamo Shrine in Kyoto; it's said they imitate the bubbles in its pond.",
+   "ja": "みたらしだんごは、京都の下鴨神社から。御手洗池にうかぶ泡をかたどった、と言われています。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://www.nippon.com/en/guide-to-japan/gu900253/",
+     "cita": "the popular mitarashi dango sweets originated at Shimagamo Jinja ... apparently inspired by the bubbles welling up from the spring that feeds Mitarashi Pond"
+    },
+    {
+     "url": "https://kotobank.jp/word/%E5%BE%A1%E6%89%8B%E6%B4%97%E5%9B%A3%E5%AD%90",
+     "cita": "京都の下鴨神社の御手洗会の時に茶屋で売られる。／境内の御手洗池で水をすくうと、泡が1つ、しばらくして4つ浮かんできたという"
+    }
+   ]
+  },
+  {
+   "es": "El refrán japonés «hana yori dango», dango antes que flores, es para quien prefiere lo práctico a lo bonito.",
+   "en": "The Japanese saying hana yori dango, dumplings over flowers, is for people who prefer the practical to the pretty.",
+   "ja": "「花よりだんご」は、見た目より実を取る人のたとえです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E8%8A%B1%E3%82%88%E3%82%8A%E5%9B%A3%E5%AD%90",
+     "cita": "風流より実利のほうをとること。外観よりも実質を尊ぶことのたとえ。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dango",
+     "cita": "refers to a preference for practical things rather than aesthetics"
+    }
+   ]
+  }
+ ],
+ "polvoron": [
+  {
+   "es": "El polvorón se llama así porque se deshace en polvo al comerlo.",
+   "en": "The polvorón is named after polvo, dust: it crumbles to powder when you eat it.",
+   "ja": "ポルボロンの名前は、スペイン語の「ポルボ」、粉から。食べると粉のようにくずれます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://dle.rae.es/polvor%C3%B3n",
+     "cita": "que se deshace en polvo al comerla (del extracto del buscador: la página dio 403)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Polvor%C3%B3n",
+     "cita": "the name polvorón is based on the fact that these cakes crumble easily into a kind of dust in the hand or the mouth"
+    }
+   ]
+  },
+  {
+   "es": "El polvorón nació en Andalucía, con la manteca de cerdo de las matanzas de diciembre. Por eso es dulce de Navidad.",
+   "en": "The polvorón was born in Andalusia, made with lard from the December pig slaughter. That's why it's a Christmas sweet.",
+   "ja": "ポルボロンの生まれは、スペインのアンダルシア。12月にとれたラードで作ったので、クリスマスのお菓子になりました。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://www.mapa.gob.es/images/es/polvorones_estepa_2016_03_09_tcm30-211112.pdf",
+     "cita": "una mezcla de cereales con los excedentes de manteca de cerdo, procedente de las matanzas que se hacían en diciembre, lo que explica que desde sus orígenes el consumo de este dulce vaya asociado con la Navidad"
+    },
+    {
+     "url": "https://www.foodswinesfromspain.com/en/food/articles/2024/december/polvorones-and-mantecados--the-essence-of-spanish-festive-season",
+     "cita": "The use of lard was both a remnant of the annual Matanza (pig slaughtering)"
+    }
+   ]
+  },
+  {
+   "es": "En el siglo diecinueve, Micaela Ruiz Téllez, de Estepa, perfeccionó el polvorón de hoy: secó y tostó la harina.",
+   "en": "In the nineteenth century, Micaela Ruiz Téllez, from Estepa, perfected today's polvorón by drying and toasting the flour.",
+   "ja": "19世紀、エステパのミカエラ・ルイス・テジェスが、小麦粉をかわかして焼き、今のポルボロンを完成させました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.mapa.gob.es/images/es/polvorones_estepa_2016_03_09_tcm30-211112.pdf",
+     "cita": "Micaela Ruiz Téllez ... es la inventora del polvorón actual ... perfeccionando el refinado y el tostado de la harina"
+    },
+    {
+     "url": "https://www.foodswinesfromspain.com/en/food/articles/2024/december/polvorones-and-mantecados--the-essence-of-spanish-festive-season",
+     "cita": "resecao [drying flour], a technique pioneered by Micaela Ruiz Téllez"
+    }
+   ]
+  },
+  {
+   "es": "Los españoles llevaron el polvorón a México en la época colonial; allá suele llevar nuez y va cubierto de azúcar glas.",
+   "en": "The Spanish brought the polvorón to Mexico in colonial times; there it usually has nuts and a coat of powdered sugar.",
+   "ja": "ポルボロンは、スペイン人が植民地時代のメキシコに伝えました。ナッツ入りで粉砂糖をまぶすのが定番です。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://mexiconewsdaily.com/food/polvorones-recipe-bake-from-scratch",
+     "cita": "the Spanish brought the recipe with them to Mexico with the colonizers in the 16th century"
+    },
+    {
+     "url": "https://www.nbcnews.com/news/world/cinco-de-mayo-celebrate-authentic-mexican-cookies-flna748340",
+     "cita": "When Spanish conquistadores colonized Mexico, they brought with them many things ... Sifted confectioner's sugar, for dusting"
+    },
+    {
+     "url": "https://www.foodrepublic.com/1782036/mexican-wedding-cookie-history/",
+     "cita": "chopped nuts (typically almonds or pecans) ... roll generously in more powdered sugar"
+    }
+   ]
+  }
+ ],
+ "daifuku": [
+  {
+   "es": "El daifuku primero se llamó harabuto mochi, «mochi de panza gorda», por su forma. Luego, daifuku: «gran fortuna».",
+   "en": "Daifuku was first called harabuto mochi, big-belly mochi, for its shape; later it became daifuku, written as great luck.",
+   "ja": "大福は、形から最初は「腹太餅」と呼ばれ、のちに「大福餅」になりました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E5%A4%A7%E7%A6%8F%E9%A4%85-558251",
+     "cita": "江戸中期ごろにその形から腹太(はらぶと)餅と称されたが，転じて大腹（大福）餅となったという。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Daifuku",
+     "cita": "Since the pronunciations of belly (腹, fuku) and luck (福, fuku) are the same in Japanese"
+    }
+   ]
+  },
+  {
+   "es": "El daifuku es mochi, masa de arroz glutinoso, relleno de dulce de frijol azuki; se puso de moda a finales del siglo dieciocho.",
+   "en": "Daifuku is mochi, glutinous rice dough, filled with sweet azuki bean paste. It caught on in Japan in the late 1700s.",
+   "ja": "大福は、もち米のおもちで、あずきのあんをつつんだお菓子。18世紀の終わりごろに流行しました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E5%A4%A7%E7%A6%8F%E9%A4%85-558251",
+     "cita": "とにかく寛政年間（1789-1801）にいたって流行し"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Daifuku",
+     "cita": "By the end of the 18th century, daifuku had grown popular"
+    },
+    {
+     "url": "https://japan.go.jp/tomodachi/2016/spring-summer2016/wagashi.html",
+     "cita": "has been on the scene for about 250 years"
+    }
+   ]
+  },
+  {
+   "es": "El de fresa, el ichigo daifuku, apareció en los años ochenta, y varias confiterías dicen haberlo inventado.",
+   "en": "The strawberry one, ichigo daifuku, appeared in the 1980s, and several confectioners claim to have invented it.",
+   "ja": "いちご大福が生まれたのは1980年代。「元祖」を名のる店がいくつもあります。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Daifuku",
+     "cita": "was invented in the 1980s ... Many patisseries claim to have invented the confection, so its exact origin is vague."
+    },
+    {
+     "url": "https://japan.go.jp/tomodachi/2016/spring-summer2016/wagashi.html",
+     "cita": "a relative newcomer to the world of Japanese sweets ... about 30 years ago"
+    },
+    {
+     "url": "https://kotobank.jp/word/%E8%8B%BA%E5%A4%A7%E7%A6%8F",
+     "cita": "あんの中にイチゴの入った大福餅。"
+    }
+   ]
+  }
+ ],
+ "dona": [
+  {
+   "es": "El antepasado más probable de la dona es el olykoek holandés, «pastel de aceite», que llegó a Nueva Ámsterdam, hoy Nueva York.",
+   "en": "The doughnut's most likely ancestor is the Dutch olykoek, oil cake, which settlers brought to New Amsterdam, today's New York.",
+   "ja": "ドーナツのご先祖は、オランダの「オリークック」、油のケーキ。移民がニューアムステルダム、今のニューヨークに伝えました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.pbs.org/newshour/nation/8-things-didnt-know-doughnuts",
+     "cita": "Most accounts point to the Dutch \"olykoek,\" literally meaning \"oily cake,\" as the likely ancestor to the American doughnut"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Doughnut",
+     "cita": "Dutch settlers brought olykoek (\"oil cake\") to New York (or New Amsterdam)"
+    }
+   ]
+  },
+  {
+   "es": "En 1809, el escritor Washington Irving describió las donas como bolas de masa dulce, fritas en grasa de cerdo: dough nuts.",
+   "en": "In 1809, writer Washington Irving described doughnuts as balls of sweetened dough, fried in hog's fat, called dough nuts.",
+   "ja": "1809年、作家のワシントン・アーヴィングは、ラードで揚げた甘い生地の玉を「ドウナッツ」と書いています。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Doughnut",
+     "cita": "One of the earliest mentions of \"dough-nut\" was in Washington Irving's 1809 book"
+    },
+    {
+     "url": "https://wordorigins.org/big-list-entries/doughnut",
+     "cita": "an enormous dish of balls of sweetened dough, fried in hog's fat, and called dough nuts"
+    }
+   ]
+  },
+  {
+   "es": "Un marino, Hanson Gregory, aseguró en 1916 que él le había hecho el agujero a la dona, en 1847.",
+   "en": "A sailor, Hanson Gregory, claimed in 1916 that he had put the hole in the doughnut back in 1847.",
+   "ja": "船乗りのハンソン・グレゴリーは1916年、「1847年にドーナツの穴を考えたのは自分だ」と語りました。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://www.pbs.org/newshour/nation/8-things-didnt-know-doughnuts",
+     "cita": "He told a newspaper in 1916 that he had invented the hole in 1847"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Doughnut",
+     "cita": "Hanson Gregory, an American, claimed to have invented the ring-shaped doughnut in 1847"
+    }
+   ]
+  },
+  {
+   "es": "El Día de la Dona nació en Chicago en 1938. Honra a las voluntarias que freían donas para los soldados de la Primera Guerra Mundial.",
+   "en": "Doughnut Day began in Chicago in 1938, honoring the volunteers who fried doughnuts for soldiers in World War One.",
+   "ja": "ドーナツの日は1938年、シカゴで始まりました。第一次世界大戦で兵士にドーナツを揚げたボランティアをたたえる日です。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://time.com/3860708/national-doughnut-day-history",
+     "cita": "During World War I, women volunteering for the Salvation Army made doughnuts for soldiers serving overseas ... National Doughnut Day was launched in 1938 by the Chicago branch of the Salvation Army"
+    },
+    {
+     "url": "https://www.salvationarmyusa.org/stories/the-sweet-history-behind-national-donut-day/",
+     "cita": "The Salvation Army in Chicago launched the very first official National Donut Day."
+    }
+   ]
+  }
+ ],
+ "dorayaki": [
+  {
+   "es": "El dorayaki se llama así porque «dora» es gong en japonés, y su forma redonda recuerda ese instrumento.",
+   "en": "The dorayaki is named for its round, gong-like shape: dora means gong in Japanese.",
+   "ja": "どら焼きの「どら」は、楽器の銅鑼。丸い形が銅鑼に似ているからです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E9%8A%85%E9%91%BC%E7%84%BC",
+     "cita": "その形が銅鑼に似ているところからいう"
+    },
+    {
+     "url": "https://precious.jp/articles/-/4581",
+     "cita": "どら焼きの円盤型は、楽器「銅鑼（どら）」を模しているのが有力な説。"
+    },
+    {
+     "url": "https://www.japan-experience.com/plan-your-trip/to-know/japanese-food/dorayaki-pancake-japanese-pastry",
+     "cita": "The word dora means 'gong' in Japanese, the name of the pastry would come from its round shape"
+    }
+   ]
+  },
+  {
+   "es": "La forma de hoy del dorayaki, dos panqueques con dulce de frijol en medio, se popularizó a principios del siglo veinte.",
+   "en": "The dorayaki's current shape, two pancakes with sweet bean paste in between, caught on in the early twentieth century.",
+   "ja": "どらやきの今の形、2枚の生地であんをはさむ形は、大正時代から広まったと言われています。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://precious.jp/articles/-/4581",
+     "cita": "現在のような、2枚の生地であんこを挟むようになったのは、大正時代からだといわれています。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorayaki",
+     "cita": "Its current shape was invented in 1914 ... in the Ueno district of Tokyo"
+    }
+   ]
+  },
+  {
+   "es": "En Nara, al dorayaki le dicen mikasa, por el monte Mikasa, hoy llamado Wakakusa, al que se parece.",
+   "en": "In Nara, dorayaki is called mikasa, after Mount Mikasa, now called Wakakusa, which it resembles.",
+   "ja": "奈良では、どらやきは「三笠」とも呼ばれます。似ている三笠山は、今の若草山です。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/mikasa.html",
+     "cita": "名の由来になった三笠山は、春日大社の北東に位置する山であり現在は若草山と呼ばれている。"
+    },
+    {
+     "url": "https://www.japan-experience.com/plan-your-trip/to-know/japanese-food/dorayaki-pancake-japanese-pastry",
+     "cita": "it is called mikasa, in reference to Mount Wakakusa, nicknamed Mikasa"
+    },
+    {
+     "url": "https://precious.jp/articles/-/4581",
+     "cita": "別名で「三笠」とも呼ばれていますが、その理由は奈良県の「三笠山」からお名前を頂戴したから、と言われています。"
+    }
+   ]
+  },
+  {
+   "es": "Cuenta la leyenda que el monje guerrero Benkei olvidó su gong en una granja, y que en él se cocieron los primeros dorayakis.",
+   "en": "Legend says the warrior monk Benkei left his gong at a farm, and the first dorayaki were cooked on it.",
+   "ja": "伝説では、弁慶が農家に忘れた銅鑼で焼いたのが、どらやきの始まりと言われています。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Dorayaki",
+     "cita": "Legend has it that the first dorayaki were made when a samurai named Benkei forgot his gong"
+    },
+    {
+     "url": "https://www.japan-experience.com/plan-your-trip/to-know/japanese-food/dorayaki-pancake-japanese-pastry",
+     "cita": "[the farmer] would have fried a cake on this instrument"
+    }
+   ]
+  }
+ ],
+ "concha": [
+  {
+   "es": "Se llama concha porque su cubierta rayada parece el caparazón de una concha de mar.",
+   "en": "It's called concha, seashell, because its striped topping looks like a shell.",
+   "ja": "コンチャはスペイン語で貝がら。しま模様の表面が、貝がらに見えるからです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.chilango.com/comida-y-tragos/la-concha-pan-delicioso-de-donde-viene/",
+     "cita": "su dulce cubierta se asemeja al caparazón de las conchas marinas"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Concha",
+     "cita": "Conchas get their name from their round shape and their striped, seashell-like appearance."
+    }
+   ]
+  },
+  {
+   "es": "La costra crujiente de la concha es una pasta de azúcar, grasa y harina que se le pone encima antes de hornearla.",
+   "en": "The concha's crunchy crust is a paste of sugar, fat and flour that goes on top before baking.",
+   "ja": "コンチャのサクサクの表面は、砂糖とあぶらと小麦粉のペースト。焼く前にのせます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.chilango.com/comida-y-tragos/la-concha-pan-delicioso-de-donde-viene/",
+     "cita": "se hace con azúcar, manteca y harina"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Concha",
+     "cita": "a crunchy topping (composed of flour, butter, and sugar)"
+    }
+   ]
+  },
+  {
+   "es": "Se cree que la concha nació de variaciones del brioche francés que hicieron panaderos en México.",
+   "en": "The concha is thought to have grown out of variations on French brioche made by bakers in Mexico.",
+   "ja": "コンチャは、フランスのブリオッシュをメキシコのパン職人がアレンジして生まれた、と考えられています。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://www.eluniversal.com.mx/menu/sigue-esta-receta-para-hornear-deliciosas-conchas/",
+     "cita": "se cree que la receta de la concha nació de la del brioche francés"
+    },
+    {
+     "url": "https://www.chilango.com/comida-y-tragos/la-concha-pan-delicioso-de-donde-viene/",
+     "cita": "Y se cree que a partir de variaciones de ésta nació la concha."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Concha",
+     "cita": "introduced by French bakers who settled in Mexico, then known as New Spain"
+    }
+   ]
+  },
+  {
+   "es": "Lo clásico es chopear la concha: mojarla en chocolate caliente, café o leche, muchas veces en el desayuno.",
+   "en": "The classic move is dunking a concha in hot chocolate, coffee or milk, often at breakfast.",
+   "ja": "コンチャの定番の食べ方は、ホットチョコやコーヒー、牛乳にひたすこと。朝ごはんによく食べます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.eluniversal.com.mx/menu/sigue-esta-receta-para-hornear-deliciosas-conchas/",
+     "cita": "para chopear con un buen chocolate caliente, café o leche"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Concha",
+     "cita": "Conchas are regularly eaten for breakfast, often paired with drinks such as milk or coffee."
+    }
+   ]
+  }
+ ],
+ "melonpan": [
+  {
+   "es": "La explicación más común del nombre del melonpan: su costra cuadriculada recuerda la cáscara de un melón.",
+   "en": "The most common explanation for melon pan's name: its criss-cross crust looks like a melon rind.",
+   "ja": "メロンパンの名前の由来でいちばん有名なのは、格子もようの表面がメロンの皮に似ているから、という説です。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://precious.jp/articles/-/20116",
+     "cita": "丸い形と格子状の模様が入った焼き上がりがマスクメロンに似ていることからメロンパンと呼ばれ出した、というのがもっともポピュラーな由来でしょう。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Melonpan",
+     "cita": "because the grid or net-like pattern of the crispy surface looks like the rind of some melons"
+    }
+   ]
+  },
+  {
+   "es": "Y el melonpan no sabe a melón: es pan dulce cubierto con una masa crujiente, como de galleta.",
+   "en": "And melon pan doesn't taste of melon: it's sweet bread under a crunchy, cookie-like crust.",
+   "ja": "メロンパンは、ふつうはメロンの味はしません。甘いパンを、クッキーのような生地でおおっています。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Melonpan",
+     "cita": "It is not traditionally melon-flavored."
+    },
+    {
+     "url": "https://www.japan-experience.com/to-know/chopsticks-at-the-ready/melonpan",
+     "cita": "It consists of a brioche dough covered with a cracked cookie-like dough which gives it its crunchy texture."
+    }
+   ]
+  },
+  {
+   "es": "En partes del oeste de Japón al melonpan le dicen sunrise; y en Kobe, melonpan es otro pan, ovalado y con frijol blanco.",
+   "en": "In parts of western Japan, melon pan is called sunrise. And in Kobe, melon pan is another bread: oval, with white bean paste.",
+   "ja": "西日本の一部では「サンライズ」と呼びます。神戸では、白あん入りのアーモンド形のパンが「メロンパン」です。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.kobe-np.co.jp/rentoku/machiaru/201610/0009575037.shtml",
+     "cita": "全国的には呼び名はメロンパンなのだが、神戸では、なぜか「サンライズ」と呼ばれている。／神戸などでは、アーモンドの形で中に白あんが入ったパンを「メロンパン」と呼ぶことが多い。"
+    },
+    {
+     "url": "https://precious.jp/articles/-/20116",
+     "cita": "京都、滋賀、広島、愛媛、兵庫などの西日本の一部では、ドーム型のメロンパンを「サンライズ」という名前で呼ぶ地域もあります。"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Melonpan",
+     "cita": "In parts of the Kansai, Chūgoku, and Shikoku regions, a variation with a radiating line pattern is called \"sunrise\"."
+    }
+   ]
+  },
+  {
+   "es": "La palabra japonesa pan viene del portugués pão: el pan llegó a Japón con los portugueses en el siglo dieciséis.",
+   "en": "The Japanese word pan comes from the Portuguese pão: bread arrived in Japan with the Portuguese in the sixteenth century.",
+   "ja": "日本語の「パン」は、ポルトガル語の「パン」から。16世紀にポルトガル人が伝えました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://kotobank.jp/word/%E3%83%91%E3%83%B3-362590",
+     "cita": "日本語のパンはポルトガル語のpãoからきた名で／天文年間（1532-55）に来航したポルトガル人によってであった"
+    },
+    {
+     "url": "https://www.japan-experience.com/to-know/chopsticks-at-the-ready/melonpan",
+     "cita": "pan is a word borrowed from Portuguese for bread"
+    }
+   ]
+  }
+ ],
+ "muerto": [
+  {
+   "es": "La forma redonda del pan de muerto es el ciclo de la vida y la muerte; las tiras, los huesos o las lágrimas, y la bolita, el cráneo.",
+   "en": "The round shape of pan de muerto stands for the cycle of life and death; the strips are bones or tears, and the little ball, the skull.",
+   "ja": "パン・デ・ムエルトの丸い形は、生と死のめぐり。上のすじは骨か涙、まん中の玉は頭を表します。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/pan-de-muerto-origen-historia-simbolismo/",
+     "cita": "su forma redonda representa el ciclo de la vida y la muerte; las canillas o tiras superiores, los huesos del difunto o las lágrimas por la pérdida; y la bolita central, el cráneo."
+    },
+    {
+     "url": "https://www.milenio.com/cultura/significado-huesitos-pan-muerto",
+     "cita": "el ciclo de la vida y la muerte ... los huesos de los difuntos ... suele representar el cráneo"
+    }
+   ]
+  },
+  {
+   "es": "El trigo llegó con los españoles: el pan de muerto de trigo y azúcar surgió en el Virreinato.",
+   "en": "Wheat arrived with the Spanish: pan de muerto made with wheat and sugar appeared in colonial times.",
+   "ja": "小麦はスペイン人が持ちこみました。小麦と砂糖のパン・デ・ムエルトは、植民地時代に生まれました。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/pan-de-muerto-origen-historia-simbolismo/",
+     "cita": "Con la llegada de los españoles se introdujo el trigo, ingrediente ausente en la dieta mesoamericana."
+    },
+    {
+     "url": "https://www.gob.mx/sre/articulos/pan-de-muerto-or-mexican-bread-of-the-dead-a-delicious-tradition",
+     "cita": "is not until the Viceroyalty when it is made with wheat and sugar"
+    }
+   ]
+  },
+  {
+   "es": "El pan de muerto se come a principios de noviembre y se pone en las ofrendas de Día de Muertos, para recibir a los difuntos.",
+   "en": "Pan de muerto is eaten in early November and set on Day of the Dead altars, to welcome the departed home.",
+   "ja": "パン・デ・ムエルトは11月のはじめに食べ、死者の日の祭壇にそなえて、帰ってくる人たちをむかえます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.gob.mx/sre/articulos/pan-de-muerto-or-mexican-bread-of-the-dead-a-delicious-tradition",
+     "cita": "Traditionally, pan de muerto is eaten every year in November"
+    },
+    {
+     "url": "https://www.nationalgeographic.com/travel/article/pan-de-muertos-bread-day-of-the-dead",
+     "cita": "Gifts of sweets, mescal, and pan de muerto are laid out on ofrendas, or altars, to welcome the dead home."
+    }
+   ]
+  },
+  {
+   "es": "En Oaxaca, al pan de muerto le ponen una carita pintada: es el alma del difunto que vuelve de visita.",
+   "en": "In Oaxaca, pan de muerto gets a little painted face: the soul of the departed, coming back to visit.",
+   "ja": "オアハカでは、パン・デ・ムエルトに顔のかざりをのせます。会いに帰ってくる魂のしるしです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/pan-de-muerto-origen-historia-simbolismo/",
+     "cita": "En estas fechas, suele añadirse una pequeña imagen de rostro que representa el alma del difunto."
+    },
+    {
+     "url": "https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/conoces-las-caritas-de-pan/",
+     "cita": "Son originarias de Oaxaca, México. ... Simbolizan las almas que regresan a visitar a sus seres queridos."
+    }
+   ]
+  }
+ ],
+ "rosca": [
+  {
+   "es": "La forma redonda de la rosca evoca las coronas de los Reyes Magos, y las frutas cristalizadas, sus joyas.",
+   "en": "The rosca's round shape evokes the crowns of the Three Wise Men, and the candied fruit, their jewels.",
+   "ja": "ロスカの丸い形は東方の三博士の王冠、のせた果物の砂糖づけは宝石を表します。",
+   "seguridad": "media",
+   "fuentes": [
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/rosca-de-reyes-origen-y-simbolos/",
+     "cita": "representa una corona ... representan las joyas incrustadas en las coronas de los Reyes Magos"
+    },
+    {
+     "url": "https://es.wikipedia.org/wiki/Rosca_de_reyes",
+     "cita": "imita más o menos una corona real, cubierto de frutas escarchadas, que semejan las joyas de la corona"
+    },
+    {
+     "url": "https://www.eluniversal.com.mx/articulo/cultura/2017/01/4/cual-es-el-origen-de-la-rosca-de-reyes",
+     "cita": "también evoca las coronas de los Reyes Magos"
+    }
+   ]
+  },
+  {
+   "es": "El muñequito escondido en la rosca es el Niño Jesús, al que María y José ocultaron para salvarlo de Herodes.",
+   "en": "The little figure hidden in the rosca is the baby Jesus, whom Mary and Joseph hid to save him from Herod.",
+   "ja": "ロスカの中にかくれた小さな人形は、ヘロデ王から守るためにかくされた幼子イエスです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/rosca-de-reyes-origen-y-simbolos/",
+     "cita": "ocultado por María y José para salvarlo de Herodes"
+    },
+    {
+     "url": "https://es.wikipedia.org/wiki/Rosca_de_reyes",
+     "cita": "lo que simboliza que el niño tuvo que ser escondido y protegido de la matanza de Herodes"
+    }
+   ]
+  },
+  {
+   "es": "A quien le sale el muñeco de la rosca le toca invitar tamales y atole el 2 de febrero, Día de la Candelaria.",
+   "en": "Whoever finds the figure in the rosca has to treat everyone to tamales and atole on February second, Candlemas.",
+   "ja": "ロスカの人形が当たった人は、2月2日の聖燭祭に、タマルとアトレをごちそうする番です。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.eluniversal.com.mx/articulo/cultura/2017/01/4/cual-es-el-origen-de-la-rosca-de-reyes",
+     "cita": "regalan a los comensales atole y tamales el 2 de febrero"
+    },
+    {
+     "url": "https://es.wikipedia.org/wiki/Rosca_de_reyes",
+     "cita": "se compromete a dar una fiesta y preparar tamales para todos los presentes durante el Día de la Candelaria (2 de febrero)"
+    },
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/rosca-de-reyes-origen-y-simbolos/",
+     "cita": "acompañados de una taza de chocolate o atole"
+    }
+   ]
+  },
+  {
+   "es": "La rosca llegó de España en el Virreinato. Allá, el roscón esconde un haba, y a quien le sale, le toca pagarlo.",
+   "en": "The rosca came from Spain in colonial times. There, the roscón hides a fava bean, and whoever gets it pays for the roscón.",
+   "ja": "ロスカは植民地時代にスペインから伝わりました。スペインのロスコンにはソラマメが入っていて、当たった人がお代をはらいます。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://www.eluniversal.com.mx/articulo/cultura/2017/01/4/cual-es-el-origen-de-la-rosca-de-reyes",
+     "cita": "llegó a México durante el Virreinato"
+    },
+    {
+     "url": "https://unamglobal.unam.mx/global_revista/rosca-de-reyes-origen-y-simbolos/",
+     "cita": "nos llegó de los españoles ... durante el Virreinato"
+    },
+    {
+     "url": "https://es.wikipedia.org/wiki/Rosca_de_reyes",
+     "cita": "es tradición que aquel que encuentre el haba pague el roscón"
+    },
+    {
+     "url": "https://es.euronews.com/2026/01/01/este-es-el-origen-del-roscon-de-reyes",
+     "cita": "cuando encuentras el haba has de pagar el roscón"
+    }
+   ]
+  }
+ ],
+ "ayotl": [
+  {
+   "es": "Ayotl quiere decir tortuga en náhuatl: por eso la Ayotl dorada es una tortuga de pan.",
+   "en": "Ayotl means turtle in Nahuatl: that's why the Golden Ayotl is a turtle made of bread.",
+   "ja": "アヨトルは、ナワトル語でカメ。だから金色のアヨトルは、カメの形のパンなのです。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://nahuatl.wired-humanities.org/node/173603",
+     "cita": "ayotl. — «a freshwater turtle (see Molina)»; Molina: «ayotl. tortuga.»; Karttunen: «turtle, tortoise / tortuga»"
+    },
+    {
+     "url": "https://en.wiktionary.org/wiki/ayotl",
+     "cita": "ayotl: turtle (náhuatl clásico; también «ayutl»); del extracto del buscador"
+    }
+   ]
+  },
+  {
+   "es": "Y armadillo, en náhuatl, se dice ayotochtli: tortuga-conejo.",
+   "en": "And the Nahuatl word for armadillo is ayotochtli: turtle-rabbit.",
+   "ja": "ちなみに、ナワトル語でアルマジロは「アヨトチトリ」。カメウサギ、という意味です。",
+   "seguridad": "alta",
+   "fuentes": [
+    {
+     "url": "https://en.wiktionary.org/wiki/ayotochtli",
+     "cita": "ayotochtli: «an armadillo, literally a turtle-rabbit» (del extracto del buscador)"
+    },
+    {
+     "url": "https://nahuatl.wired-humanities.org/content/ayotochtli",
+     "cita": "«an armadillo, literally a turtle-rabbit»; Peterson y Green (1990): «hence, its Nahuatl name, ayotochtli, that combines turtle (ayotl) with rabbit (tochtli).»"
+    }
+   ]
+  }
+ ]
+}

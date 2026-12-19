@@ -23,7 +23,8 @@ El guion es un JSON:
   - `completo: true` con `video`: el vídeo llena el cuadro y el texto va abajo, en una franja;
   - `arriba: true` con `video` (horizontal): el juego arriba, centrado y sin nada encima (`ancho`, 1280 por
     omisión: un juego de 320x180 a 4x), el cuadro de diálogo debajo y, si el guion trae `marcador`, a los lados
-    los equipos con sus soldados (la partida larga de War Zone, 9-nov-2026; ver marcador());
+    los equipos con sus soldados (la partida larga de War Zone, 9-nov-2026; ver marcador()); en vertical, lo mismo
+    con un juego vertical (PanPam!, 720x1456: el cuadro de diálogo, pegado abajo en ABAJO_JUEGO);
   - `palabra: {jp, lectura, es, num?}`: la tarjeta de una palabra en japonés (fuente IPAex de jlptest);
   - `cuenta: {numero, arriba, abajo}`: el número en grande (la cuenta regresiva al JLPT), con una línea
     arriba y otra abajo;
@@ -63,6 +64,9 @@ CALLADA = 3.0           # tras tantos segundos sin voz, el cuadro de diálogo se
 VERTICAL_ANCHO = 608
 LADO = (1292, 250, 1892, 1044)
 ABAJO = 1270            # en vertical, dónde empieza el cuadro de diálogo de una escena `completo` (deja libres 330 px abajo)
+# en vertical, el cuadro de una escena `arriba` (la partida larga de PanPam!, 18-dic-2026: el juego vertical a 720x1456 arriba,
+# sin nada encima, y LeIA debajo, pegada abajo): x0, y0, x1, y1
+ABAJO_JUEGO = (40, 1488, 1040, 1806)
 AVENIR = '/System/Library/Fonts/Avenir Next.ttc'
 JAPONESA = os.path.expanduser('~/Documents/jlptest/fuentes/ipaexg.ttf')
 PIXEL = os.path.expanduser('~/Documents/daily challenge/src/fonts/PressStart2P-Regular.ttf')   # la del diálogo
@@ -76,6 +80,11 @@ JAPONES = False         # `"fuente": "pixel-ja"`: lo que lleve kana o kanji va e
 # feedback-japones-legible); va en múltiplos de 12, donde sus píxeles caen enteros
 PIXELMPLUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fuentes', 'PixelMplus12-Regular.ttf')
 JAPONES_12 = False
+# `"fuente": "pixel-k8x12"` (18-dic-2026, la partida larga de PanPam!): el japonés en k8x12 (8x12, kanji de 7x11, de Num Kadoma,
+# libre; fuentes/LICENSE-k8x12.txt), la letra japonesa de los juegos pixel desde el 6-nov (feedback-japones-legible); va al
+# 1.5 del tamaño pedido en múltiplos de 12 (pedir 24 da 36: el kanji, a 3x), donde sus píxeles caen enteros
+K8X12 = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fuentes', 'k8x12.ttf')
+JAPONES_K8 = False
 LAMINAS = None          # el módulo de las escenas `lamina` (`laminas` en el guion)
 
 
@@ -83,6 +92,8 @@ def pixel(tam, texto=''):
     """La fuente pixel para `texto`: Press Start 2P, o Misaki si el guion es japonés y el texto lleva kana o kanji
     (Misaki mide 8 el carácter ancho y 4 el latino: con el mismo tamaño las dos casan en la rejilla)."""
     ja = JAPONES and any(ord(ch) > 0x2E7F for ch in texto)
+    if ja and JAPONES_K8:   # k8x12, a 1.5 del tamaño latino (mide 8 de ancho por 12 de alto: a 2x se quedaba chica junto a la latina)
+        return ImageFont.truetype(K8X12, max(12, round(tam * 1.5 / 12) * 12))
     if ja and JAPONES_12:   # PixelMplus12, un poco más grande que la latina (su kana es más delgada)
         return ImageFont.truetype(PIXELMPLUS, max(12, round(tam * 1.15 / 12) * 12))
     if ja:   # los kanji de Misaki son 7x7 y los kana más chicos: un tercio más grande para que se lea como la latina
@@ -140,6 +151,8 @@ def marcador(im, m, t, x0, ancho, alto, c):
         return marcador_naciones(im, m, t, x0, ancho, alto, c)
     if m.get('tipo') == 'zanei':
         return marcador_zanei(im, m, t, x0, ancho, alto, c)
+    if m.get('tipo') == 'panpam':
+        return marcador_panpam(im, m, t, x0, ancho, alto, c)
     if '_ts' not in m:
         m['_ts'] = [s['t'] for s in m['estados']]
     est = m['estados'][max(0, bisect.bisect_right(m['_ts'], t + 1e-6) - 1)]
@@ -332,6 +345,55 @@ def marcador_zanei(im, m, t, x0, ancho, alto, c):
     pintar(d, (xd + 240, 66), 'ZANEI', pixel(48, 'ZANEI'), blanco)
     d.text((xd + 242, 140), '天使の残影', font=ImageFont.truetype(PIXELMPLUS, 36), fill=acento)
     m['_izq'] = im.crop((0, 0, x0 - 4, alto)); m['_der'] = im.crop((xd, 0, im.size[0], 232)); m['_pintado'] = (ie, x0, ancho, alto)
+
+
+def marcador_panpam(im, m, t, x0, ancho, alto, c):
+    """Los lados de la partida larga de PanPam! (18-dic-2026), un juego vertical arriba en un vídeo vertical: a la izquierda la
+    cadena de los diez panes, con cuántos se han hecho de cada uno (los que aún no salen, en sombra; el más grande, resaltado);
+    a la derecha el logo y la cuenta: panes soltados, fusiones, el combo más alto, quién carga el pan y el tiempo de partida.
+    `m`: {tipo: 'panpam', piezas: [10 png], logo, rotulos: {cadena, soltados, fusiones, combo, carga, tiempo}, nombres: {kawaii,
+    cool}, colores: {kawaii, cool}, estados: [{t, hechos: [10 cuentas], max, sol, fus, cmb, tit, seg}]}; `t`, el segundo del
+    vídeo del juego. Sólo se vuelve a pintar cuando cambia el estado (cada medio segundo)."""
+    import bisect
+    if '_ts' not in m:
+        m['_ts'] = [s['t'] for s in m['estados']]
+    ie = max(0, bisect.bisect_right(m['_ts'], t + 1e-6) - 1); est = m['estados'][ie]
+    xd = x0 + ancho + 4
+    if m.get('_pintado') == (ie, x0, ancho, alto):
+        im.paste(m['_izq'], (0, 0)); im.paste(m['_der'], (xd, 0)); return
+    d = ImageDraw.Draw(im)
+    acento, tenue, blanco, sombra = color(c['acento']), color(c['tenue']), (255, 241, 220), (58, 31, 56)
+    if '_piezas' not in m:   # los dibujos del juego, a 72 px; y su sombra (los que aún no salen)
+        m['_piezas'] = []
+        for ruta in m['piezas']:
+            p = Image.open(ruta).convert('RGBA'); p = p.resize((72, 72), Image.LANCZOS if p.size[0] > 72 else Image.NEAREST)
+            s = Image.new('RGBA', p.size, (*sombra, 255)); s.putalpha(p.getchannel('A'))
+            m['_piezas'].append((p, s))
+        lg = Image.open(m['logo']).convert('RGBA'); k = (x0 - 24) / lg.size[0]
+        m['_logo'] = lg.resize((round(lg.size[0] * k), round(lg.size[1] * k)), Image.LANCZOS)
+    rot = m['rotulos']
+    # la izquierda: la cadena
+    pintar(d, (x0 // 2, 34), rot['cadena'], pixel(24, rot['cadena']), acento, 'ma')
+    y0, paso = 92, (alto - 92 - 16) // 10
+    for i, (p, s) in enumerate(m['_piezas']):
+        y = y0 + i * paso; nivel = i + 1; salio = est['max'] >= nivel
+        if salio and nivel == est['max']:   # el más grande hasta ahora
+            d.rectangle([8, y - 6, x0 - 10, y + 84], outline=acento, width=4)
+        im.paste(p if salio else s, (18, y + 3), p if salio else s)
+        n = est['hechos'][i]
+        if salio and nivel > 1 and n:
+            txt = f'x{n}'; fn = pixel(24 if len(txt) <= 3 else 16, txt)
+            pintar(d, (x0 - 18, y + 30), txt, fn, blanco, 'rm')
+    # la derecha: el logo y la cuenta
+    im.paste(m['_logo'], (xd + 12, 24), m['_logo'])
+    y = 40 + m['_logo'].size[1] + 40
+    filas = [(rot['soltados'], str(est['sol']), blanco), (rot['fusiones'], str(est['fus']), blanco), (rot['combo'], f"x{est['cmb']}" if est['cmb'] else '-', acento),
+             (rot['carga'], m['nombres'].get(est['tit'], ''), color(m['colores'].get(est['tit'], c['texto']))), (rot['tiempo'], f"{est['seg'] // 60}:{est['seg'] % 60:02d}", blanco)]
+    for rotulo, valor, col in filas:
+        pintar(d, (xd + 14, y), rotulo, pixel(16, rotulo), tenue)
+        pintar(d, (xd + 14, y + 30), valor, pixel(32, valor), col)
+        y += 110
+    m['_izq'] = im.crop((0, 0, x0 - 4, alto)); m['_der'] = im.crop((xd, 0, im.size[0], alto)); m['_pintado'] = (ie, x0, ancho, alto)
 
 
 def horizontal():
@@ -661,6 +723,8 @@ class Escena:
             x0, y0, x1, y1, tam = 40, 1150, W - 40, 1470, 24 if JAPONES else 27
             if e.get('completo'):   # el juego llena la pantalla: el cuadro, pegado abajo
                 y0, y1 = ABAJO, ABAJO + 320
+            elif e.get('arriba'):   # un juego vertical arriba: el cuadro, debajo de él y pegado abajo (letra de 24: la pixel no se emborrona)
+                (x0, y0, x1, y1), tam = ABAJO_JUEGO, 24
         d = ImageDraw.Draw(im, 'RGBA')
         # la ventana: borde blanco doble y fondo azul de SNES, un poco transparente
         a = round(235 * aparece)
@@ -703,7 +767,7 @@ class Escena:
             if resto <= 0:
                 break
             pintar(d, (tx, y), linea[:resto].replace('\u00a0', ' '), ft, (255, 255, 255, a))
-            resto -= len(linea) + len(sep); y += round(ft.size * 1.75)   # el salto va con la fuente real (Misaki sale un tercio más grande)
+            resto -= len(linea) + len(sep); y += round(ft.size * (1.4 if ft.path == K8X12 else 1.75))   # el salto va con la fuente real (Misaki sale un tercio más grande; k8x12 ya trae su interlínea)
         if cuantas >= len(texto) and int(t * 3) % 2 == 0:   # el ▼ de «sigue»
             vx, vy = x1 - 50, y1 - 46
             d.polygon([(vx, vy), (vx + 22, vy), (vx + 11, vy + 14)], fill=(255, 255, 255, a))
@@ -797,12 +861,12 @@ class Escena:
 
 
 def main():
-    global W, H, TODO_PIXEL, JAPONES, JAPONES_12
+    global W, H, TODO_PIXEL, JAPONES, JAPONES_12, JAPONES_K8
     g = json.load(open(sys.argv[1], encoding='utf-8'))
     if g.get('formato') == 'horizontal':
         W, H = 1920, 1080
-    TODO_PIXEL = g.get('fuente') in ('pixel', 'pixel-ja', 'pixel-ja12'); JAPONES = g.get('fuente') in ('pixel-ja', 'pixel-ja12')
-    JAPONES_12 = g.get('fuente') == 'pixel-ja12'
+    TODO_PIXEL = g.get('fuente') in ('pixel', 'pixel-ja', 'pixel-ja12', 'pixel-k8x12'); JAPONES = g.get('fuente') in ('pixel-ja', 'pixel-ja12', 'pixel-k8x12')
+    JAPONES_12 = g.get('fuente') == 'pixel-ja12'; JAPONES_K8 = g.get('fuente') == 'pixel-k8x12'
     if JAPONES:   # el punto medio latino no está en Misaki y mide distinto: se cambia antes de medir nada
         ja = lambda t: t.replace('·', '・') if any(ord(ch) > 0x2E7F for ch in t) else t
         for e in g['escenas']:

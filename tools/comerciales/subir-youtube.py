@@ -34,6 +34,8 @@ APPS = {
     'kazan': {'nombre': 'Kazan', 'web': 'https://kazan.dailychallenge.click', 'juega': 'juega', 'play': 'dev.ayotl.kazan', 'ios': 'dev.ayotl.kazan'},
     'zanei': {'nombre': 'ZANEI', 'web': 'https://dailychallenge.click/zanei', 'juega': 'juega', 'play': 'dev.ayotl.zanei', 'ios': 'dev.ayotl.zanei'},
     'jlptest': {'nombre': 'jlptest', 'web': 'https://jlptest.org', 'juega': 'practica', 'play': 'org.jlptest.twa', 'ios': 'org.jlptest.app'},   # iOS a la venta desde el 11-nov-2026
+    # PanPam! (18-dic-2026): sólo Android y la web (Apple la rechazó el 30-nov); el título de sus partidas largas, «PANPAM!: …»
+    'panpam': {'nombre': 'PanPam!', 'web': 'https://dailychallenge.click/panpam', 'juega': 'juega', 'play': 'dev.ayotl.panpam', 'ios': None, 'prefijos': ['PANPAM!:']},
     # «Algoritmos en pixel» (9-nov-2026): Shorts con su lección en ayotl.dev/aprende; una lista por idioma
     'algoritmos': {'nombre': 'Algoritmos', 'web': 'https://ayotl.dev/aprende/algoritmos', 'juega': 'aprende', 'play': None, 'ios': None},
     'algorithms': {'nombre': 'Algorithms', 'web': 'https://ayotl.dev/en/learn/algoritmos', 'juega': 'aprende', 'play': None, 'ios': None},

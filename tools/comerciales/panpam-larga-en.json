@@ -1,0 +1,944 @@
+{
+ "fuente": "pixel",
+ "voz": "en-US-Chirp3-HD-Achernar",
+ "idioma": "en-US",
+ "presentadora": {
+  "nombre": "LeIA",
+  "caras": "avatar"
+ },
+ "colores": {
+  "fondo": "#0d0a10",
+  "acento": "#ff5fa2",
+  "texto": "#fff1dc",
+  "tenue": "#ff9cc4",
+  "sobre_acento": "#0d0a10",
+  "borde": "#6b2f5b"
+ },
+ "marca": {
+  "logo": "panpam/logo.png",
+  "logo_ancho": 882,
+  "lema": "Drop · merge · pam!",
+  "sitio": "dailychallenge.click/panpam",
+  "pie": "Free in the browser and on Android"
+ },
+ "acercamiento": false,
+ "salida": "~/Documents/ayotl/tools/comerciales/salida/panpam-larga-en.mp4",
+ "musica": {
+  "archivo": "panpam-larga/es/sonido.wav",
+  "desde": 0,
+  "volumen": 0.055,
+  "agacha": 0.55
+ },
+ "marcador": "panpam-larga/marcador-en.json",
+ "escenas": [
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.0,
+   "dur": 0.3,
+   "capitulo": "The game"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 0.3,
+   "dur": 5.514,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Hi! I'm Leia. Today in Pan Pam: a full game, played by the computer.",
+   "dice": "Hi! I'm LeIA. Today in PanPam!: a full game, played by the computer."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 5.814,
+   "dur": 1.586,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 7.4,
+   "dur": 7.146,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Free play: two of a kind merge and grow into the next bread. If the pile crosses the line, game over."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 14.546,
+   "dur": 2.634,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Momo has long hair and red eyes."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.18,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.43,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 17.53,
+   "dur": 5.706,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The dorayaki is named for its round, gong-like shape: dora means gong in Japanese."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 23.236,
+   "dur": 2.058,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "The game's first concha!",
+   "capitulo": "The first concha"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 25.294,
+   "dur": 5.946,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "It's called concha, seashell, because its striped topping looks like a shell."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 31.24,
+   "dur": 2.514,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Melon pan! Bread seven of ten."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 33.754,
+   "dur": 6.234,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The most common explanation for melon pan's name: its criss-cross crust looks like a melon rind."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 39.988,
+   "dur": 6.546,
+   "continua": true,
+   "cara": "normal",
+   "voz": "On the left, the chain of ten breads and how many of each so far; on the right, the game stats."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 46.534,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 46.784,
+   "dur": 3.738,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Switch: now Momo is carrying."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 50.522,
+   "dur": 4.146,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "The music for this game: Chopin's Revolutionary Étude."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 54.668,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 54.918,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Combo times four! Delicious!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 57.744,
+   "dur": 6.594,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Hanami dango, in three colors, pink, white and green, is eaten while viewing the cherry blossoms."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 64.338,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 64.588,
+   "dur": 3.786,
+   "continua": true,
+   "cara": "normal",
+   "voz": "50 breads dropped and 705 points."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 68.374,
+   "dur": 3.978,
+   "continua": true,
+   "cara": "guino",
+   "voz": "What's an AI's favorite snack? Microchips."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.352,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.602,
+   "dur": 0.265,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.867,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 72.967,
+   "dur": 2.946,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Pan de muerto! Up to number eight.",
+   "capitulo": "Pan de muerto"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 75.913,
+   "dur": 6.906,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The round shape of pan de muerto stands for the cycle of life and death; the strips are bones or tears,"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 82.819,
+   "dur": 2.946,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "and the little ball, the skull."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 85.765,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Now playing Bach's Invention number 13."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 89.191,
+   "dur": 2.106,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Momo's turn."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 91.297,
+   "dur": 6.138,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Momo and Kai take turns carrying the bread: they switch every five to eight breads."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 97.435,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 97.685,
+   "dur": 1.746,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Another melon pan!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 99.431,
+   "dur": 5.706,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The polvorón is named after polvo, dust: it crumbles to powder when you eat it."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 105.137,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 105.387,
+   "dur": 3.858,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Why did the bread go to the gym? To get buns of steel."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.245,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.495,
+   "dur": 0.172,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.667,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.767,
+   "dur": 0.2,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 109.967,
+   "dur": 3.066,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The rosca de Reyes! Just one to go.",
+   "capitulo": "Rosca de Reyes"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 113.033,
+   "dur": 7.314,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The rosca's round shape evokes the crowns of the Three Wise Men, and the candied fruit, their jewels."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 120.347,
+   "dur": 3.306,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "A chain of five, and out comes a concha!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 123.653,
+   "dur": 6.186,
+   "continua": true,
+   "cara": "normal",
+   "voz": "2526 points so far; the biggest bread: the rosca de Reyes.",
+   "dice": "2,526 points so far; the biggest bread: the rosca de Reyes."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 129.839,
+   "dur": 7.146,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Breads start feeling heavy to Momo from the daifuku up; to Kai, from the donut. Look at their straining faces."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 136.985,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 137.235,
+   "dur": 8.178,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Daifuku was first called harabuto mochi, big-belly mochi, for its shape; later it became daifuku, written as great luck."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 145.413,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 145.663,
+   "dur": 2.058,
+   "continua": true,
+   "cara": "normal",
+   "voz": "Momo takes the bread."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 147.721,
+   "dur": 1.194,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Yes!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 148.915,
+   "dur": 0.518,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 149.433,
+   "dur": 2.178,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Another rosca de Reyes!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 151.611,
+   "dur": 3.018,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The Golden Ayotl! The biggest bread in the game!",
+   "capitulo": "The Golden Ayotl!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 154.629,
+   "dur": 5.898,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Ayotl means turtle in Nahuatl: that's why the Golden Ayotl is a turtle made of bread."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 160.527,
+   "dur": 6.426,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "When they drop the bread, they comment on what just happened: a big merge, a chain or a scare."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 166.953,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 167.203,
+   "dur": 6.306,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The doughnut's most likely ancestor is the Dutch olykoek, oil cake, which settlers brought to New Amsterdam,"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 173.509,
+   "dur": 1.554,
+   "continua": true,
+   "cara": "normal",
+   "voz": "today's New York."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 175.063,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 175.313,
+   "dur": 4.626,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "New music: the Allegretto from Beethoven's Seventh Symphony."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 179.939,
+   "dur": 4.794,
+   "continua": true,
+   "cara": "normal",
+   "voz": "152 breads dropped and 3505 points.",
+   "dice": "152 breads dropped and 3,505 points."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 184.733,
+   "dur": 3.426,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "One after another: combo times five!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 188.159,
+   "dur": 2.274,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Melon pan again!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 190.433,
+   "dur": 6.666,
+   "continua": true,
+   "cara": "normal",
+   "voz": "The chain has ten breads, from dango to the Golden Ayotl. Each one comes from merging two of the one before."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 197.099,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 197.349,
+   "dur": 5.154,
+   "continua": true,
+   "cara": "guino",
+   "voz": "Why does the computer play so well? It has tons of experience with stacks."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 202.503,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 202.753,
+   "dur": 5.778,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "In autumn, at tsukimi, the moon-viewing festival, white dango are offered to the full moon."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 208.531,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 208.781,
+   "dur": 2.394,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Past 4000 points already!",
+   "dice": "Past 4,000 points already!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 211.175,
+   "dur": 2.298,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Combo times three! Sweet!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 213.473,
+   "dur": 2.658,
+   "continua": true,
+   "cara": "normal",
+   "voz": "A melon pan is worth twenty-eight points."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.131,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.381,
+   "dur": 0.319,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.7,
+   "dur": 0.1,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 216.8,
+   "dur": 4.026,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "A chain of five, and out comes a pan de muerto!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 220.826,
+   "dur": 4.866,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "Top right is the NEXT bread. The computer checks it before dropping the current one."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 225.692,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 225.942,
+   "dur": 0.291,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 226.233,
+   "dur": 0.767,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.0,
+   "dur": 0.333,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 227.333,
+   "dur": 7.386,
+   "continua": true,
+   "cara": "pensando",
+   "voz": "The polvorón was born in Andalusia, made with lard from the December pig slaughter. That's why it's a Christmas sweet."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 234.719,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 234.969,
+   "dur": 3.114,
+   "continua": true,
+   "cara": "normal",
+   "voz": "It's made by Ayotl, a one-person studio."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.083,
+   "dur": 0.25,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.333,
+   "dur": 0.3,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 238.633,
+   "dur": 0.906,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "Oops!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 239.539,
+   "dur": 0.294,
+   "continua": true
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 239.833,
+   "dur": 4.314,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Uh-oh! The pile is reaching the line."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 244.147,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Careful: close to the line again!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 246.973,
+   "dur": 2.274,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "The line, the line!"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 249.247,
+   "dur": 4.818,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "Danger! If a bread stays above it for two seconds, it's over."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 254.065,
+   "dur": 2.826,
+   "continua": true,
+   "cara": "sorpresa",
+   "voz": "And that's it! A bread stayed above the line.",
+   "capitulo": "The end"
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 256.891,
+   "dur": 7.746,
+   "continua": true,
+   "cara": "feliz",
+   "voz": "5235 points! In 4 minutes it dropped 218 breads, made 199 merges and reached the Golden Ayotl.",
+   "dice": "5,235 points! In 4 minutes it dropped 218 breads, made 199 merges and reached the Golden Ayotl."
+  },
+  {
+   "video": "panpam-larga/en/largo.mp4",
+   "arriba": true,
+   "ancho": 720,
+   "desde": 264.637,
+   "dur": 7.626,
+   "continua": true,
+   "cara": "guino",
+   "voz": "And in this one game it won 21 of the 38 dressing-room prizes, like the King's crown and the golden turtle."
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "How far up the chain would you get?",
+   "capitulo": "Play free"
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Pan Pam is free: in your browser at daily challenge dot click slash pan pam, and on Android, on Google Play.",
+   "dice": "PanPam! is free: in your browser at dailychallenge.click/panpam, and on Android, on Google Play.",
+   "continua": true
+  },
+  {
+   "final": true,
+   "cara": "guino",
+   "voz": "Subscribed yet? Follow us for more games like this one.",
+   "continua": true
+  }
+ ]
+}
