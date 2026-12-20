@@ -77,7 +77,10 @@
   "¿Por qué una IA no le teme a los derrumbes? Porque siempre tiene copia de seguridad.",
   "¿Por qué las cerezas de {juego} siempre andan en grupo? Porque una sola no alcanza para el bono.",
   "Mis chistes son extra... extra malos.",
-  "¿Por qué la computadora no se aburre ni dentro de un túnel? Porque siempre tiene una ventana abierta."
+  "¿Por qué la computadora no se aburre ni dentro de un túnel? Porque siempre tiene una ventana abierta.",
+  "¿Cuál es el colmo de un caballero de {juego}? Tener una lanza y nunca lanzarla.",
+  "Mis chistes son como los huevos de {juego}: si no los recoges a tiempo, nace otro.",
+  "Este juego sí que es de altos vuelos."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -157,7 +160,10 @@
   "Why don't AIs fear cave-ins? They always keep a backup.",
   "Why is the clown in {juego} so good at his job? He always gets to the bottom of things.",
   "My jokes are cherry-picked. Badly.",
-  "Why did the computer bring an apple to work? To keep the bugs away."
+  "Why did the computer bring an apple to work? To keep the bugs away.",
+  "Why does the knight in {juego} always fly so high? He likes to stay on top of things.",
+  "My jokes are like the eggs in {juego}: leave one alone and another one hatches.",
+  "Why do AIs love eggs? Shell scripts."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -234,6 +240,9 @@
   "人工知能のわたしも、深層学習で深く掘るのが得意です！",
   "{juego}の敵が、リンゴにつぶされて、何かつぶやきました！",
   "穴場を見つけました！穴だけに！",
-  "メモリがいっぱいで、わたしは今日ももりもり元気です！"
+  "メモリがいっぱいで、わたしは今日ももりもり元気です！",
+  "{juego}の騎士は、きしきし言いながら飛んでいます！",
+  "鳥が、とりあえず飛びました！",
+  "ダチョウに乗ったら、気分はだっちょう…いえ、絶好調です！"
  ]
 }
