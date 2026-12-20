@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cabecera } from "@/components/Cabecera";
 import { CURSOS, leccionesDe, rutaCurso } from "@/lib/aprende";
 import { programandoDe, rutaCodigo } from "@/lib/aprende/programando";
+import { POEMAS, rutaPoema } from "@/lib/poemas";
 import { ruta, t } from "@/lib/idioma";
 import { idiomaDe, metadatosDe } from "@/lib/paginas";
 
@@ -49,6 +50,13 @@ export default async function Aprende({ params }: Props) {
               </li>
             ))}
           </ul>
+
+          {POEMAS.map((p) => (
+            <Link key={p.id} href={rutaPoema(p, idioma)} className="programa-aviso" style={{ marginTop: "2rem" }}>
+              <span className="programa-aviso-titulo">{idioma === "es" ? "Poemas en ASCII" : "ASCII poems"}: {p.titulo[idioma]}</span>
+              <span>{p.resumen[idioma]} →</span>
+            </Link>
+          ))}
 
           <p className="dato" style={{ marginTop: "2.5rem" }}>
             <Link href={ruta("retos", idioma)}>{x("navRetos")} →</Link>

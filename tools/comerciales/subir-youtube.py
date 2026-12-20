@@ -49,6 +49,10 @@ APPS = {
     # enlaces de Daily Challenge (es a quien le gustan los juegos retro). `prefijos`: cómo empieza el título en en/ja
     'loconoces': {'nombre': '¿Lo conoces?', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': 'click.dailychallenge.app',
                   'prefijos': ['¿LO CONOCES?:', 'DO YOU KNOW IT?:', '知ってる？:']},
+    # «Poemas en ASCII» (19-dic-2026): un poema corto dibujado con letras y el código que lo dibuja, con música de
+    # partitura; es, en y ja en una sola lista, y su página en ayotl.dev (`web` en cada entrada)
+    'poemas': {'nombre': 'Poemas en ASCII', 'web': 'https://ayotl.dev/aprende', 'juega': 'poema', 'play': None, 'ios': None,
+               'prefijos': ['POEMAS EN ASCII:', 'ASCII POEMS:', 'アスキーアートの詩:']},
     # «Anécdotas de TI» (24-nov-2026): historias reales de empresas viejas de tecnología, los jueves; es y en, una sola lista
     'anecdotas': {'nombre': 'Anécdotas de TI', 'web': 'https://dailychallenge.click', 'juega': 'juega', 'play': 'click.dailychallenge.twa', 'ios': 'click.dailychallenge.app',
                   'prefijos': ['ANÉCDOTAS DE TI:', 'TECH TALES:']},
@@ -56,11 +60,14 @@ APPS = {
 # los textos fijos de la descripción por idioma del vídeo (`idioma` en la entrada; sin él, español)
 TEXTOS = {
     'es': {'juega': '▶ Juega gratis en el navegador', 'practica': '▶ Practica gratis', 'play': '📱 Android, en Google Play', 'ios': '🍎 iPhone y iPad, en la App Store',
-           'capitulos': 'Capítulos', 'mas': 'Más apps y juegos de Ayotl', 'aprende': '▶ El curso, con el código y ejercicios, gratis', 'codigo': '▶ El código, para copiarlo y jugarlo'},
+           'capitulos': 'Capítulos', 'mas': 'Más apps y juegos de Ayotl', 'aprende': '▶ El curso, con el código y ejercicios, gratis', 'codigo': '▶ El código, para copiarlo y jugarlo',
+           'poema': '▶ El poema y su código en Python, para copiarlo y correrlo'},
     'en': {'juega': '▶ Play free in the browser', 'practica': '▶ Practice for free', 'play': '📱 Android, on Google Play', 'ios': '🍎 iPhone and iPad, on the App Store',
-           'capitulos': 'Chapters', 'mas': 'More apps and games by Ayotl', 'aprende': '▶ The course, with the code and exercises, free', 'codigo': '▶ The code, to copy and play'},
+           'capitulos': 'Chapters', 'mas': 'More apps and games by Ayotl', 'aprende': '▶ The course, with the code and exercises, free', 'codigo': '▶ The code, to copy and play',
+           'poema': '▶ The poem and its Python code, to copy and run'},
     'ja': {'juega': '▶ ブラウザで無料で遊べます', 'practica': '▶ 無料で練習', 'play': '📱 Android（Google Play）', 'ios': '🍎 iPhone・iPad（App Store）',
-           'capitulos': 'チャプター', 'mas': 'Ayotlのほかのアプリとゲーム', 'aprende': '▶ コースとコード・練習問題（無料）', 'codigo': '▶ コード（コピーして遊べます）'},
+           'capitulos': 'チャプター', 'mas': 'Ayotlのほかのアプリとゲーム', 'aprende': '▶ コースとコード・練習問題（無料）', 'codigo': '▶ コード（コピーして遊べます）',
+           'poema': '▶ 詩とPythonのコード（コピーして実行できます）'},
 }
 _tiendas = {}
 

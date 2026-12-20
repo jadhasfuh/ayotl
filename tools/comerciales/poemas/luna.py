@@ -68,9 +68,11 @@ def escribe(filas, t):
         # un kanji ocupa dos casillas
         ancho = sum(1 + (c > "ÿ") for c in verso)
         hecho = sum(1 + (c > "ÿ") for c in visto)
-        x = (ANCHO - ancho) // 2
+        # centrado, con un hueco a cada lado
+        x = (ANCHO - ancho) // 2 - 1
         fila = filas[13 + i]
-        fila = fila[:x] + visto + fila[x + hecho:]
+        resto = fila[x + hecho + 2:]
+        fila = fila[:x] + " " + visto + " " + resto
         filas[13 + i] = fila
     return filas
 

@@ -46,6 +46,22 @@ POEMAS = {
         'segundos': 48,
     },
 }
+# las versiones en inglés y japonés: el mismo programa con los nombres en inglés (moon.py y tsuki.py salen de
+# idiomas.py) y los rótulos en su idioma
+EN = {'cuadro': 'frame', 'luna': 'moon', 'escribe': 'write', 'AGUA': 'WATER', 'TONOS': 'SHADES', 'ANCHO': 'WIDTH',
+      'ALTO': 'HEIGHT'}
+POEMAS['luna-en'] = dict(POEMAS['luna'], modulo='moon', nombres=EN, titulo='HARVEST MOON',
+                         autor='a haiku by Matsuo Bashō, 1686', musica='Beethoven: Moonlight Sonata')
+POEMAS['luna-ja'] = dict(POEMAS['luna'], modulo='tsuki', nombres=EN, titulo='名月や',
+                         autor='松尾芭蕉の句（1686年）', musica='ベートーヴェン「月光」')
+
+
+class Programa:
+    """El programa del poema, con sus nombres en español sea cual sea el idioma en que está escrito."""
+
+    def __init__(self, mod, nombres=None):
+        for es in EN:
+            setattr(self, es, getattr(mod, (nombres or {}).get(es, es)))
 
 CREMA, TENUE, BLANCO = (255, 244, 200), (120, 132, 170), (255, 255, 255)
 
@@ -115,7 +131,7 @@ def pinta_arte(mod, t, color_de):
     im = Image.new('RGBA', (mod.ANCHO * CW, mod.ALTO * CH), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     filas = mod.cuadro(t)
-    limpias = mod.cuadro.__globals__['escribe']([' ' * mod.ANCHO for _ in range(mod.ALTO)], t)   # sólo el poema
+    limpias = mod.escribe([' ' * mod.ANCHO for _ in range(mod.ALTO)], t)   # sólo el poema
     color = color_de(mod, t)
     for y, fila in enumerate(filas):
         # dónde cae el verso de esta fila (en casillas), para pintarlo de otro color
@@ -327,13 +343,14 @@ def musica(cfg, dur, ruta):
 # ─────────────────────────── el montaje ───────────────────────────
 def componer(nombre, salida, solo_cuadro=None):
     cfg = POEMAS[nombre]
-    mod = importlib.import_module(nombre)
+    archivo = cfg.get('modulo', nombre)
+    mod = Programa(importlib.import_module(archivo), cfg.get('nombres'))
     anim = cfg['segundos']
     ENTRADA, COLA = 1.0, 3.5
     total = ENTRADA + anim + COLA
     noche, alba = degradado((5, 8, 22), (14, 22, 50)), degradado((20, 28, 62), (92, 70, 86))
     luz = resplandor()
-    codigo, n_lineas = pinta_codigo(os.path.join(AQUI, nombre + '.py'))
+    codigo, n_lineas = pinta_codigo(os.path.join(AQUI, archivo + '.py'))
     x0, y0, x1, y1 = CODIGO
     alto_ventana = y1 - y0 - CABECERA - 18
     recorrido = max(0, n_lineas * CH - alto_ventana + CH)
@@ -352,7 +369,7 @@ def componer(nombre, salida, solo_cuadro=None):
     d.line((x0 + 3, y0 + CABECERA, x1 - 3, y0 + CABECERA), fill=(44, 58, 98, 255), width=3)
     for i, c in enumerate(((236, 106, 94), (244, 190, 80), (98, 196, 84))):
         d.ellipse((x0 + 24 + i * 34, y0 + 17, x0 + 44 + i * 34, y0 + 37), fill=c + (255,))
-    texto(d, x0 + 140, y0 + 9, nombre + '.py', (170, 182, 214))
+    texto(d, x0 + 140, y0 + 9, archivo + '.py', (170, 182, 214))
     texto(d, x0, 1838, 'ayotl.dev', CREMA)
     texto(d, x1 - ancho_casillas(cfg['musica']) * CW, 1838, cfg['musica'], (150, 160, 196))
 
