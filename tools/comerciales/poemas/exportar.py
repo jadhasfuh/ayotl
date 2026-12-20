@@ -20,7 +20,8 @@ SALIDA = os.path.join(AQUI, '..', '..', '..', 'src', 'content', 'poemas.json')
 PROPIAS = {'range', 'sum', 'map', 'len', 'max', 'int', 'print', 'round', 'enumerate', 'abs', 'sin', 'hypot'}
 
 VIDEOS = {
-    'luna': {},
+    'luna': {'es': {'id': '2Gkj3ebhjXs', 'desde': '2026-12-21T21:00:00-06:00'},
+             'en': {'id': 'lbBfNS0kCn8', 'desde': '2026-12-21T21:20:00-06:00'}},   # el japonés: tI9lKmt06yk, 21:40
 }
 
 POEMAS = [{

@@ -31,7 +31,8 @@ DC = os.path.expanduser('~/Documents/daily challenge')
 GIT = '/opt/homebrew/bin/git'
 WT = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'dc-social-worktree')
 CIERRE = {'dc': 'Juega gratis en dailychallenge.click', 'kazan': 'Juega gratis en kazan.dailychallenge.click', 'warzone': 'Juega gratis en dailychallenge.click/warzone',
-          'algoritmos': 'La lección completa, gratis, en ayotl.dev/aprende'}
+          'algoritmos': 'La lección completa, gratis, en ayotl.dev/aprende',
+          'poemas': 'El poema y su código en Python, para copiarlo y correrlo, en {web}'}   # {web}: la página de la entrada
 HUECOS = {'leia': ('leia.txt', '13:10'), 'anuncio': ('calendario.txt', '13:00')}
 
 
@@ -42,7 +43,7 @@ def git(*args, cwd=DC):
 def pie_de(v):
     """El pie para Instagram y Facebook: la descripción de YouTube (sin el #shorts del título) y el cierre."""
     partes = [v.get('descripcion', '').strip()]
-    partes.append(CIERRE.get(v.get('app', 'dc'), CIERRE['dc']))
+    partes.append(CIERRE.get(v.get('app', 'dc'), CIERRE['dc']).replace('{web}', v.get('web', 'https://ayotl.dev').removeprefix('https://')))
     if v.get('cierre'): partes.append(v['cierre'].strip())
     return '\n\n'.join(p for p in partes if p) + '\n'
 
