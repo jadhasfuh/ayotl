@@ -80,7 +80,10 @@
   "¿Por qué la computadora no se aburre ni dentro de un túnel? Porque siempre tiene una ventana abierta.",
   "¿Cuál es el colmo de un caballero de {juego}? Tener una lanza y nunca lanzarla.",
   "Mis chistes son como los huevos de {juego}: si no los recoges a tiempo, nace otro.",
-  "Este juego sí que es de altos vuelos."
+  "Este juego sí que es de altos vuelos.",
+  "¿Cuál es el colmo de una nave de {juego}? Salvar la galaxia entera y quedarse sin batería.",
+  "Mis chistes son como los láseres: rápidos y sin puntería.",
+  "¿Por qué una IA sería buena piloto espacial? Porque se pasa el día navegando."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -163,7 +166,10 @@
   "Why did the computer bring an apple to work? To keep the bugs away.",
   "Why does the knight in {juego} always fly so high? He likes to stay on top of things.",
   "My jokes are like the eggs in {juego}: leave one alone and another one hatches.",
-  "Why do AIs love eggs? Shell scripts."
+  "Why do AIs love eggs? Shell scripts.",
+  "Why don't the aliens in {juego} ever feel lonely? They always come in waves.",
+  "Laser jokes? I'll shoot them straight.",
+  "Why would an AI make a great space pilot? It's always on autopilot."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -243,6 +249,9 @@
   "メモリがいっぱいで、わたしは今日ももりもり元気です！",
   "{juego}の騎士は、きしきし言いながら飛んでいます！",
   "鳥が、とりあえず飛びました！",
-  "ダチョウに乗ったら、気分はだっちょう…いえ、絶好調です！"
+  "ダチョウに乗ったら、気分はだっちょう…いえ、絶好調です！",
+  "エイリアンが、ええ、ありえん数で来ました！",
+  "星を見て、ほしいものが増えました！",
+  "{juego}の宇宙船は、ちゅうちょせんで撃ちます！"
  ]
 }
