@@ -6134,5 +6134,63 @@
   ],
   "idioma": "ja",
   "id": "GAzju0eYqWo"
+ },
+ {
+  "clave": "mejor-2026-12-24",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-24.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-29T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 24 de diciembre: 7,440 puntos en MARCIANOS 🕹️",
+  "descripcion": "El mejor del 24 de diciembre en Daily Challenge fue ALFA CUERVO, con 7,440 puntos en MARCIANOS. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "MARCIANOS"
+  ],
+  "miniatura": "salida/mejor-2026-12-24.jpg",
+  "id": "eFp1S27-RB8"
+ },
+ {
+  "clave": "mejor-2026-12-24-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-24-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-29T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 24: 7,440 points in MARCIANOS 🕹️",
+  "descripcion": "The best run of December 24 on Daily Challenge was by ALFA CUERVO, with 7,440 points in MARCIANOS. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "MARCIANOS"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-24-en.jpg",
+  "id": "7gDZ9NYMBi4"
+ },
+ {
+  "clave": "mejor-2026-12-24-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-24-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-29T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月24日のベスト、MARCIANOSで7,440点 🕹️",
+  "descripcion": "12月24日のDaily Challengeでいちばんだったのは、MARCIANOSで7,440点のALFA CUERVOさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "マルシアノス"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-24-ja.jpg",
+  "id": "2rGaLV1byhY"
  }
 ]
