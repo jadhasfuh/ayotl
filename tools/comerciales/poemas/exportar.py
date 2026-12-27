@@ -24,8 +24,10 @@ VIDEOS = {
     'luna': {'es': {'id': '2Gkj3ebhjXs', 'desde': '2026-12-21T21:00:00-06:00'},
              'en': {'id': 'lbBfNS0kCn8', 'desde': '2026-12-21T21:20:00-06:00'}},   # el japonés: tI9lKmt06yk, 21:40
     # al subirlos, sus ids:
-    # 'sol': {'es': {'id': …, 'desde': '2027-01-01T21:00:00-06:00'}, 'en': {'id': …, 'desde': '2027-01-01T21:20:00-06:00'}},
-    # 'rosa': {'es': {'id': …, 'desde': '2027-01-04T21:00:00-06:00'}, 'en': {'id': …, 'desde': '2027-01-04T21:20:00-06:00'}},
+    'sol': {'es': {'id': 'EjFU1Jw1h94', 'desde': '2027-01-01T21:00:00-06:00'},
+            'en': {'id': 'MaOGKVtxAec', 'desde': '2027-01-01T21:20:00-06:00'}},   # el japonés: suCWbC-StTg, 21:40
+    'rosa': {'es': {'id': '512xeFLMu0g', 'desde': '2027-01-04T21:00:00-06:00'}},   # el inglés y el japonés, al subirlos
+    # 'rosa' en: {'id': …, 'desde': '2027-01-04T21:20:00-06:00'}
     # 'nieve': {'es': {'id': …, 'desde': '2027-01-11T21:00:00-06:00'}, 'en': {'id': …, 'desde': '2027-01-11T21:20:00-06:00'}},
 }
 
