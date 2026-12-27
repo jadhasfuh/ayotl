@@ -94,8 +94,8 @@ def write(rows, t):
         # centered, with a gap on each side
         x = (WIDTH - width) // 2 - 1
         row = rows[1 + i]
-        resto = row[x + done + 2:]
-        row = row[:x] + " " + shown + " " + resto
+        rest = row[x + done + 2:]
+        row = row[:x] + " " + shown + " " + rest
         rows[1 + i] = row
     return rows
 

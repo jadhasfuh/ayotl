@@ -18,7 +18,7 @@ sys.path.insert(0, AQUI)
 
 COMUNES = {'ANCHO': 'WIDTH', 'ALTO': 'HEIGHT', 'POEMA': 'POEM', 'azar': 'rand', 'escribe': 'write', 'cuadro': 'frame',
            'letras': 'letters', 'verso': 'line', 'visto': 'shown', 'ancho': 'width', 'hecho': 'done', 'filas': 'rows',
-           'fila': 'row', 'letra': 'char', 'paso': 'step', 'dibujo': 'picture'}
+           'fila': 'row', 'letra': 'char', 'paso': 'step', 'dibujo': 'picture', 'resto': 'rest'}
 NOMBRES = {
     # la luna, tal cual salió el 19-dic (moon.py y tsuki.py ya están publicados)
     'luna': {'ANCHO': 'WIDTH', 'ALTO': 'HEIGHT', 'AGUA': 'WATER', 'TONOS': 'SHADES', 'POEMA': 'POEM', 'azar': 'rand',
