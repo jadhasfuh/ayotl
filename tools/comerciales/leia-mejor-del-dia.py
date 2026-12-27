@@ -497,6 +497,10 @@ def guion(fecha, lang, info, datos, video, medir, ia=None):
         en los huecos hasta la siguiente reacción que importa, lo siguiente de rellenos() que quepa (si nada cabe y
         el hueco es de 3 s o más, un ánimo corto); y si no, callada hasta lo siguiente que pase."""
         fin_voz = T - 0.3; ev = reacciones(); pool = rellenos(); dicho = {}; animo = -99; vivas = []
+        # 25-dic: un comentario de la IA sobre el segundo s ya no se dice si LeIA ya dijo los puntos de un segundo
+        # posterior («van 2 minutos: 11,400» y luego «al segundo 114 rozaba los 10,000» confunde) o si va muy tarde
+        marcador = -1; TARDE = 25
+        a_tiempo = lambda m: m not in espera or (espera[m] >= marcador and t - espera[m] <= TARDE)
         prio = lambda e: REACCION[e['tipo']][0]
         while t < fin_voz - 0.3:
             # las que ya pasaron y todavía se pueden decir; una que taparía a otra más importante que está por
@@ -513,12 +517,16 @@ def guion(fecha, lang, info, datos, video, medir, ia=None):
                     m = e['texto'](t, True)
                 if t + cuanto(m) <= tope:
                     decir(REACCION[e['tipo']][2], m); dicho[e['tipo']] = t; vivas.remove(e); dicha = True
+                    if e['tipo'] in ('van', 'record', 'lider'):
+                        marcador = max(marcador, e['t'])
                     break
             if dicha:
                 continue
             hueco = min([e['t'] for e in ev if REACCION[e['tipo']][0] >= 2] + [fin_voz]) - t
-            k = next((k for k, (c, m) in enumerate(pool) if cuanto(m) + PAUSA <= hueco and t >= espera.get(m, 0)), None) if hueco >= 2.5 else None
+            k = next((k for k, (c, m) in enumerate(pool) if cuanto(m) + PAUSA <= hueco and t >= espera.get(m, 0) and a_tiempo(m)), None) if hueco >= 2.5 else None
             if k is not None:
+                if pool[k][1] in espera:
+                    marcador = max(marcador, espera[pool[k][1]])
                 decir(*pool.pop(k))
                 tramo(PAUSA)
                 continue
@@ -527,7 +535,8 @@ def guion(fecha, lang, info, datos, video, medir, ia=None):
                 if cuanto(m) <= hueco:
                     decir('feliz', m); animo = t
                     continue
-            sig = min([e['t'] for e in ev] + [fin_voz])
+            # 25-dic: también el segundo de un comentario de la IA que espera, para no saltárselo en un hueco largo
+            sig = min([e['t'] for e in ev] + [espera[m] for _, m in pool if m in espera and espera[m] > t + 0.05] + [fin_voz])
             if sig - t > 0.05:
                 tramo(sig - t)
 

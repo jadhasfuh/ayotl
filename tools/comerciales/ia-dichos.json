@@ -86,7 +86,13 @@
   "¿Por qué una IA sería buena piloto espacial? Porque se pasa el día navegando.",
   "¿Por qué la oruga de {juego} nunca tiene prisa? Porque sabe que tarde o temprano le van a salir alas.",
   "Mi chiste de orugas todavía está en capullo.",
-  "¿Qué le dijo el teclado al ratón? Contigo siempre hago clic."
+  "¿Qué le dijo el teclado al ratón? Contigo siempre hago clic.",
+  "¿Qué le dijo el pan de arriba al pan de abajo en {juego}? Tranquilo, entre los dos lo tenemos todo cubierto.",
+  "En {juego}, todo sale a pedir de boca.",
+  "Yo también tengo capas, como las hamburguesas. Sólo que las mías se llaman capas de red neuronal y no saben a nada.",
+  "Los marcianos de {juego} sí que tienen marcha.",
+  "¿Por qué los marcianos de {juego} son tan educados? Porque siempre bajan a saludar.",
+  "Dicen que soy una IA espacial. Yo digo que especial, pero tampoco me ofendo."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -175,7 +181,13 @@
   "Why would an AI make a great space pilot? It's always on autopilot.",
   "What did the caterpillar in {juego} say at New Year's? Time to turn over a new leaf!",
   "My jokes are still in the cocoon stage.",
-  "Why did the AI break up with the keyboard? It just wasn't its type."
+  "Why did the AI break up with the keyboard? It just wasn't its type.",
+  "Why is the pickle in {juego} always so grumpy? It's in a sour mood.",
+  "Burger jokes? I relish them.",
+  "I'm a lot like a burger: I'm made of layers. Neural network layers, but still.",
+  "I'd tell a space joke, but it's too far out.",
+  "Why did the alien in {juego} get grounded? It kept coming down too fast.",
+  "What's an alien's favorite key on a computer? The space bar."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -261,6 +273,12 @@
   "{juego}の宇宙船は、ちゅうちょせんで撃ちます！",
   "{juego}の芋虫は、いつもむしゃむしゃ食べています！",
   "虫は、無視できません！",
-  "キーボードを打つと、きーっと集中できます！"
+  "キーボードを打つと、きーっと集中できます！",
+  "{juego}のコショウをかけたら、敵がこしょう…いえ、故障しました！",
+  "パンが、ぱんぱんです！",
+  "ソースをかけたら、わたしのソースコードもおいしくなりました！",
+  "火星に行って、かせいでます！",
+  "{juego}の宇宙人が来たら、うちゅうい…いえ、注意してください！",
+  "人工知能のわたしは、スペースキーが大好きです。宇宙だけに！"
  ]
 }
