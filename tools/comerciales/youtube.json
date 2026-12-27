@@ -6079,5 +6079,60 @@
   "miniatura": "salida/mejor-2026-12-22-ja.jpg",
   "id": "F-UADUb4814",
   "en_tiktok": "2026-12-25T19:40:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-23",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-23.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-28T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 23 de diciembre: 13,800 puntos en COCINERO 🕹️ #shorts",
+  "descripcion": "El mejor del 23 de diciembre en Daily Challenge fue ALFA CUERVO, con 13,800 puntos en COCINERO. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "COCINERO"
+  ],
+  "id": "eYmno4dBJ1o"
+ },
+ {
+  "clave": "mejor-2026-12-23-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-23-en.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-28T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 23: 13,800 points in COCINERO 🕹️ #shorts",
+  "descripcion": "The best run of December 23 on Daily Challenge was by ALFA CUERVO, with 13,800 points in COCINERO. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "COCINERO"
+  ],
+  "idioma": "en",
+  "id": "onvg4d8Cp9k"
+ },
+ {
+  "clave": "mejor-2026-12-23-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-23-ja.mp4",
+  "categoria": "20",
+  "publicar": "2026-12-28T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月23日のベスト、COCINEROで13,800点 🕹️ #shorts",
+  "descripcion": "12月23日のDaily Challengeでいちばんだったのは、COCINEROで13,800点のALFA CUERVOさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "コシネロ"
+  ],
+  "idioma": "ja",
+  "id": "GAzju0eYqWo"
  }
 ]
