@@ -4,10 +4,12 @@ genera, subiendo poco a poco; de fondo, música clásica de partitura (MIDI de d
 
     python poema.py luna                 → salida/poema-luna.mp4 (vertical, 1080x1920)
     python poema.py luna --cuadro 0.4    → sólo un PNG de ese instante (para revisar sin montar el vídeo)
+    python poema.py sol-en …             → el mismo poema en inglés (-ja, en japonés)
 
-El dibujo lo hace de verdad el programa que se enseña (luna.py: `cuadro(t)` devuelve las filas de texto); aquí sólo se
-le da color, se pinta con la fuente pixel y se monta. La música: ver POEMAS[...]['midi'] y fuentes-musica de ZANEI
-(Mutopia, «Public Domain»). Un solo ffmpeg, por tubería, y se cierra al acabar.
+El dibujo lo hace de verdad el programa que se enseña (luna.py, sol.py, rosa.py, nieve.py: `cuadro(t)` devuelve las
+filas de texto); aquí sólo se le da color (`colores_<pintor>`), se le pone el fondo (`fondo_<pintor>`), se pinta con la
+fuente pixel y se monta. La música: ver POEMAS[...]['midi'] y LEEME.md (Mutopia, «Public Domain»). Un solo ffmpeg, por
+tubería, y se cierra al acabar.
 """
 import argparse
 import importlib
@@ -19,10 +21,12 @@ import subprocess
 import sys
 import tokenize
 import wave
-from math import hypot
+from math import floor, hypot, sin
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+from idiomas import NOMBRES
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -43,25 +47,57 @@ POEMAS = {
         # el arreglo de Mutopia está en Re menor: un semitono abajo vuelve a Do sostenido menor, y el bajo recupera la
         # octava de la mano izquierda del piano
         'transponer': -1, 'bajo_octava': True,
-        'segundos': 48,
+        'segundos': 48, 'pintor': 'luna', 'usa': ['luna', 'AGUA', 'TONOS'],
+    },
+    # 1-ene-2027: el primer sol del año sobre el pueblo, con «Glückes genug» («Felicidad suficiente») de las Escenas
+    # infantiles de Schumann, que va con el «así nomás» de Issa; dos veces seguidas, porque dura 29 s (la segunda
+    # entra en la anacrusa, como un da capo: el último acorde de la primera se corta una corchea antes)
+    'sol': {
+        'titulo': 'MI AÑO NUEVO', 'autor': 'haiku de Kobayashi Issa, 1819',
+        'musica': 'Schumann: Glückes genug', 'midi': 'schumann-glueckes-genug.mid',
+        'tempo': 1.2, 'vueltas': 2, 'anacrusa': 0.357, 'pedal': 0.45, 'voces': {1: (0.3, 0.5), 2: (0.34, 0.44)},
+        'canto': 1,
+        'segundos': 56, 'pintor': 'sol', 'sombra': True, 'usa': ['sol', 'monte', 'pueblo', 'vuelo', 'PUEBLO', 'TONOS'],
+    },
+    # 4-ene-2027: la rosa blanca de Martí que se abre, con «Les roses d'Ispahan» de Fauré (la voz la canta el piano)
+    'rosa': {
+        'titulo': 'CULTIVO UNA ROSA BLANCA', 'autor': 'José Martí, Versos sencillos, 1891',
+        'musica': "Fauré: Les roses d'Ispahan", 'midi': 'faure-roses-ispahan.mid',
+        'tempo': 1.0, 'pedal': 1.0, 'voces': {1: (0.62, 0.7), 2: (0.2, 0.26), 3: (0.3, 0.36)},
+        'segundos': 52, 'pintor': 'rosa', 'sombra': True, 'usa': ['flor', 'tallo', 'abre', 'CX', 'CY'],
+    },
+    # 11-ene-2027: el primer nevado y el narciso, con «Enero» de Las estaciones de Chaikovski
+    'nieve': {
+        'titulo': 'PRIMERA NEVADA', 'autor': 'haiku de Matsuo Bashō, 1686',
+        'musica': 'Chaikovski: Enero, junto a la chimenea', 'midi': 'tchaikovsky-enero.mid',
+        'tempo': 0.92, 'pedal': 1.2, 'voces': {1: (0.3, 0.5), 2: (0.3, 0.38)}, 'canto': 1,
+        'segundos': 52, 'pintor': 'nieve', 'sombra': True, 'usa': ['narciso', 'suelo', 'peso'],
     },
 }
-# las versiones en inglés y japonés: el mismo programa con los nombres en inglés (moon.py y tsuki.py salen de
-# idiomas.py) y los rótulos en su idioma
-EN = {'cuadro': 'frame', 'luna': 'moon', 'escribe': 'write', 'AGUA': 'WATER', 'TONOS': 'SHADES', 'ANCHO': 'WIDTH',
-      'ALTO': 'HEIGHT'}
-POEMAS['luna-en'] = dict(POEMAS['luna'], modulo='moon', nombres=EN, titulo='HARVEST MOON',
-                         autor='a haiku by Matsuo Bashō, 1686', musica='Beethoven: Moonlight Sonata')
-POEMAS['luna-ja'] = dict(POEMAS['luna'], modulo='tsuki', nombres=EN, titulo='名月や',
-                         autor='松尾芭蕉の句（1686年）', musica='ベートーヴェン「月光」')
+# las versiones en inglés y japonés: el mismo programa con los nombres en inglés (salen de idiomas.py) y los rótulos
+# en su idioma
+OTROS = {
+    'luna': {'en': ('moon', 'HARVEST MOON', 'a haiku by Matsuo Bashō, 1686', 'Beethoven: Moonlight Sonata'),
+             'ja': ('tsuki', '名月や', '松尾芭蕉の句（1686年）', 'ベートーヴェン「月光」')},
+    'sol': {'en': ('sun', 'MY NEW YEAR', 'a haiku by Kobayashi Issa, 1819', 'Schumann: Glückes genug'),
+            'ja': ('hatsuhi', 'めでたさも', '小林一茶の句（1819年）', 'シューマン「満足」')},
+    'rosa': {'en': ('rose', 'I GROW A WHITE ROSE', 'José Martí, Simple Verses, 1891', "Fauré: Les roses d'Ispahan"),
+             'ja': ('bara', '白いバラを育てる', 'ホセ・マルティの詩（1891年）', 'フォーレ「イスパハンのばら」')},
+    'nieve': {'en': ('snow', 'FIRST SNOW', 'a haiku by Matsuo Bashō, 1686', 'Tchaikovsky: January, At the Fireside'),
+              'ja': ('yuki', '初雪や', '松尾芭蕉の句（1686年）', 'チャイコフスキー「1月 炉ばたにて」')},
+}
+for _es, _idiomas in OTROS.items():
+    for _idioma, (_modulo, _titulo, _autor, _musica) in _idiomas.items():
+        POEMAS[f'{_es}-{_idioma}'] = dict(POEMAS[_es], modulo=_modulo, titulo=_titulo, autor=_autor, musica=_musica)
 
 
 class Programa:
     """El programa del poema, con sus nombres en español sea cual sea el idioma en que está escrito."""
 
-    def __init__(self, mod, nombres=None):
-        for es in EN:
-            setattr(self, es, getattr(mod, (nombres or {}).get(es, es)))
+    def __init__(self, mod, cfg):
+        nombres = NOMBRES[cfg['pintor']] if cfg.get('modulo') else {}
+        for es in ['cuadro', 'escribe', 'ANCHO', 'ALTO'] + cfg['usa']:
+            setattr(self, es, getattr(mod, nombres.get(es, es)))
 
 CREMA, TENUE, BLANCO = (255, 244, 200), (120, 132, 170), (255, 255, 255)
 
@@ -100,11 +136,58 @@ def centrado(d, y, s, color, tam=TAM):
     texto(d, (W - ancho_casillas(s) * tam // 2) // 2, y, s, color, tam)
 
 
-# ─────────────────────────── el dibujo (luna) ───────────────────────────
+# ─────────────────────────── los dibujos ───────────────────────────
 def mezcla(a, b, k):
     return tuple(round(a[i] + (b[i] - a[i]) * k) for i in range(3))
 
 
+def por_tiempo(t, claves):
+    """Un color que va cambiando: claves = [(t, color), ...] en orden."""
+    for (t0, c0), (t1, c1) in zip(claves, claves[1:]):
+        if t <= t1:
+            return mezcla(c0, c1, max(0.0, (t - t0) / (t1 - t0)))
+    return claves[-1][1]
+
+
+_recursos = {}
+
+
+def recurso(clave, hacer):
+    """Lo que se pinta igual en todos los cuadros, hecho una sola vez."""
+    if clave not in _recursos:
+        _recursos[clave] = hacer()
+    return _recursos[clave]
+
+
+def resplandor(radio=300, color=(255, 240, 196), fuerza=86):
+    """Una mancha suave de luz para poner detrás de la luna (o del sol, o de la rosa)."""
+    yy, xx = np.mgrid[-radio:radio, -radio:radio]
+    r = np.sqrt(xx * xx + yy * yy) / radio
+    a = np.clip(1 - r, 0, 1) ** 2.2 * fuerza
+    im = np.zeros((2 * radio, 2 * radio, 4), np.uint8)
+    im[..., 0], im[..., 1], im[..., 2], im[..., 3] = color[0], color[1], color[2], a.astype(np.uint8)
+    return Image.fromarray(im, 'RGBA')
+
+
+def degradado(arriba, abajo):
+    k = np.linspace(0, 1, H)[:, None, None]
+    f = (np.array(arriba)[None, None, :] * (1 - k) + np.array(abajo)[None, None, :] * k)
+    return Image.fromarray(np.repeat(f, W, axis=1).astype(np.uint8), 'RGB')
+
+
+def degradado_por(paradas):
+    """Un fondo de arriba abajo con varias paradas: [(y en px, color), ...]."""
+    ys = np.arange(H)
+    col = np.stack([np.interp(ys, [p[0] for p in paradas], [p[1][i] for p in paradas]) for i in range(3)], 1)
+    return Image.fromarray(np.repeat(col[:, None, :], W, axis=1).astype(np.uint8), 'RGB').convert('RGBA')
+
+
+def en_pantalla(arte_x, x, y):
+    """De casillas (pueden ser fracciones) a píxeles de la pantalla."""
+    return arte_x + x * CW, ARTE_Y + y * CH
+
+
+# · luna ·
 def colores_luna(mod, t):
     """Devuelve color(casilla_x, fila, letra, es_poema)."""
     lx, ly = mod.luna(t)
@@ -124,6 +207,164 @@ def colores_luna(mod, t):
             return (150, 142, 112)
         return {'*': BLANCO, '+': (186, 198, 232)}.get(c, TENUE)
     return color
+
+
+def fondo_luna(mod, t, arte_x):
+    noche = recurso('noche', lambda: degradado((5, 8, 22), (14, 22, 50)))
+    alba = recurso('alba', lambda: degradado((20, 28, 62), (92, 70, 86)))
+    luz = recurso('luz', resplandor)
+    k_alba = max(0.0, t - 0.8) * 5
+    im = Image.blend(noche, alba, k_alba * 0.85).convert('RGBA') if k_alba > 0 else noche.convert('RGBA')
+    lx, ly = mod.luna(t)
+    im.alpha_composite(luz, (round(arte_x + lx * CW - luz.width / 2), round(ARTE_Y + (ly + .5) * CH - luz.height / 2)))
+    return im
+
+
+# · sol: el amanecer del primer día del año ·
+def dia_sol(t):
+    return min(1.0, t / 0.9)
+
+
+def colores_sol(mod, t):
+    k = dia_sol(t)
+    sx, sy = mod.sol(t)
+    px, py = mod.vuelo(t)
+    px, py = int(px), int(py)
+    cola = set()
+    if t >= 0.3:
+        for j in range(1, 5):
+            cola.add((px - j // 2 + floor(sin(t * 40 - j) + 0.5), py + 1 + j))
+
+    def color(x, y, c, poema):
+        if poema:
+            return (255, 196, 140) if c > 'ÿ' else BLANCO
+        if t >= 0.3 and py - 1 <= y <= py + 1 and px - 1 <= x <= px + 2 and c != ' ':
+            return (232, 58, 66) if c == '#' else (255, 236, 214)          # el papalote
+        if (x, y) in cola and c == '~':
+            return (255, 128, 112)
+        if y >= mod.PUEBLO - 1 and mod.pueblo(x, y, t):
+            if c == '#':
+                return (255, 206, 96)                                       # una ventana encendida
+            if c in '[]':
+                return mezcla((120, 96, 80), (170, 130, 100), k)
+            if c == '|':
+                return mezcla((104, 84, 76), (176, 136, 108), k)
+            return mezcla((96, 98, 140), (176, 150, 160), k)                  # los techos
+        if y >= mod.monte(x):
+            if c == '^' and y - mod.monte(x) >= 1:
+                return mezcla((34, 54, 64), (62, 104, 92), k)                 # los árboles
+            if c in ':.':
+                return mezcla((150, 150, 196), (255, 214, 206), k)            # la nieve, rosada al alba
+            return mezcla((96, 92, 150), (255, 176, 150), k)                  # la cumbre
+        d = hypot((x - sx) / 2, y - sy)
+        if d < 3.5:
+            return mezcla((255, 96, 54), (255, 250, 222), (mod.TONOS.index(c) - 4) / 5)
+        if d < 3.5 + 5 * t and c in '-\\|/':
+            return mezcla((255, 226, 150), (236, 150, 96), (d - 3.5) / 5)     # los rayos
+        if c in '~-':
+            return mezcla((98, 92, 156), (255, 180, 156), k)                  # las nubes
+        return {'*': BLANCO, '+': (186, 198, 232)}.get(c, TENUE)
+    return color
+
+
+def fondo_sol(mod, t, arte_x):
+    k = dia_sol(t)
+    horizonte = ARTE_Y + 17 * CH
+    arriba = por_tiempo(k, [(0, (6, 8, 26)), (0.45, (24, 30, 80)), (1, (30, 60, 128))])
+    medio = por_tiempo(k, [(0, (20, 18, 52)), (0.45, (120, 76, 120)), (1, (150, 178, 224))])
+    cerca = por_tiempo(k, [(0, (40, 28, 66)), (0.45, (240, 132, 86)), (1, (255, 206, 150))])
+    suelo = por_tiempo(k, [(0, (10, 10, 24)), (1, (40, 36, 60))])
+    im = degradado_por([(0, arriba), (ARTE_Y + 6 * CH, medio), (horizonte, cerca), (horizonte + CH, suelo),
+                        (H, (4, 6, 14))])
+    sx, sy = mod.sol(t)
+    luz = recurso('luz-sol', lambda: resplandor(360, (255, 196, 120), 120))
+    cx, cy = en_pantalla(arte_x, sx + 0.5, sy + 0.5)
+    im.alpha_composite(luz, (round(cx - luz.width / 2), round(cy - luz.height / 2)))
+    d = ImageDraw.Draw(im)
+    # la sierra, en silueta; las casas, un poco más claras
+    monte = mezcla((14, 14, 38), (56, 54, 100), k)
+    puntos = [en_pantalla(arte_x, x + 0.5, mod.monte(x) + 0.5) for x in range(mod.ANCHO)]
+    d.polygon([en_pantalla(arte_x, 0, mod.monte(0) + 0.5)] + puntos + [
+        en_pantalla(arte_x, mod.ANCHO, mod.monte(mod.ANCHO - 1) + 0.5), en_pantalla(arte_x, mod.ANCHO, mod.ALTO),
+        en_pantalla(arte_x, 0, mod.ALTO)], fill=monte)
+    pared, techo = mezcla((36, 28, 40), (104, 78, 70), k), mezcla((26, 26, 48), (70, 66, 104), k)
+    for casa in range(5):
+        x, y = 11 * casa + 5, mod.PUEBLO + casa % 2
+        d.rectangle([*en_pantalla(arte_x, x - 3, y + 1), *en_pantalla(arte_x, x + 4, mod.ALTO)], fill=pared)
+        d.polygon([en_pantalla(arte_x, x - 4, y + 1), en_pantalla(arte_x, x - 2.5, y - 0.3),
+                   en_pantalla(arte_x, x + 3.5, y - 0.3), en_pantalla(arte_x, x + 5, y + 1)], fill=techo)
+    return im
+
+
+# · rosa ·
+def colores_rosa(mod, t):
+    def color(x, y, c, poema):
+        if poema:
+            return (255, 208, 218) if c > 'ÿ' else (255, 250, 242)
+        if mod.flor(x, y, t):
+            if c == '@':
+                return (255, 226, 186)                                      # el corazón
+            if c == '.':
+                return (214, 196, 200)                                      # la sombra de los pétalos
+            return (255, 253, 248)
+        if y > mod.CY and mod.tallo(x, y):
+            return {'|': (104, 164, 104), '~': (156, 206, 132), '=': (74, 140, 86)}.get(c, (178, 138, 100))
+        return {'*': (246, 238, 170), '+': (190, 204, 146)}.get(c, (122, 146, 124))   # lucecitas del jardín
+    return color
+
+
+def fondo_rosa(mod, t, arte_x):
+    a = mod.abre(t)
+    im = recurso('jardin', lambda: degradado_por([(0, (18, 12, 30)), (ARTE_Y + 8 * CH, (22, 22, 40)),
+                                                  (ARTE_Y + 20 * CH, (14, 40, 34)), (H, (6, 16, 16))])).copy()
+    luz = recurso('luz-rosa', lambda: resplandor(330, (255, 232, 226), 110))
+    tam = round(luz.width * (0.55 + 0.45 * a))
+    halo = luz.resize((tam, tam))
+    halo.putalpha(halo.getchannel('A').point(lambda v: v * (0.45 + 0.55 * a)))
+    cx, cy = en_pantalla(arte_x, mod.CX + 0.5, mod.CY + 0.5)
+    im.alpha_composite(halo, (round(cx - tam / 2), round(cy - tam / 2)))
+    return im
+
+
+# · nieve ·
+def colores_nieve(mod, t):
+    planta = mod.narciso([[' '] * mod.ANCHO for _ in range(mod.ALTO)], t)
+
+    def color(x, y, c, poema):
+        if poema:
+            return (200, 222, 255) if c > 'ÿ' else (240, 246, 255)
+        p = planta[y][x] if x < mod.ANCHO else ' '
+        if p != ' ' and c == p:
+            if c == 'o':
+                return (255, 206, 84)                                       # la corona del narciso
+            if c in '*,':
+                return (255, 255, 250)                                      # pétalos y nieve en las hojas
+            return mezcla((86, 150, 100), (112, 150, 120), mod.peso(t))     # las hojas
+        if mod.suelo(x, y, t):
+            return (230, 238, 250) if c == '_' else (178, 192, 216)
+        return BLANCO if c == '*' else (186, 200, 228)
+    return color
+
+
+def fondo_nieve(mod, t, arte_x):
+    claro = max(0.0, t - 0.75) * 4
+    arriba = mezcla((18, 24, 40), (40, 50, 72), claro)
+    medio = mezcla((34, 42, 62), (66, 78, 102), claro)
+    abajo = mezcla((54, 64, 86), (92, 104, 128), claro)
+    im = degradado_por([(0, arriba), (ARTE_Y + 13 * CH, medio), (ARTE_Y + 26 * CH, abajo), (H, (10, 12, 22))])
+    # el banco de nieve, debajo de sus letras
+    d = ImageDraw.Draw(im)
+    cima = []
+    for x in range(mod.ANCHO):
+        y = next((y for y in range(mod.ALTO) if mod.suelo(x, y, t)), mod.ALTO)
+        cima += [en_pantalla(arte_x, x, y + 0.45), en_pantalla(arte_x, x + 1, y + 0.45)]
+    d.polygon(cima + [en_pantalla(arte_x, mod.ANCHO, mod.ALTO), en_pantalla(arte_x, 0, mod.ALTO)],
+              fill=mezcla((70, 80, 106), (112, 124, 150), mod.peso(t)))
+    return im
+
+
+PINTORES = {'luna': (fondo_luna, colores_luna), 'sol': (fondo_sol, colores_sol), 'rosa': (fondo_rosa, colores_rosa),
+            'nieve': (fondo_nieve, colores_nieve)}
 
 
 def pinta_arte(mod, t, color_de):
@@ -147,26 +388,11 @@ def pinta_arte(mod, t, color_de):
     return im
 
 
-def resplandor(radio=300):
-    """Una mancha suave de luz para poner detrás de la luna."""
-    yy, xx = np.mgrid[-radio:radio, -radio:radio]
-    r = np.sqrt(xx * xx + yy * yy) / radio
-    a = np.clip(1 - r, 0, 1) ** 2.2 * 86
-    im = np.zeros((2 * radio, 2 * radio, 4), np.uint8)
-    im[..., 0], im[..., 1], im[..., 2], im[..., 3] = 255, 240, 196, a.astype(np.uint8)
-    return Image.fromarray(im, 'RGBA')
-
-
-def degradado(arriba, abajo):
-    k = np.linspace(0, 1, H)[:, None, None]
-    f = (np.array(arriba)[None, None, :] * (1 - k) + np.array(abajo)[None, None, :] * k)
-    return Image.fromarray(np.repeat(f, W, axis=1).astype(np.uint8), 'RGB')
-
-
 # ─────────────────────────── el código ───────────────────────────
 C_COD = {'normal': (224, 230, 242), 'clave': (244, 124, 156), 'texto': (232, 196, 124), 'numero': (184, 156, 244),
          'nota': (112, 146, 126), 'def': (130, 204, 255), 'propia': (126, 222, 200), 'signo': (164, 176, 204)}
-PROPIAS = {'range', 'sum', 'map', 'len', 'max', 'int', 'print', 'round', 'enumerate', 'abs', 'sin', 'hypot'}
+PROPIAS = {'range', 'sum', 'map', 'len', 'max', 'int', 'print', 'round', 'enumerate', 'abs', 'sin', 'hypot',
+           'min', 'cos', 'atan2', 'exp', 'floor', 'list'}
 
 
 def pinta_codigo(ruta):
@@ -283,7 +509,7 @@ def leer_midi(ruta):
     return sorted((seg(a), seg(b), n, p) for a, b, n, p in crudas)
 
 
-def sintetiza(notas, dur, ruta, sr=44100):
+def sintetiza(notas, dur, ruta, sr=44100, pedal=2.2):
     """Un piano sencillo: parciales que se apagan, pedal puesto y algo de sala. → WAV estéreo de 16 bits."""
     n = int((dur + 4) * sr)
     izq, der = np.zeros(n), np.zeros(n)
@@ -291,7 +517,7 @@ def sintetiza(notas, dur, ruta, sr=44100):
         if t0 >= dur:
             continue
         f = 440 * 2 ** ((m - 69) / 12)
-        largo = min(t1 - t0 + 2.2, 7.0)                 # con pedal: la cuerda sigue sonando
+        largo = min(t1 - t0 + pedal, 7.0)               # con pedal: la cuerda sigue sonando
         t = np.arange(int(largo * sr)) / sr
         tau = 1.5 * (261.6 / f) ** 0.45
         onda = np.zeros_like(t)
@@ -330,26 +556,50 @@ def sintetiza(notas, dur, ruta, sr=44100):
 
 
 def musica(cfg, dur, ruta):
+    crudas = leer_midi(os.path.join(AQUI, cfg['midi']))
     notas = []
-    for t0, t1, m, pista in leer_midi(os.path.join(AQUI, cfg['midi'])):
-        m += cfg.get('transponer', 0)
-        bajo = pista == 2
-        notas.append((t0, t1, m, 0.5 if bajo else 0.34 if (t1 - t0) < 0.4 else 0.62))   # arpegio suave, canto arriba
-        if bajo and cfg.get('bajo_octava') and t1 - t0 >= 1.5:
-            notas.append((t0, t1, m - 12, 0.42))
-    sintetiza(notas, dur, ruta)
+    if 'voces' not in cfg:                      # la luna, tal cual salió en el piloto
+        for t0, t1, m, pista in crudas:
+            m += cfg.get('transponer', 0)
+            bajo = pista == 2
+            notas.append((t0, t1, m, 0.5 if bajo else 0.34 if (t1 - t0) < 0.4 else 0.62))   # arpegio suave, canto arriba
+            if bajo and cfg.get('bajo_octava') and t1 - t0 >= 1.5:
+                notas.append((t0, t1, m - 12, 0.42))
+        sintetiza(notas, dur, ruta)
+        return
+    # voces: {pista: (volumen de las notas cortas, de las largas)}; la nota más alta de cada acorde de la pista
+    # `canto` suena un poco más; `vueltas`: la pieza entera otra vez, en seguida (desde la anacrusa, si la hay);
+    # `tempo`: 1.2 = un 20 % más rápido
+    tempo = cfg.get('tempo', 1.0)
+    vuelta = max(t1 for _, t1, _, _ in crudas) - cfg.get('anacrusa', 0)
+    vueltas = cfg.get('vueltas', 1)
+    arriba = {}
+    for t0, _, m, pista in crudas:
+        arriba[(round(t0, 3), pista)] = max(arriba.get((round(t0, 3), pista), 0), m)
+    for v in range(vueltas):
+        for t0, t1, m, pista in crudas:
+            if v < vueltas - 1:
+                if t0 >= vuelta:
+                    continue
+                t1 = min(t1, vuelta)
+            corta, larga = cfg['voces'].get(pista, (0, 0))
+            vol = corta if (t1 - t0) / tempo < 0.3 else larga
+            if pista == cfg.get('canto') and arriba[(round(t0, 3), pista)] == m:
+                vol *= 1.3
+            if vol > 0:
+                notas.append(((t0 + v * vuelta) / tempo, (t1 + v * vuelta) / tempo, m + cfg.get('transponer', 0), vol))
+    sintetiza(notas, dur, ruta, pedal=cfg.get('pedal', 2.2))
 
 
 # ─────────────────────────── el montaje ───────────────────────────
 def componer(nombre, salida, solo_cuadro=None):
     cfg = POEMAS[nombre]
     archivo = cfg.get('modulo', nombre)
-    mod = Programa(importlib.import_module(archivo), cfg.get('nombres'))
+    mod = Programa(importlib.import_module(archivo), cfg)
+    fondo, colores = PINTORES[cfg['pintor']]
     anim = cfg['segundos']
     ENTRADA, COLA = 1.0, 3.5
     total = ENTRADA + anim + COLA
-    noche, alba = degradado((5, 8, 22), (14, 22, 50)), degradado((20, 28, 62), (92, 70, 86))
-    luz = resplandor()
     codigo, n_lineas = pinta_codigo(os.path.join(AQUI, archivo + '.py'))
     x0, y0, x1, y1 = CODIGO
     alto_ventana = y1 - y0 - CABECERA - 18
@@ -363,8 +613,11 @@ def componer(nombre, salida, solo_cuadro=None):
 
     fijo = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(fijo)
+    if cfg.get('sombra'):                       # sobre un cielo claro, el título y el autor llevan sombra
+        centrado(d, 56, cfg['titulo'], (0, 0, 0, 140), 60)
+        centrado(d, 131, cfg['autor'], (0, 0, 0, 150))
     centrado(d, 52, cfg['titulo'], CREMA, 60)
-    centrado(d, 128, cfg['autor'], (150, 160, 196))
+    centrado(d, 128, cfg['autor'], (150, 160, 196) if not cfg.get('sombra') else (196, 204, 230))
     d.rounded_rectangle((x0, y0, x1, y1), 18, fill=(8, 12, 28, 236), outline=(44, 58, 98, 255), width=3)
     d.line((x0 + 3, y0 + CABECERA, x1 - 3, y0 + CABECERA), fill=(44, 58, 98, 255), width=3)
     for i, c in enumerate(((236, 106, 94), (244, 190, 80), (98, 196, 84))):
@@ -380,11 +633,8 @@ def componer(nombre, salida, solo_cuadro=None):
         paso = int(ta * 10)                              # el dibujo cambia 10 veces por segundo
         t = paso / (anim * 10)
         if cache.get('paso') != paso:
-            cache['paso'], cache['arte'] = paso, pinta_arte(mod, t, colores_luna)
-        k_alba = max(0.0, t - 0.8) * 5
-        im = Image.blend(noche, alba, k_alba * 0.85).convert('RGBA') if k_alba > 0 else noche.convert('RGBA')
-        lx, ly = mod.luna(t)
-        im.alpha_composite(luz, (round(arte_x + lx * CW - luz.width / 2), round(ARTE_Y + (ly + .5) * CH - luz.height / 2)))
+            cache['paso'], cache['arte'] = paso, pinta_arte(mod, t, colores)
+        im = fondo(mod, t, arte_x)
         im.alpha_composite(cache['arte'], (arte_x, ARTE_Y))
         im.alpha_composite(fijo)
         # el código, subiendo
