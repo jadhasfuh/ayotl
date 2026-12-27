@@ -12,7 +12,10 @@ export type Poema = {
   id: string;
   titulo: Record<Idioma, string>;
   autor: string;
+  /** El poema en su lengua, verso por verso; `lengua`: la suya («ja» si no se dice). */
   original: string[];
+  lengua?: "ja" | "es";
+  /** Cómo se lee el original, si está en japonés. */
   lectura: string;
   resumen: Record<Idioma, string>;
   intro: Record<Idioma, string>;

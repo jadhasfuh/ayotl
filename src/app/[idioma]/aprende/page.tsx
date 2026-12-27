@@ -51,8 +51,8 @@ export default async function Aprende({ params }: Props) {
             ))}
           </ul>
 
-          {POEMAS.map((p) => (
-            <Link key={p.id} href={rutaPoema(p, idioma)} className="programa-aviso" style={{ marginTop: "2rem" }}>
+          {POEMAS.map((p, i) => (
+            <Link key={p.id} href={rutaPoema(p, idioma)} className="programa-aviso" style={{ marginTop: i === 0 ? "2rem" : "0.75rem" }}>
               <span className="programa-aviso-titulo">{idioma === "es" ? "Poemas en ASCII" : "ASCII poems"}: {p.titulo[idioma]}</span>
               <span>{p.resumen[idioma]} →</span>
             </Link>

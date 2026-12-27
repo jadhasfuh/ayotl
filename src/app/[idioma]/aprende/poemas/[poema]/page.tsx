@@ -5,7 +5,7 @@ import { atari } from "@/app/fuentes";
 import { TextoRico } from "@/components/aprende/TextoRico";
 import { Cabecera } from "@/components/Cabecera";
 import { EditorReto } from "@/components/EditorReto";
-import { LunaViva } from "@/components/poemas/LunaViva";
+import { PoemaVivo } from "@/components/poemas/PoemaVivo";
 import { IDIOMAS, ruta, t } from "@/lib/idioma";
 import { idiomaDe } from "@/lib/paginas";
 import { POEMAS, rutaPoema, videoDe } from "@/lib/poemas";
@@ -57,8 +57,12 @@ export default async function PaginaPoema({ params }: Props) {
     lenguaje: "python", nombre: c.archivo, archivo: c.archivo, texto: c.texto, lineas: c.lineas,
     comando: `python3 ${c.archivo}`, salida: [es ? "(el dibujo, moviéndose en la terminal)" : "(the picture, moving in the terminal)"], ok: true,
   }];
-  // el poema traducido son los versos que el programa escribe después del original
-  const versos = p.poema[idioma].filter((v) => v && v !== p.original.join(""));
+  // el original en la lengua de la página (Martí en español) va solo; si no, la traducción son los versos que el
+  // programa escribe después del original
+  const lengua = p.lengua ?? "ja";
+  const propio = lengua === idioma;
+  const versos = propio ? [] : p.poema[idioma].filter((v) => v && v !== p.original.join(""));
+  const lineas = (vs: string[]) => vs.map((v, i) => <span key={i}>{v}{i < vs.length - 1 && <br />}</span>);
 
   return (
     <>
@@ -70,12 +74,18 @@ export default async function PaginaPoema({ params }: Props) {
           <h1>{p.titulo[idioma]}</h1>
           <p className="dato">{es ? "Poemas en ASCII" : "ASCII poems"} · {p.autor}</p>
 
-          <LunaViva poema={p.poema[idioma]} etiqueta={`${p.titulo[idioma]}: ${versos.join(" ")}`} />
+          <PoemaVivo id={p.id} poema={p.poema[idioma]} etiqueta={`${p.titulo[idioma]}: ${(propio ? p.original : versos).join(" ")}`} />
 
           <blockquote className="prosa" style={{ textAlign: "center", margin: "2rem auto" }}>
-            <p lang="ja" style={{ fontSize: "1.25em", marginBottom: "0.25rem" }}>{p.original.join("　")}</p>
-            <p lang="ja-Latn" style={{ marginTop: 0, fontSize: "0.9em", fontStyle: "italic", opacity: 0.75 }}>{p.lectura}</p>
-            <p>{versos.map((v, i) => <span key={i}>{v}{i < versos.length - 1 && <br />}</span>)}</p>
+            {lengua === "ja" ? (
+              <>
+                <p lang="ja" style={{ fontSize: "1.25em", marginBottom: "0.25rem" }}>{p.original.join("　")}</p>
+                {p.lectura && <p lang="ja-Latn" style={{ marginTop: 0, fontSize: "0.9em", fontStyle: "italic", opacity: 0.75 }}>{p.lectura}</p>}
+              </>
+            ) : (
+              <p lang={lengua} style={propio ? undefined : { fontStyle: "italic", opacity: 0.85 }}>{lineas(p.original)}</p>
+            )}
+            {versos.length > 0 && <p>{lineas(versos)}</p>}
             <p style={{ fontSize: "0.9em", opacity: 0.75 }}>{p.autor}. {p.version[idioma]}</p>
           </blockquote>
 

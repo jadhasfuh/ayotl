@@ -2,8 +2,10 @@
  * «Luna de otoño» en el navegador: los mismos cálculos que el programa del
  * vídeo (tools/comerciales/poemas/luna.py), letra por letra. La página lo
  * pinta en un lienzo; el código que se enseña y se copia es el de Python.
- * `tools/comerciales/poemas/exportar.py` comprueba que los dos dibujan igual.
+ * `tools/comerciales/poemas/compara.mjs` comprueba que los dos dibujan igual.
  */
+import { css, mezcla, type Color, type Dibujo } from "./comun";
+
 export const ANCHO = 56;
 export const ALTO = 26;
 export const AGUA = 20;
@@ -75,3 +77,39 @@ export function cuadro(t: number, poema: string[]): string[] {
   });
   return filas;
 }
+
+// ── para la página: el fondo y los colores del vídeo (antes en components/poemas/LunaViva.tsx) ──
+const CREMA: Color = [255, 244, 200];
+
+export const dibujo: Dibujo = {
+  ANCHO, ALTO, FILA_POEMA, PASO: 2.4, SEGUNDOS: 48, cuadro, base: "#050816",
+  fondo(g, t, w, h, cw, ch) {
+    const alba = Math.max(0, t - 0.8) * 5;
+    const fondo = g.createLinearGradient(0, 0, 0, h);
+    fondo.addColorStop(0, css(mezcla([5, 8, 22], [20, 28, 62], alba * 0.85)));
+    fondo.addColorStop(1, css(mezcla([14, 22, 50], [92, 70, 86], alba * 0.85)));
+    g.fillStyle = fondo;
+    g.fillRect(0, 0, w, h);
+    const [lx, ly] = luna(t);
+    const cx = lx * cw, cy = (ly + 0.5) * ch, radio = cw * 17;
+    const luz = g.createRadialGradient(cx, cy, 0, cx, cy, radio);
+    luz.addColorStop(0, "rgba(255,240,196,0.34)");
+    luz.addColorStop(0.5, "rgba(255,240,196,0.07)");
+    luz.addColorStop(1, "rgba(255,240,196,0)");
+    g.fillStyle = luz;
+    g.fillRect(cx - radio, cy - radio, radio * 2, radio * 2);
+  },
+  color(t) {
+    const alba = Math.max(0, t - 0.8) * 5;
+    const [lx, ly] = luna(t);
+    return (x, y, c, verso) => {
+      if (verso) return c > "ÿ" ? [255, 214, 150] : [255, 255, 255];
+      if (y >= AGUA) return c === "=" ? mezcla([236, 222, 170], [255, 230, 200], alba) : c === "~" ? [112, 152, 204] : [62, 92, 144];
+      if (y === AGUA - 1) return mezcla([74, 104, 84], [120, 140, 110], alba);
+      const d = Math.hypot((x - lx) / 2, y - ly);
+      return d < 4 ? mezcla([150, 136, 96], CREMA, Math.max(0, TONOS.indexOf(c)) / 9)
+        : d < 5.5 ? [150, 142, 112]
+        : c === "*" ? [255, 255, 255] : c === "+" ? [186, 198, 232] : [120, 132, 170];
+    };
+  },
+};
