@@ -149,6 +149,8 @@ Los ocho están en `youtube.json` con su id (28-oct, noche): título «APP: …�
 - las copias y los pies están en `~/Desktop/mercadito-reels/`, cada tanda con su LEEME;
 - la tabla de abajo es la historia de la primera tanda.
 
+**28-dic-2026:** tanda 83-90 (del 2 al 9-ene-2027) en producción (Mercadito 7476899); el calendario llega al 9-ene. Copias, hojas y LEEME en `~/Documents/herramientas-claude/mx/reels/tanda-83-90/`; las grabaciones crudas, a la Papelera.
+
 **Dónde está el registro:**
 - calendario y archivos: `mercadito/src/lib/reels.ts` y `public/reels/`, en git. Ahí viven los vídeos que el cron publica;
 - duplicados: antes de publicar, el cron compara el primer renglón con lo ya publicado.
