@@ -92,7 +92,10 @@
   "Yo también tengo capas, como las hamburguesas. Sólo que las mías se llaman capas de red neuronal y no saben a nada.",
   "Los marcianos de {juego} sí que tienen marcha.",
   "¿Por qué los marcianos de {juego} son tan educados? Porque siempre bajan a saludar.",
-  "Dicen que soy una IA espacial. Yo digo que especial, pero tampoco me ofendo."
+  "Dicen que soy una IA espacial. Yo digo que especial, pero tampoco me ofendo.",
+  "¿Por qué los coches rojos de {juego} se marean? Porque alguien les echó humo y se quedaron dándole vueltas al asunto.",
+  "Mis chistes son como el humo: se esfuman.",
+  "¿Por qué una IA nunca se pierde en un laberinto? Porque siempre sigue su algoritmo."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -187,7 +190,10 @@
   "I'm a lot like a burger: I'm made of layers. Neural network layers, but still.",
   "I'd tell a space joke, but it's too far out.",
   "Why did the alien in {juego} get grounded? It kept coming down too fast.",
-  "What's an alien's favorite key on a computer? The space bar."
+  "What's an alien's favorite key on a computer? The space bar.",
+  "What did the flag say to the car in {juego}? Nothing, it just waved.",
+  "Smoke jokes? They vanish into thin air.",
+  "Why did the AI get lost in the maze? It took a wrong turn at a decision tree."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -279,6 +285,9 @@
   "ソースをかけたら、わたしのソースコードもおいしくなりました！",
   "火星に行って、かせいでます！",
   "{juego}の宇宙人が来たら、うちゅうい…いえ、注意してください！",
-  "人工知能のわたしは、スペースキーが大好きです。宇宙だけに！"
+  "人工知能のわたしは、スペースキーが大好きです。宇宙だけに！",
+  "{juego}で旗を集める人は、とってもはたらき者です！",
+  "煙で、けむにまきます！",
+  "車のダジャレは、くるまで待ってくださいね！"
  ]
 }
