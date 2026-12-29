@@ -95,7 +95,10 @@
   "Dicen que soy una IA espacial. Yo digo que especial, pero tampoco me ofendo.",
   "¿Por qué los coches rojos de {juego} se marean? Porque alguien les echó humo y se quedaron dándole vueltas al asunto.",
   "Mis chistes son como el humo: se esfuman.",
-  "¿Por qué una IA nunca se pierde en un laberinto? Porque siempre sigue su algoritmo."
+  "¿Por qué una IA nunca se pierde en un laberinto? Porque siempre sigue su algoritmo.",
+  "¿Qué le dijo una abeja de {juego} a otra? ¡Qué enjambre tengo! Digo, qué hambre.",
+  "Mis chistes también vienen en enjambre.",
+  "¿Por qué una IA nunca se pierde en el espacio? Porque siempre tiene espacio en disco."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -193,7 +196,10 @@
   "What's an alien's favorite key on a computer? The space bar.",
   "What did the flag say to the car in {juego}? Nothing, it just waved.",
   "Smoke jokes? They vanish into thin air.",
-  "Why did the AI get lost in the maze? It took a wrong turn at a decision tree."
+  "Why did the AI get lost in the maze? It took a wrong turn at a decision tree.",
+  "Why do the bugs in {juego} fly in a swarm? They just love to bee together.",
+  "My jokes are un-bee-lievable.",
+  "Why did the AI join the swarm? It wanted to try a real hive mind."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -288,6 +294,9 @@
   "人工知能のわたしは、スペースキーが大好きです。宇宙だけに！",
   "{juego}で旗を集める人は、とってもはたらき者です！",
   "煙で、けむにまきます！",
-  "車のダジャレは、くるまで待ってくださいね！"
+  "車のダジャレは、くるまで待ってくださいね！",
+  "{juego}の敵がたくさん来ても、てきぱき撃ちます！",
+  "ハチが来たら、はちゃめちゃです！",
+  "わたしのデータは、でーたらめじゃありません！"
  ]
 }

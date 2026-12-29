@@ -6610,5 +6610,57 @@
   "idioma": "ja",
   "en_tiktok": "2027-01-01T19:40:00-06:00",
   "id": "wxgAlqcUWJU"
+ },
+ {
+  "clave": "mejor-2026-12-28",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-28.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-02T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 28 de diciembre: 3,450 puntos en ENJAMBRE 🕹️ #shorts",
+  "descripcion": "El mejor del 28 de diciembre en Daily Challenge fue ALFA CUERVO, con 3,450 puntos en ENJAMBRE. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "ENJAMBRE"
+  ]
+ },
+ {
+  "clave": "mejor-2026-12-28-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-28-en.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-02T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 28: 3,450 points in ENJAMBRE 🕹️ #shorts",
+  "descripcion": "The best run of December 28 on Daily Challenge was by ALFA CUERVO, with 3,450 points in ENJAMBRE. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "ENJAMBRE"
+  ],
+  "idioma": "en"
+ },
+ {
+  "clave": "mejor-2026-12-28-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-28-ja.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-02T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月28日のベスト、ENJAMBREで3,450点 🕹️ #shorts",
+  "descripcion": "12月28日のDaily Challengeでいちばんだったのは、ENJAMBREで3,450点のALFA CUERVOさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "エンハンブレ"
+  ],
+  "idioma": "ja"
  }
 ]
