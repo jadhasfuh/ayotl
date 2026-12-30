@@ -98,7 +98,10 @@
   "¿Por qué una IA nunca se pierde en un laberinto? Porque siempre sigue su algoritmo.",
   "¿Qué le dijo una abeja de {juego} a otra? ¡Qué enjambre tengo! Digo, qué hambre.",
   "Mis chistes también vienen en enjambre.",
-  "¿Por qué una IA nunca se pierde en el espacio? Porque siempre tiene espacio en disco."
+  "¿Por qué una IA nunca se pierde en el espacio? Porque siempre tiene espacio en disco.",
+  "¿Por qué los monstruos de {juego} nunca ganan una discusión? Porque siempre se desinflan.",
+  "Mis chistes del dragón están que arden.",
+  "¿Por qué una IA sería buena cavando túneles? Porque le encanta la minería de datos."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -199,7 +202,10 @@
   "Why did the AI get lost in the maze? It took a wrong turn at a decision tree.",
   "Why do the bugs in {juego} fly in a swarm? They just love to bee together.",
   "My jokes are un-bee-lievable.",
-  "Why did the AI join the swarm? It wanted to try a real hive mind."
+  "Why did the AI join the swarm? It wanted to try a real hive mind.",
+  "Why are the monsters in {juego} so easy to tease? They blow up over nothing.",
+  "Digging jokes? I really dig them.",
+  "Why would an AI be great at digging tunnels? It loves data mining."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -297,6 +303,9 @@
   "車のダジャレは、くるまで待ってくださいね！",
   "{juego}の敵がたくさん来ても、てきぱき撃ちます！",
   "ハチが来たら、はちゃめちゃです！",
-  "わたしのデータは、でーたらめじゃありません！"
+  "わたしのデータは、でーたらめじゃありません！",
+  "{juego}のポンプで、敵がぽんっ！と飛びました！",
+  "掘って掘って、ほっとしました！",
+  "トンネルを掘ったら、とんでもなく長くなりました！"
  ]
 }

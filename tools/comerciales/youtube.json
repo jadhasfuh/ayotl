@@ -6672,5 +6672,63 @@
   "idioma": "ja",
   "en_tiktok": "2027-01-02T19:40:00-06:00",
   "id": "-djc8VDdMVc"
+ },
+ {
+  "clave": "mejor-2026-12-29",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-29.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-03T19:00:00-06:00",
+  "titulo": "DAILY CHALLENGE: El mejor del 29 de diciembre: 101,150 puntos en EXCAVADOR 🕹️",
+  "descripcion": "El mejor del 29 de diciembre en Daily Challenge fue ALFA CUERVO, con 101,150 puntos en EXCAVADOR. Es su partida de verdad, re-simulada tick a tick, y LeIA la narra con un dato del juego.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "juegos retro",
+   "arcade",
+   "retro gaming",
+   "EXCAVADOR"
+  ],
+  "miniatura": "salida/mejor-2026-12-29.jpg",
+  "en_tiktok": "2027-01-03T19:00:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-29-en",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-29-en.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-03T19:20:00-06:00",
+  "titulo": "DAILY CHALLENGE: Best run of December 29: 101,150 points in EXCAVADOR 🕹️",
+  "descripcion": "The best run of December 29 on Daily Challenge was by ALFA CUERVO, with 101,150 points in EXCAVADOR. It is the real run, re-simulated tick by tick, narrated by LeIA with a fun fact about the game.",
+  "cierre": "#DailyChallenge #RetroGaming #Arcade",
+  "etiquetas": [
+   "Daily Challenge",
+   "retro games",
+   "arcade",
+   "retro gaming",
+   "EXCAVADOR"
+  ],
+  "idioma": "en",
+  "miniatura": "salida/mejor-2026-12-29-en.jpg",
+  "en_tiktok": "2027-01-03T19:20:00-06:00"
+ },
+ {
+  "clave": "mejor-2026-12-29-ja",
+  "app": "dc",
+  "video": "salida/mejor-2026-12-29-ja.mp4",
+  "categoria": "20",
+  "publicar": "2027-01-03T19:40:00-06:00",
+  "titulo": "DAILY CHALLENGE: 12月29日のベスト、EXCAVADORで101,150点 🕹️",
+  "descripcion": "12月29日のDaily Challengeでいちばんだったのは、EXCAVADORで101,150点のALFA CUERVOさん。実際のプレイを1フレームずつ再現して、LeIAが豆知識といっしょに実況します。",
+  "cierre": "#DailyChallenge #レトロゲーム #アーケード",
+  "etiquetas": [
+   "Daily Challenge",
+   "レトロゲーム",
+   "アーケード",
+   "エクスカバドール"
+  ],
+  "idioma": "ja",
+  "miniatura": "salida/mejor-2026-12-29-ja.jpg",
+  "en_tiktok": "2027-01-03T19:40:00-06:00"
  }
 ]
