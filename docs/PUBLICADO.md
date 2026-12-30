@@ -151,6 +151,8 @@ Los ocho están en `youtube.json` con su id (28-oct, noche): título «APP: …�
 
 **28-dic-2026:** tanda 83-90 (del 2 al 9-ene-2027) en producción (Mercadito 7476899); el calendario llega al 9-ene. Copias, hojas y LEEME en `~/Documents/herramientas-claude/mx/reels/tanda-83-90/`; las grabaciones crudas, a la Papelera.
 
+**30-dic-2026:** tanda 91-98 (del 10 al 17-ene-2027) en producción (Mercadito 3bf58ea); el calendario llega al 17-ene. Frijolitos de la olla, Halls y chocolate para el frío, capuchinos del sábado; Eventos: cumpleaños desde cero y menú especial en unos XV; para negocios: tamaños, QR de cada mesa y días de venta. Copias, hojas y LEEME en `~/Documents/herramientas-claude/mx/reels/tanda-91-98/`; las grabaciones crudas, a la Papelera.
+
 **Dónde está el registro:**
 - calendario y archivos: `mercadito/src/lib/reels.ts` y `public/reels/`, en git. Ahí viven los vídeos que el cron publica;
 - duplicados: antes de publicar, el cron compara el primer renglón con lo ya publicado.
