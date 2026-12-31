@@ -11,7 +11,7 @@ import type { Idioma } from "./idioma";
  * (comprobados el 2026-09-22); si crecen, se actualizan aquí a mano.
  */
 export type App = {
-  id: "mercadito" | "jlptest" | "dailychallenge" | "warzone" | "procesion" | "kazan" | "zanei" | "panpam";
+  id: "mercadito" | "jlptest" | "dailychallenge" | "warzone" | "procesion" | "kazan" | "zanei" | "panpam" | "sfmaster";
   nombre: string;
   /** Lo que va bajo el nombre en la tarjeta: el dominio, o dónde está si aún no tiene web. */
   dominio: string;
@@ -436,6 +436,58 @@ export const APPS: App[] = [
       { imagen: "panpam-album",
         titulo: { es: "La colección y los premios", en: "The collection and the prizes" },
         texto: { es: "Los diez panes que vas descubriendo quedan en tu colección, y jugando ganas premios para vestir a Momo y a Kai: sombreros y colores de pelo. Todo eso se guarda en tu aparato. Es un demo en pruebas y puede cambiar de un día para otro; la app para Android y iPhone, con anuncios, viene después.", en: "The ten breads you discover stay in your collection, and by playing you earn prizes to dress up Momo and Kai: hats and hair colours. All of that is kept on your device. It is a demo in testing and can change from one day to the next; the app for Android and iPhone, with ads, comes later." } },
+    ],
+  },
+  {
+    // App de estudio para las certificaciones de Salesforce, décimo producto
+    // (30-dic-2026): Capacitor, Android y iPhone, sin versión web pública (por
+    // eso va sin `url`; la página dice «Próximamente»). Las apps están creadas
+    // en las dos tiendas y en camino: las insignias saldrán solas con
+    // paquetePlay y con bundleIos + appStoreId en cuanto las publiquen. Las
+    // cifras salen del contenido del repo sf-master (contenido/admin) el
+    // 31-dic-2026: 514 preguntas activas, 8 secciones y la interfaz en es/en.
+    // No es oficial: Salesforce sólo se nombra para decir de qué trata, y el
+    // aviso de que no hay afiliación va en la descripción.
+    id: "sfmaster",
+    nombre: "SF Master",
+    dominio: "Android · iPhone",
+    paquetePlay: "dev.ayotl.sfmaster",
+    bundleIos: "dev.ayotl.sfmaster",
+    appStoreId: "6854420708",   // «SF Master: Cert Exam Prep» en App Store Connect, creada el 30-dic-2026
+    acento: "agua",
+    lema: {
+      es: "Prepara tu certificación de Salesforce con simulacros con reloj y un roadmap por colores.",
+      en: "Prepare for your Salesforce certification with timed practice exams and a color-coded roadmap.",
+    },
+    descripcion: {
+      es: "App para preparar las certificaciones de Salesforce; empieza con Platform Administrator. Un examen de localización pinta tu roadmap, la práctica empieza por lo que más fallas y los simulacros llevan reloj y el reparto por secciones de la guía del examen. Preguntas originales, en inglés y con español a un toque, cada una con su explicación. Gratis, con anuncios y sin cuenta. SF Master no está afiliada a Salesforce, Inc. ni cuenta con su respaldo.",
+      en: "An app to prepare for Salesforce certifications, starting with Platform Administrator. A placement exam paints your roadmap, practice starts with what you miss most, and practice exams are timed and follow the section weights of the exam guide. Original questions, in English with Spanish one tap away, each with its explanation. Free, with ads and no account. SF Master is not affiliated with or endorsed by Salesforce, Inc.",
+    },
+    datos: [
+      { valor: "+500", etiqueta: { es: "preguntas", en: "questions" } },
+      { valor: "8", etiqueta: { es: "secciones", en: "sections" } },
+      { valor: "2", etiqueta: { es: "idiomas", en: "languages" } },
+    ],
+    etiquetas: { es: ["Certificaciones", "Android", "iOS"], en: ["Certifications", "Android", "iOS"] },
+    pantallas: [
+      { imagen: "sfmaster-inicio",
+        titulo: { es: "Qué tan listo estás", en: "How ready you are" },
+        texto: { es: "Un número contra el 68 % que pide el examen, calculado con lo que has contestado en cada sección y con su peso. Al lado, la racha, la meta del día y un botón que arma una sesión de diez preguntas a tu medida.", en: "One number against the 68% the exam asks for, worked out from your answers in each section and its weight. Next to it, your streak, the daily goal and a button that builds a ten-question session tailored to you." } },
+      { imagen: "sfmaster-roadmap",
+        titulo: { es: "El temario, por colores", en: "The outline, color-coded" },
+        texto: { es: "Las ocho secciones del examen con su peso y, dentro, sus temas. Un examen de localización de 24 preguntas pinta el primer color; después cada tema se gana el suyo con tus respuestas: verde, amarillo o rojo. Cada tema trae un resumen, las ideas clave y enlaces a la documentación.", en: "The eight exam sections with their weights and, inside, their topics. A 24-question placement exam paints the first color; after that each topic earns its own from your answers: green, yellow or red. Every topic has a summary, the key ideas and links to the documentation." } },
+      { imagen: "sfmaster-examen",
+        titulo: { es: "Simulacros con reloj", en: "Timed practice exams" },
+        texto: { es: "Sesenta preguntas en 105 minutos, con el reparto por secciones de la guía del examen, o versiones de 15 y de 30. Marcas preguntas para revisarlas, ves cuáles te faltan y no hay pistas hasta el final. Si sales de la app, el reloj sigue.", en: "Sixty questions in 105 minutes, with the section weights of the exam guide, or versions of 15 and 30. You flag questions for review, see which ones are left, and get no hints until the end. If you leave the app, the clock keeps running." } },
+      { imagen: "sfmaster-flujo",
+        titulo: { es: "Flows, fórmulas y jerarquías", en: "Flows, formulas and hierarchies" },
+        texto: { es: "Los diagramas los dibuja la propia app, no son capturas de pantalla: flujos, procesos de aprobación, jerarquías de funciones y modelos de objetos. Las fórmulas y las reglas de validación van en bloques de código con resaltado.", en: "The app draws the diagrams itself, they are not screenshots: flows, approval processes, role hierarchies and object models. Formulas and validation rules come in highlighted code blocks." } },
+      { imagen: "sfmaster-explicada",
+        titulo: { es: "El porqué de cada opción", en: "The why behind every option" },
+        texto: { es: "En la práctica la respuesta sale al momento: cuál era la correcta, por qué las demás no y una explicación con enlaces a Trailhead y a la Ayuda de Salesforce. Las preguntas son originales y van en inglés, como el examen; con un toque se ven en español.", en: "In practice mode the answer comes right away: which option was right, why the others were not, and an explanation with links to Trailhead and Salesforce Help. The questions are original and in English, like the exam; one tap shows them in Spanish." } },
+      { imagen: "sfmaster-resultado",
+        titulo: { es: "El resultado, por sección", en: "Your result, section by section" },
+        texto: { es: "Al terminar un simulacro: el porcentaje contra el 68 %, las correctas, las falladas y las que quedaron sin contestar, el tiempo usado y una barra por sección con la raya del aprobatorio. Desde ahí se practica la sección más débil. Todo el avance se guarda en el teléfono, sin cuenta.", en: "When a practice exam ends: your percentage against 68%, correct, missed and unanswered, the time used and one bar per section with the passing mark. From there you can practice your weakest section. All progress stays on your phone, with no account." } },
     ],
   },
 ];

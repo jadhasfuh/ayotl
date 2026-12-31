@@ -81,9 +81,16 @@ export default async function Negocios({ params }: Props) {
                   <h3>{app.nombre}</h3>
                   <p>{app.lema[idioma]}</p>
                 </div>
-                <a href={app.url} target="_blank" rel="noopener" className="enlace-flecha">
-                  {app.dominio} ↗
-                </a>
+                {/* Una app sin web (todavía en camino a las tiendas) enlaza a su página de aquí. */}
+                {app.url ? (
+                  <a href={app.url} target="_blank" rel="noopener" className="enlace-flecha">
+                    {app.dominio} ↗
+                  </a>
+                ) : (
+                  <Link href={`${idioma === "es" ? "" : "/en"}/apps/${app.id}`} className="enlace-flecha">
+                    {app.dominio} →
+                  </Link>
+                )}
               </li>
             ))}
           </ul>

@@ -80,6 +80,20 @@ export function MarcaApp({ app }: { app: App["id"] }) {
       </svg>
     );
   }
+  if (app === "sfmaster") {
+    // SF Master: el dibujo de su icono, una ruta de nodos que sube y acaba en
+    // una marca de verificación.
+    return (
+      <svg {...comun}>
+        <path d="M6 25.5l6-4.2 3-6.1 3.4-2.6" strokeWidth="1.4" />
+        <circle cx="6" cy="25.5" r="1.9" fill="currentColor" stroke="none" />
+        <circle cx="12" cy="21.3" r="1.9" fill="currentColor" stroke="none" />
+        <circle cx="15" cy="15.2" r="1.9" fill="currentColor" stroke="none" />
+        <circle cx="22.5" cy="9.5" r="6" />
+        <path d="M19.9 9.7l1.9 2 3.5-4" />
+      </svg>
+    );
+  }
   // Daily Challenge: el marciano de Space Invaders, dibujado en píxeles
   // rellenos (2,5 px de lado) porque es pixel art, no línea.
   const MARCIANO = [
