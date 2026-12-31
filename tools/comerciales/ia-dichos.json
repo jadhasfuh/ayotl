@@ -101,7 +101,10 @@
   "¿Por qué una IA nunca se pierde en el espacio? Porque siempre tiene espacio en disco.",
   "¿Por qué los monstruos de {juego} nunca ganan una discusión? Porque siempre se desinflan.",
   "Mis chistes del dragón están que arden.",
-  "¿Por qué una IA sería buena cavando túneles? Porque le encanta la minería de datos."
+  "¿Por qué una IA sería buena cavando túneles? Porque le encanta la minería de datos.",
+  "¿Por qué el ciempiés de {juego} nunca juega futbol? Porque cuando termina de ponerse los zapatos, ya se acabó el partido.",
+  "Ese hongo es un champiñón... ¡digo, un campeón!",
+  "¿Por qué la computadora no quiere adoptar un ciempiés? Porque ya tiene bastantes bichos en el código."
  ],
  "en": [
   "Why are pipes great at video games? They never leak the ending.",
@@ -205,7 +208,10 @@
   "Why did the AI join the swarm? It wanted to try a real hive mind.",
   "Why are the monsters in {juego} so easy to tease? They blow up over nothing.",
   "Digging jokes? I really dig them.",
-  "Why would an AI be great at digging tunnels? It loves data mining."
+  "Why would an AI be great at digging tunnels? It loves data mining.",
+  "Why do the mushrooms in {juego} get invited to every party? Because they're such fungis.",
+  "My jokes have a hundred feet, all of them left.",
+  "Why don't computers like centipedes? They already have enough bugs."
  ],
  "ja": [
   "配管をまちがえたら、はいかんです！",
@@ -306,6 +312,9 @@
   "わたしのデータは、でーたらめじゃありません！",
   "{juego}のポンプで、敵がぽんっ！と飛びました！",
   "掘って掘って、ほっとしました！",
-  "トンネルを掘ったら、とんでもなく長くなりました！"
+  "トンネルを掘ったら、とんでもなく長くなりました！",
+  "{juego}のムカデにむかって、撃ちまくりです！",
+  "キノコさん、きのどくです！",
+  "人工知能のわたしは、足し算ならムカデより速いです。足だけに！"
  ]
 }
